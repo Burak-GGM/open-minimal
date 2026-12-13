@@ -20,10 +20,9 @@ Bu paket mağaza başvurusu için hazırlandı. Google Play’e gönderim, test 
 - `app/build/outputs/apk/release/app-release.apk` aynı uygulamanın telefona doğrudan kurulan sürümüdür.
 - `store/en-US` ve `store/tr-TR` başlığı, kısa ve tam açıklamayı, sürüm notlarını içerir.
 - `store/artwork` mağaza simgesini ve özellik görselini içerir. İngilizce mağaza girişi için `store/en-US/phone` içindeki sekiz PNG’yi numara sırasıyla kullanın. Dilerseniz `store/en-US/alternatives` içindeki iki listeden birini başka bir ekranın yerine koyun. Her görselin İngilizce açıklaması `store/en-US/phone-alt-text.txt` içinde. `store/phone` README’de kullanılan ham ekran görüntülerini saklar. [Google Play görsel kuralları](https://support.google.com/googleplay/android-developer/answer/9866151?hl=en)
-- `store/video/openminimal-en.mp4` ve `store/video/openminimal-tr.mp4` 24 saniyelik sessiz tanıtımlardır. İlgili dildeki videoyu YouTube’a yükleyip bağlantısını mağaza girişine ekleyin. [Google Play tanıtım videosu](https://support.google.com/googleplay/android-developer/answer/9866151?hl=en)
 - `store/privacy.html` uygulama içi politikadan üretilen iki dilli bağımsız sayfadır.
 - `build/play/OpenMinimal-1.1.0-source.zip` sürüm kaynaklarıdır. Özel anahtar ve imzalama ayarları dahil değildir.
-- `build/play/OpenMinimal-1.1.0-play-kit.zip` AAB, metinler, görseller, iki tanıtım videosu, politika, kaynak arşivi ve bu kılavuzu birlikte saklar. Bu arşiv kişisel hazırlık içindir.
+- `build/play/OpenMinimal-1.1.0-play-kit.zip` AAB, metinler, görseller, politika, kaynak arşivi ve bu kılavuzu birlikte saklar. Bu arşiv kişisel hazırlık içindir.
 - `app/build/outputs/mapping/release/mapping.txt` dosyasını hata izlerini çözmek için sürüme göre özel olarak arşivleyin.
 
 ## Başvurudan önce
@@ -46,7 +45,7 @@ Bu paket mağaza başvurusu için hazırlandı. Google Play’e gönderim, test 
 1. Deneme cihazında boş alana basılı tutup ana ekran ayarlarından hareketleri açın. Çift dokunma için ekranı kilitlemeyi seçin.
 2. Uygulamadaki açıklamayı okunur tutun. Önce iptal ederek uygulamanın çalışmaya devam ettiğini gösterin. Tekrar açıp onay verdikten sonra Android erişilebilirlik ayarlarına geçişi ve hizmeti etkinleştirmeyi gösterin.
 3. Ana ekranda hareketin kilitlemeyi tetiklediğini ve bildirim paneli hareketini gösterin. Kişisel bildirimleri ve PIN girişini kaydetmeyin. Android ayarlarından erişimi geri alın.
-4. İnceleyicinin erişebildiği bir video bağlantısını beyana ekleyin. Tanıtım videolarından ayrı hazırlanacak bu hizmet gösterimi pakete dahil değildir.
+4. İnceleyicinin erişebildiği bir video bağlantısını beyana ekleyin. Bu hizmet gösterimi pakete dahil değildir.
 
 ## Tekrarlanabilir derleme ve denetim
 

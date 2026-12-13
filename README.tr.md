@@ -6,7 +6,6 @@
   <strong>Android 10+</strong> &nbsp; · &nbsp; Kotlin + Jetpack Compose &nbsp; · &nbsp; Ücretsiz ve reklamsız &nbsp; · &nbsp; <a href="LICENSE">GPLv3</a>
 </p>
 <p align="center">
-  <a href="https://github.com/Burak-GGM/open-minimal/raw/refs/heads/main/store/video/openminimal-tr.mp4"><strong>▶ 24 saniyelik tanıtımı izle</strong></a> &nbsp; · &nbsp;
   <a href="#derleme-ve-kurulum">Derleme ve kurulum</a> &nbsp; · &nbsp;
   <a href="PRIVACY.md#türkçe">Gizlilik</a> &nbsp; · &nbsp;
   <a href="README.md">English</a>

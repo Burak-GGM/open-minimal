@@ -1,6 +1,6 @@
 # OpenMinimal · Ribbon
 
-Created with the built-in image_gen tool for the feature graphic, README and video background. The interface and app icons in the screenshots come from the Android emulator.
+Created with the built-in image_gen tool for the feature graphic and README. The interface and app icons in the screenshots come from the Android emulator.
 
 ## Prompt
 

@@ -91,10 +91,6 @@ def check_listing():
         check_graphic(shot, (1440, 2560))
         assert shot.stat().st_size <= 8 * 1024**2, shot
         assert 0 < len(descriptions.get(shot.name, "").strip()) <= 140, shot
-    for locale in ("en", "tr"):
-        video = STORE / "video" / f"openminimal-{locale}.mp4"
-        with video.open("rb") as stream:
-            assert stream.read(8)[4:] == b"ftyp", video
 
 
 def check_preset_artwork(bundle):
@@ -153,7 +149,6 @@ def play_kit(version, source):
     files.extend(sorted(PHONE.glob("*.png")))
     files.extend(sorted(ALTERNATIVES.glob("*.png")))
     files.append(ALT_TEXT)
-    files.extend(STORE / "video" / f"openminimal-{locale}.mp4" for locale in ("en", "tr"))
     path = OUT / f"OpenMinimal-{version}-play-kit.zip"
     hashes = []
     with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED) as z:
