@@ -1,0 +1,17 @@
+Ordne jede App in einem vertrauten Android-Raster an oder behalte deine Favoriten in einer vertikalen Liste. OpenMinimal speichert beide Layouts getrennt, sodass du jederzeit einen neuen Look ausprobieren und zu deiner gewohnten Anordnung zurückkehren kannst.
+
+Starte mit einem von acht kostenlosen Designs im Offline-Preset-Store. Sieh dir ein Raster oder eine Liste in der Vorschau an und behalte dein eigenes Hintergrundbild oder nutze den passenden Hintergrund direkt in OpenMinimal. Der Store ist bei der Einrichtung oder in den Einstellungen erreichbar; sein Symbol im App-Drawer lässt sich bei Bedarf ausblenden.
+
+Ziehe im Raster ein Symbol an eine freie Stelle, lege es auf einer anderen App ab, um einen Ordner zu erstellen, oder halte den Hintergrund gedrückt, um ein Widget hinzuzufügen. In der Liste wischst du mit dem Daumen über das Alphabet, um schnell zu einer App zu springen. Halte einen Favoriten gedrückt, um ihn zu entfernen.
+
+Wähle zwischen Minimal, Android, Glass und Vivid. Kombiniere Standard-Android-Symbole mit Glass-Flächen, wechsle zu Monochrom oder zeige nur Text an. Passe Dock, Beschriftungen, Schriftarten und Suchleiste in deinem eigenen Tempo an.
+
+Durchsuche installierte Apps offline. Optionale Funktionen umfassen Kontakte, Kalender-Widgets, Mediensteuerung, Benachrichtigungsvorschauen und Fokus-Zeitpläne. Wähle in den Einstellungen nur aus, was du wirklich brauchst, und exportiere dein Layout in eine eigene Backup-Datei.
+
+OpenMinimal enthält keine Werbung, keine Tracker und erfordert kein Konto. Websuchen werden in anderen Apps geöffnet. Das Ausblenden einer App ändert nur ihre Sichtbarkeit im Launcher.
+
+Bedienungshilfe (AccessibilityService)
+Wenn du es aktivierst, nutzt OpenMinimal die AccessibilityService-API von Android ausschließlich zum Sperren des Bildschirms per Doppeltipp oder zum Öffnen der Benachrichtigungsleiste auf deine Geste hin. Der Dienst liest keine Bildschirminhalte, Tastatureingaben oder Ereignisse und kann jederzeit in den Android-Einstellungen deaktiviert werden.
+
+Support und Datenschutz
+burakserce001@gmail.com

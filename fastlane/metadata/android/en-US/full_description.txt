@@ -1,0 +1,17 @@
+Give each app a place on a familiar Android grid or keep your favorites in a vertical list. OpenMinimal remembers the two layouts separately. Try a new look and come back to the arrangement you know.
+
+Start with one of eight free looks in the offline Preset Store. Preview a grid or a list, then keep your wallpaper or use the matching background inside OpenMinimal. Open the store during setup or in Settings. You can hide its app drawer icon.
+
+On the grid, drag an icon into an empty space, drop it on another app to make a folder, or hold the background to add a widget. In the list, slide a thumb along the alphabet to reach an app. Hold a favorite to remove it.
+
+Choose Minimal, Android, Glass or Vivid. Keep stock Android icons with Glass panels, switch to monochrome, or use text alone. Tune the dock, labels, fonts and search bar at your own pace. In optional Advanced setup, preview the search bar, icons, app drawer and more. You can turn off Glass frames without changing the dock.
+
+Search installed apps offline. Optional features include contacts, calendar widgets, media controls, notification previews and Focus schedules. Pick what you need in Settings. You can export your layout to a file you control.
+
+OpenMinimal has no ads, trackers or account requirement. Web searches open in other apps. Hiding an app only changes where it appears in the launcher.
+
+Accessibility service
+If you enable it, OpenMinimal uses Android’s AccessibilityService API to lock the screen on a double tap or open the notification panel in response to your gesture. The service does not read screen content, keystrokes or accessibility events. You can disable it in Android settings.
+
+Support and privacy
+burakserce001@gmail.com

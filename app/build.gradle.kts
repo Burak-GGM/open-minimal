@@ -54,6 +54,12 @@ android {
         generateLocaleConfig = true
     }
 
+    // Omit Google's encrypted dependency metadata block so F-Droid and IzzyOnDroid accept the APK.
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
+    }
+
     signingConfigs {
         if (releaseKeys != null) create("release") {
             storeFile = file(releaseKeys.getProperty("storeFile"))
