@@ -79,4 +79,22 @@ class HomePresetTest {
         val app = AppEntry("notes", "notes", "Notes")
         assertEquals(listOf(app), OnboardingSelection.available(LauncherSettings(), listOf(store, app)))
     }
+
+    @Test fun darkPresetsApplyDarkThemeModeAndLightPresetsApplyLightThemeMode() {
+        val expected = mapOf(
+            "classic" to ThemeMode.LIGHT,
+            "glass" to ThemeMode.DARK,
+            "dusk" to ThemeMode.DARK,
+            "bloom" to ThemeMode.DARK,
+            "graphite" to ThemeMode.DARK,
+            "sand" to ThemeMode.LIGHT,
+            "carbon" to ThemeMode.DARK,
+            "amber" to ThemeMode.DARK,
+        )
+        assertEquals(expected.keys, catalog.map { it.id }.toSet())
+        for (preset in catalog) {
+            val applied = preset.applyTo(LauncherSettings(onboardingCompleted = true, themeMode = ThemeMode.SYSTEM), true)
+            assertEquals("Unexpected themeMode for ${preset.id}", expected.getValue(preset.id), applied.themeMode)
+        }
+    }
 }

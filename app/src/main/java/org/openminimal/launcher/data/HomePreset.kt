@@ -27,7 +27,7 @@ data class HomePreset(
     val backdrop: HomeBackdrop,
     val layout: LayoutMode,
     val style: LauncherStyle,
-    val theme: ThemeMode = ThemeMode.LIGHT,
+    val theme: ThemeMode = ThemeMode.DARK,
     val appearance: AppearanceSettings = AppearanceSettings(),
     val gridLabels: Boolean = true,
     val textOnly: Boolean = false,
@@ -81,7 +81,7 @@ object PresetCatalog {
     val entries = listOf(
         HomePreset(
             "classic", R.string.catalog_classic, R.string.catalog_classic_detail, R.drawable.store_preview_classic,
-            HomeBackdrop.TERRACE, LayoutMode.GRID, LauncherStyle.ANDROID,
+            HomeBackdrop.TERRACE, LayoutMode.GRID, LauncherStyle.ANDROID, ThemeMode.LIGHT,
             appearance = AppearanceSettings(showDockLabels = true),
         ),
         HomePreset(
@@ -91,7 +91,7 @@ object PresetCatalog {
         ),
         HomePreset(
             "dusk", R.string.catalog_dusk, R.string.catalog_dusk_detail, R.drawable.store_preview_list,
-            HomeBackdrop.DUSK, LayoutMode.VERTICAL, LauncherStyle.ANDROID,
+            HomeBackdrop.DUSK, LayoutMode.VERTICAL, LauncherStyle.ANDROID, ThemeMode.DARK,
         ),
         HomePreset(
             "bloom", R.string.catalog_bloom, R.string.catalog_bloom_detail, R.drawable.store_preview_vivid,
@@ -101,23 +101,23 @@ object PresetCatalog {
         ),
         HomePreset(
             "graphite", R.string.catalog_graphite, R.string.catalog_graphite_detail, R.drawable.store_preview_mono,
-            HomeBackdrop.CARBON, LayoutMode.GRID, LauncherStyle.MINIMAL,
+            HomeBackdrop.CARBON, LayoutMode.GRID, LauncherStyle.MINIMAL, ThemeMode.DARK,
             appearance = mono, gridLabels = false, iconScale = 1.16f,
         ),
         HomePreset(
             "sand", R.string.catalog_sand, R.string.catalog_sand_detail, R.drawable.store_preview_minimal,
-            HomeBackdrop.SAND, LayoutMode.VERTICAL, LauncherStyle.MINIMAL,
+            HomeBackdrop.SAND, LayoutMode.VERTICAL, LauncherStyle.MINIMAL, ThemeMode.LIGHT,
             appearance = AppearanceSettings(searchBarPosition = SearchBarPosition.HIDDEN, font = LauncherFont.SERIF, labelShadow = false),
             textOnly = true,
         ),
         HomePreset(
             "carbon", R.string.catalog_carbon, R.string.catalog_carbon_detail, R.drawable.store_preview_carbon,
-            HomeBackdrop.CARBON, LayoutMode.VERTICAL, LauncherStyle.MINIMAL,
+            HomeBackdrop.CARBON, LayoutMode.VERTICAL, LauncherStyle.MINIMAL, ThemeMode.DARK,
             appearance = mono, iconScale = 1.16f,
         ),
         HomePreset(
             "amber", R.string.catalog_amber, R.string.catalog_amber_detail, R.drawable.store_preview_extra,
-            HomeBackdrop.DUSK, LayoutMode.VERTICAL, LauncherStyle.ANDROID,
+            HomeBackdrop.DUSK, LayoutMode.VERTICAL, LauncherStyle.ANDROID, ThemeMode.DARK,
             appearance = AppearanceSettings(iconTreatment = IconTreatment.MONOCHROME, accentColor = AccentColor.AMBER),
         ),
     )
