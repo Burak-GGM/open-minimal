@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Privacy by construction: accessibilityEventTypes is left out on purpose (none requested) and window content is never retrieved, so the
+     service receives nothing from the screen. It exists only to perform global actions on request. -->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:canRetrieveWindowContent="false"
+    android:canPerformGestures="false"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:targetApi="s"
+    android:isAccessibilityTool="false"
+    android:description="@string/accessibility_service_description" />

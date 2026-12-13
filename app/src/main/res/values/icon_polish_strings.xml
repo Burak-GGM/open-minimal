@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="icon_synthesize_monochrome">Generate themed icons for unsupported apps</string>
+    <string name="icon_synthesize_monochrome_summary">Themed icons only: make a one-colour icon for apps without a monochrome layer. Off leaves those apps in their own colours.</string>
+    <string name="edit_app_icons_suggested">Suggested</string>
+    <string name="edit_app_icons_all">All icons</string>
+</resources>

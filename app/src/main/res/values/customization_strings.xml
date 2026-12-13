@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Top-level Lawnchair-style settings categories -->
+    <string name="settings_home_screen">Home screen</string>
+    <string name="settings_dock">Dock</string>
+    <string name="settings_drawer">App drawer</string>
+    <string name="settings_search">Search</string>
+    <string name="settings_icons">Icons</string>
+    <string name="settings_fonts_and_colors">Fonts and colors</string>
+    <string name="settings_gestures">Gestures</string>
+
+    <!-- Root summaries -->
+    <string name="summary_fonts_colors">%1$s · %2$s · %3$s</string>
+
+    <!-- Section labels & reset -->
+    <string name="settings_section_layout_mode">Layout</string>
+    <string name="settings_section_home_grid">Grid and spacing</string>
+    <string name="settings_section_home_list">List options</string>
+    <string name="settings_section_dock_visibility">Visibility and labels</string>
+    <string name="settings_section_dock_style">Appearance and size</string>
+    <string name="settings_section_drawer_display">Display</string>
+    <string name="settings_section_search_bar">Home search bar</string>
+    <string name="settings_section_search_behavior">Search behavior</string>
+    <string name="settings_section_icon_style">Icon style</string>
+    <string name="settings_section_labels">Labels</string>
+    <string name="settings_section_colors">Theme and accent</string>
+    <string name="settings_section_typography">Typography</string>
+    <string name="settings_section_gestures_home">Home gestures</string>
+    <string name="settings_section_display_system">Display</string>
+    <string name="language_title">Language</string>
+    <string name="error_cannot_open_language_settings">Language settings could not be opened on this device.</string>
+    <string name="settings_section_accessibility">Accessibility</string>
+    <string name="settings_section_privacy">Privacy and offline</string>
+    <string name="settings_section_about">About</string>
+    <string name="action_reset_section">Reset this section</string>
+    <string name="value_dp">%1$d dp</string>
+    <string name="value_percent">%1$d%%</string>
+
+    <!-- Preview labels -->
+    <string name="preview_home">Home</string>
+    <string name="preview_drawer">App drawer</string>
+
+    <!-- Icons & labels -->
+    <string name="icon_size_home">Home icon size</string>
+    <string name="icon_size_drawer">Drawer icon size</string>
+    <string name="icon_size_dock">Dock icon size</string>
+    <string name="show_home_labels">Show home labels</string>
+    <string name="show_home_labels_summary">Display app names under icons on the home grid.</string>
+    <string name="show_drawer_labels">Show drawer labels</string>
+    <string name="show_drawer_labels_summary">Display app names under icons in the app drawer.</string>
+    <string name="label_size">Label size</string>
+    <string name="label_color">Label color</string>
+    <string name="label_color_auto">Auto</string>
+    <string name="label_color_white">White</string>
+    <string name="label_color_black">Black</string>
+    <string name="label_color_accent">Accent</string>
+    <string name="label_shadow">Label shadow</string>
+    <string name="label_shadow_summary">Adds a soft shadow behind light labels over the wallpaper.</string>
+    <string name="home_text_only">Text-only home grid</string>
+    <string name="home_text_only_summary">Hide icons on the home grid and show app names only.</string>
+
+    <!-- Fonts & colors -->
+    <string name="font_family">Font family</string>
+    <string name="font_system">System</string>
+    <string name="font_sans">Sans</string>
+    <string name="font_serif">Serif</string>
+    <string name="font_monospace">Monospace</string>
+    <string name="font_rounded">Rounded</string>
+    <string name="font_condensed">Condensed</string>
+    <string name="font_device_note">Uses fonts already installed on your device.</string>
+
+    <string name="accent_color">Accent color</string>
+    <string name="accent_style">Follow style</string>
+    <string name="accent_wallpaper">Wallpaper</string>
+    <string name="accent_wallpaper_note">Uses Material You wallpaper colors on Android 12+, or violet on older versions.</string>
+    <string name="accent_palette_label">Color swatches</string>
+    <string name="accent_violet">Violet</string>
+    <string name="accent_blue">Blue</string>
+    <string name="accent_teal">Teal</string>
+    <string name="accent_green">Green</string>
+    <string name="accent_amber">Amber</string>
+    <string name="accent_coral">Coral</string>
+    <string name="accent_rose">Rose</string>
+    <string name="accent_slate">Slate</string>
+
+    <!-- Search -->
+    <string name="search_bar_position">Search bar position</string>
+    <string name="search_position_bottom">Bottom</string>
+    <string name="search_position_top">Top</string>
+    <string name="search_position_hidden">Hidden</string>
+    <string name="search_bar_corner">Corner style</string>
+    <string name="search_corner_style">Follow style</string>
+    <string name="search_corner_pill">Pill</string>
+    <string name="search_corner_rounded">Rounded</string>
+    <string name="search_corner_square">Square</string>
+    <string name="search_offline_note">Web search handoff is off while Offline mode is enabled in General and about.</string>
+
+    <!-- Dock -->
+    <string name="dock_position">Dock position</string>
+    <string name="dock_position_bottom">Bottom</string>
+    <string name="dock_position_top">Top</string>
+    <string name="dock_max_icons">Max icons in dock</string>
+    <string name="bar_order">Bar order</string>
+    <string name="bar_order_summary">Applies when dock and search bar are on the same edge.</string>
+    <string name="bar_order_dock_above_search">Dock above search</string>
+    <string name="bar_order_search_above_dock">Search above dock</string>
+    <string name="dock_background_opacity">Background opacity</string>
+    <string name="dock_corner_radius">Corner radius</string>
+
+    <!-- Gestures -->
+    <string name="gesture_double_tap">Double-tap empty space</string>
+    <string name="gesture_swipe_down">Swipe down on home</string>
+    <string name="gesture_vertical_scroll_note">Swipe up in Vertical List to scroll from favorites into all apps.</string>
+    <string name="gesture_vertical_swipe_left">Swipe left on home</string>
+    <string name="gesture_vertical_swipe_right">Swipe right on home</string>
+    <string name="gesture_vertical_horizontal_note">Horizontal swipes start away from screen edges so the A–Z index, app row swipes, and Android Back gestures keep working.</string>
+    <string name="gesture_swipe_up">Swipe up on home</string>
+    <string name="gesture_action_none">None</string>
+    <string name="gesture_action_drawer">Open all apps</string>
+    <string name="gesture_action_search">Open search</string>
+    <string name="gesture_action_settings">Open settings</string>
+    <string name="gesture_action_notifications">Open notifications</string>
+    <string name="gesture_long_press_note">Touch and hold empty space always opens the Home menu for wallpaper, widgets, and settings.</string>
+    <string name="gesture_notifications_note">Opening notifications uses the screen lock accessibility service when it is on, and otherwise Android’s status bar service when your device permits it.</string>
+    <string name="settings_section_feedback">Feedback</string>
+    <string name="gesture_haptic_feedback">Haptic feedback</string>
+    <string name="gesture_haptic_feedback_summary">Subtle vibrations for gestures, folders, and drags. Follows your device’s touch feedback setting.</string>
+    <string name="error_cannot_open_notifications">Notifications could not be opened on this device.</string>
+
+    <!-- General -->
+    <string name="hide_status_bar">Hide status bar on home</string>
+    <string name="hide_status_bar_summary">Hides the top status bar on the home screen. Swipe from the top edge to peek.</string>
+
+    <!-- Lock screen gesture (opt-in accessibility service) -->
+    <string name="accessibility_service_label">OpenMinimal screen lock</string>
+    <string name="accessibility_service_description">Lets OpenMinimal lock the screen when you double-tap empty space on the home screen, and pull down the notification shade when you swipe down. It reads nothing: it cannot see your screen, what you type or your notifications, and all it can do is press Lock screen or Notifications for you. It stays off until you turn it on.</string>
+    <string name="gesture_action_lock_screen">Lock screen</string>
+    <string name="gesture_lock_access_title">Lock screen access</string>
+    <string name="gesture_lock_access_on">On · Tap to manage in accessibility settings</string>
+    <string name="gesture_lock_access_off">Off · Locking needs an accessibility service. It reads nothing from your screen. Tap to open accessibility settings.</string>
+    <string name="gesture_lock_note">Android only lets an app lock the screen through an accessibility service. OpenMinimal’s asks for no events and no screen content, it only presses Lock screen, and Notifications for the swipe down when it is on.</string>
+    <string name="gesture_lock_sheet_title">Allow home screen gestures?</string>
+    <string name="gesture_lock_sheet_body">OpenMinimal uses Android’s accessibility service to lock the screen on a double tap or open the notification panel when you request it. It does not read screen content, keystrokes or accessibility events. No data from this service is stored or shared. You can turn it off at any time in Android accessibility settings.</string>
+    <string name="gesture_lock_sheet_open">Agree and continue</string>
+    <string name="gesture_lock_sheet_dismiss">Not now</string>
+    <string name="error_cannot_open_accessibility">Accessibility settings could not be opened on this device.</string>
+</resources>

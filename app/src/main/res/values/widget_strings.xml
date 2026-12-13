@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Picker -->
+    <string name="widget_picker_title">Widgets</string>
+    <string name="widget_picker_loading">Loading widgets…</string>
+    <string name="widget_picker_empty">No widgets are available from your installed apps.</string>
+    <string name="widget_picker_add_label">Add to home</string>
+    <string name="widget_picker_added">Added</string>
+    <plurals name="widget_picker_vertical_rows">
+        <item quantity="one">%1$d row tall</item>
+        <item quantity="other">%1$d rows tall</item>
+    </plurals>
+    <!-- %1$d columns, %2$d rows -->
+    <string name="widget_size_cells">%1$d × %2$d</string>
+    <!-- %1$s widget name, %2$d columns, %3$d rows -->
+    <string name="widget_picker_item_description">%1$s, %2$d by %3$d</string>
+
+    <!-- A placed widget -->
+    <string name="widget_default_label">Widget</string>
+    <!-- %1$s widget name, %2$d columns, %3$d rows -->
+    <string name="widget_cell_description">%1$s widget, %2$d by %3$d</string>
+    <string name="widget_action_edit">Resize or move</string>
+    <string name="widget_unavailable_title">Widget unavailable</string>
+    <string name="widget_unavailable_body">Its app was removed or is updating.</string>
+    <string name="widget_restored_tap_to_set_up">Tap to set up</string>
+    <string name="widget_restored_app_missing">App not installed</string>
+    <string name="widget_restored_set_up_action">Set up widget</string>
+    <!-- %1$s widget name, %2$s app name, %3$d columns, %4$d rows -->
+    <string name="widget_restored_description">%1$s widget placeholder from %2$s, %3$d by %4$d. Tap to set up.</string>
+    <!-- %1$s widget name, %2$s app name, %3$d columns, %4$d rows -->
+    <string name="widget_restored_missing_description">%1$s widget placeholder from %2$s, %3$d by %4$d. App not installed.</string>
+    <!-- %1$s widget name, %2$s app name -->
+    <string name="widget_restored_vertical_description">%1$s widget placeholder from %2$s. Tap to set up.</string>
+    <!-- %1$s widget name, %2$s app name -->
+    <string name="widget_restored_vertical_missing_description">%1$s widget placeholder from %2$s. App not installed.</string>
+
+    <!-- Edit mode -->
+    <string name="widget_action_wider">Wider</string>
+    <string name="widget_action_narrower">Narrower</string>
+    <string name="widget_action_taller">Taller</string>
+    <string name="widget_action_shorter">Shorter</string>
+    <string name="widget_action_move_left">Move left</string>
+    <string name="widget_action_move_right">Move right</string>
+    <string name="widget_action_move_up">Move up</string>
+    <string name="widget_action_move_down">Move down</string>
+    <string name="widget_action_settings">Widget settings</string>
+    <string name="widget_action_remove">Remove widget</string>
+    <string name="widget_action_done">Done</string>
+    <string name="widget_handle_start">Resize handle, start edge</string>
+    <string name="widget_handle_end">Resize handle, end edge</string>
+    <string name="widget_handle_top">Resize handle, top edge</string>
+    <string name="widget_handle_bottom">Resize handle, bottom edge</string>
+
+    <!-- Results -->
+    <string name="widget_event_added">Widget added</string>
+    <string name="widget_event_no_room">No room on the home screen for this widget</string>
+    <string name="widget_event_provider_missing">That widget is no longer available</string>
+    <string name="widget_event_bind_denied">Widget was not allowed</string>
+    <string name="widget_event_configure_cancelled">Widget setup was cancelled</string>
+    <string name="widget_event_launch_failed">Could not start widget setup</string>
+    <string name="widget_event_busy">Finish the widget you are adding first</string>
+    <string name="widget_event_removed">Widget removed</string>
+    <string name="widget_event_move_failed">Could not save the widget move</string>
+
+    <!-- At a Glance (built-in widget) -->
+    <string name="widget_at_a_glance_label">At a Glance</string>
+    <string name="widget_at_a_glance_description">Today\'s date, next alarm and battery</string>
+    <string name="widget_at_a_glance_open_calendar">Open calendar</string>
+    <!-- %1$s event title, %2$s start time -->
+    <string name="widget_at_a_glance_event">%1$s · %2$s</string>
+    <!-- %1$s event title currently happening -->
+    <string name="widget_at_a_glance_event_now">%1$s · Now</string>
+    <!-- %1$s weekday and time of the next alarm -->
+    <string name="widget_at_a_glance_alarm">Alarm %1$s</string>
+    <!-- %1$d battery percent -->
+    <string name="widget_at_a_glance_charging">Charging %1$d%%</string>
+    <string name="widget_at_a_glance_battery_low">Battery %1$d%%</string>
+    <string name="widget_event_already_placed">At a Glance is already on your home screen</string>
+    <string name="at_a_glance_date_format_title">Date format</string>
+    <string name="at_a_glance_date_format_default">Default</string>
+    <string name="at_a_glance_date_format_short">Short</string>
+    <string name="at_a_glance_date_format_long">Long</string>
+    <string name="at_a_glance_show_alarm_title">Next alarm</string>
+    <string name="at_a_glance_show_alarm_summary">Show alarms coming up within 12 hours</string>
+    <string name="at_a_glance_show_calendar_title">Upcoming calendar event</string>
+    <string name="at_a_glance_show_calendar_summary">Show the next event within 3 hours (reads local calendar)</string>
+    <string name="at_a_glance_calendar_permission_denied">Calendar access is needed to show upcoming events</string>
+    <string name="at_a_glance_show_battery_title">Battery while charging</string>
+    <string name="at_a_glance_show_battery_summary">Show charging progress and low battery</string>
+    <string name="at_a_glance_tap_calendar_title">Tap date to open calendar</string>
+    <string name="at_a_glance_tap_calendar_summary">Open your calendar app when tapping At a Glance</string>
+
+    <!-- Picker (search, tabs, groups) -->
+    <string name="widget_picker_search">Search</string>
+    <string name="widget_picker_clear_search">Clear search</string>
+    <string name="widget_picker_tab_personal">Personal</string>
+    <string name="widget_picker_tab_work">Work</string>
+    <string name="widget_picker_no_matches">No widgets match your search</string>
+    <string name="widget_picker_expand">Show widgets</string>
+    <string name="widget_picker_collapse">Hide widgets</string>
+    <plurals name="widget_picker_count">
+        <item quantity="one">%1$d widget</item>
+        <item quantity="other">%1$d widgets</item>
+    </plurals>
+
+    <!-- Home long-press menu -->
+    <string name="home_menu_wallpapers">Wallpapers</string>
+
+    <!-- Native List-mode widgets -->
+    <string name="widget_native_agenda_label">Calendar &amp; Agenda</string>
+    <string name="widget_native_agenda_description">Today’s date and upcoming local calendar events in a native card</string>
+    <string name="widget_native_agenda_enable">Allow calendar</string>
+    <string name="widget_native_agenda_permission_hint">Allow calendar access to show upcoming events here.</string>
+    <string name="widget_native_agenda_permission_needed">Calendar permission is required to show events.</string>
+    <string name="widget_native_agenda_empty">No upcoming events — enjoy your day.</string>
+    <string name="widget_native_agenda_all_day">All day</string>
+    <string name="widget_native_agenda_now">Now</string>
+    <string name="widget_native_agenda_tomorrow">Tomorrow · %1$s</string>
+    <string name="widget_native_agenda_preview_event">Team sync</string>
+
+    <string name="widget_native_media_label">Music &amp; Media</string>
+    <string name="widget_native_media_description">Now-playing controls for Spotify, YouTube Music and other players, plus quick launch when idle</string>
+    <string name="widget_native_media_idle">Nothing playing right now</string>
+    <string name="widget_native_media_connect_hint">Allow notification access to control active music</string>
+    <string name="widget_native_media_connect">Connect</string>
+    <string name="widget_native_media_preview_sub">Spotify · YouTube Music · Apple Music</string>
+
+    <string name="widget_native_ai_label">AI Assistant Hub</string>
+    <string name="widget_native_ai_description">Quick access to your installed AI apps, voice and search, completely offline</string>
+    <string name="widget_native_ai_voice">Voice</string>
+    <string name="widget_native_ai_empty">Install ChatGPT, Gemini, Claude or Perplexity to pin them here automatically.</string>
+
+    <string name="widget_native_screen_time_label">Screen Time &amp; Focus</string>
+    <string name="widget_native_screen_time_description">Today’s screen time, daily goal progress and 1-tap Focus timers</string>
+    <string name="widget_native_screen_time_grant_hint">Tap to view Focus tools or grant usage access</string>
+    <plurals name="widget_native_screen_time_opens">
+        <item quantity="one">%1$d app open today</item>
+        <item quantity="other">%1$d app opens today</item>
+    </plurals>
+</resources>

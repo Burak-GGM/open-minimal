@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_edit_favorites">Favorileri düzenle</string>
+    <string name="action_add_common_apps">Temel uygulamaları ekle</string>
+    <string name="home_favorites_card_title">Favorilerinizi oluşturun</string>
+    <string name="home_favorites_card_body_empty">En sık açtığınız uygulamaları seçin. Başparmağınızın erişebileceği yerde kalırlar.</string>
+    <string name="favorites_editor_title">Favorileri düzenle</string>
+    <string name="favorites_editor_current">Favorileriniz</string>
+    <string name="favorites_editor_current_empty">Henüz favori yok. Aşağıdan uygulama ekleyin.</string>
+    <string name="favorites_editor_available">Uygulama ekle</string>
+    <string name="favorites_editor_done">Bitti</string>
+    <string name="home_settings_menu">Ana ekran ayarları</string>
+    <string name="action_voice_search">Sesli arama</string>
+</resources>

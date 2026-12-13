@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="folder_default_name">Klasör</string>
+    <plurals name="folder_content_description">
+        <item quantity="one">%1$s klasörü, %2$d uygulama</item>
+        <item quantity="other">%1$s klasörü, %2$d uygulama</item>
+    </plurals>
+    <string name="folder_options_label">Klasör seçeneklerini göster</string>
+    <string name="folder_rename_action">Yeniden adlandır</string>
+    <string name="folder_remove_action">Klasörü kaldır</string>
+    <string name="folder_name_hint">Klasör adı</string>
+    <string name="folder_add_to_action">Klasöre ekle…</string>
+    <string name="folder_add_to_title">%1$s uygulamasını klasöre ekle</string>
+    <string name="folder_existing_section">Mevcut klasörler</string>
+    <string name="folder_create_with_section">Şununla klasör oluştur</string>
+    <string name="folder_move_out_action">Klasörden çıkar</string>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d uygulama</item>
+        <item quantity="other">%1$d uygulama</item>
+    </plurals>
+    <string name="folder_close">Klasörü kapat</string>
+
+    <plurals name="folder_unread_state">
+        <item quantity="one">%1$d bildirim</item>
+        <item quantity="other">%1$d bildirim</item>
+    </plurals>
+</resources>

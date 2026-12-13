@@ -1,0 +1,16 @@
+<resources>
+    <string name="privacy_policy_title">Gizlilik politikası</string>
+    <string name="privacy_policy_summary">Cihazınızdaki veriler, izinler ve destek</string>
+    <string name="privacy_intro">OpenMinimal · 13 Aralık 2026\nOpenMinimal hesap gerektirmez, reklam veya analiz aracı içermez. Başlatıcı verilerini toplayan bir sunucumuz yoktur.</string>
+    <string name="privacy_local">Bu cihazda</string>
+    <string name="privacy_local_body">Başlatıcı, ana ekranı ve arama sonuçlarını oluşturmak için uygulamaları, profilleri, simgeleri ve kısayolları okur. Düzenler, özel simgeler, gizli uygulama kimlikleri, Odak ayarları ve açılış geçmişi uygulama alanında saklanır. Kimlik doğrulamayı Android gerçekleştirir. OpenMinimal parmak izinizi veya PIN kodunuzu almaz.</string>
+    <string name="privacy_permissions">İsteğe bağlı erişim</string>
+    <string name="privacy_permissions_body">Kişi adları ve numaraları yerel aramada kullanılır. Takvim etkinlikleri seçtiğiniz widget’larda gösterilir. Kullanım erişimi ekran süresi ve sınırlar içindir. Bildirim erişimi rozetler ve medya denetimleri sağlar. Önizlemeleri de açarsanız başlıklar, mesajlar, resimler ve işlemler bellekte tutulur. İsteğe bağlı erişilebilirlik hizmeti hareketinizle ekranı kilitler veya bildirimleri açar. Ekranınızı veya klavyenizi okumaz. İzinleri Android ayarlarından geri alabilirsiniz.</string>
+    <string name="privacy_sharing">Başka bir uygulama seçtiğinizde</string>
+    <string name="privacy_sharing_body">Web ve sesli arama, aramalar, mesajlar, üçüncü taraf widget’ları ve dosya paylaşımı seçtiğiniz diğer uygulamaları veya sağlayıcıları kullanır. İşleminiz için gereken sorguyu, telefon numarasını veya dosyayı alabilir ve kendi politikalarını uygulayabilirler. Çevrimdışı mod web aramasına yönlendirmeyi kapatır. Diğer uygulamaları denetleyemez. Tanılama bilgileri yalnızca isteğinizle kopyalanır.</string>
+    <string name="privacy_delete">Saklama ve silme</string>
+    <string name="privacy_delete_body">Yerel verileri silmek için OpenMinimal depolama alanını temizleyin veya uygulamayı kaldırın. Dışa aktarılan yedekler şifrelenmez ve gizli uygulama kimlikleriyle açılış sayılarını içerebilir. Buluttaki kopyalar dâhil yedeklerinizi ayrıca silin. Desteğe e-posta gönderirseniz adresiniz ve mesajınız talebinizi yanıtlamak için kullanılır. Aynı adresten silinmesini isteyebilirsiniz.</string>
+    <string name="privacy_contact">OpenMinimal destek ve gizlilik</string>
+    <string name="notification_disclosure">Android bildirim erişimiyle OpenMinimal arka plandayken de bildirimleri sayabilir ve medya denetimlerini gösterebilir. Önizlemeleri açarsanız ana ekranda göstermek için başlıkları, mesajları, resimleri ve işlemleri de okur. Bunlar bellekte tutulur, bize gönderilmez. Erişimi Android ayarlarından kaldırabilirsiniz.</string>
+    <string name="access_continue">Kabul et ve devam et</string>
+</resources>

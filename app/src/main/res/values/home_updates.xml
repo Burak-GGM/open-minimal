@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_edit_favorites">Edit favorites</string>
+    <string name="action_add_common_apps">Add common apps</string>
+    <string name="home_favorites_card_title">Build your favorites</string>
+    <string name="home_favorites_card_body_empty">Pick the apps you open most. They stay here, within thumb reach.</string>
+    <string name="favorites_editor_title">Edit favorites</string>
+    <string name="favorites_editor_current">Your favorites</string>
+    <string name="favorites_editor_current_empty">No favorites yet. Add apps below.</string>
+    <string name="favorites_editor_available">Add apps</string>
+    <string name="favorites_editor_done">Done</string>
+    <string name="home_settings_menu">Home settings</string>
+    <string name="action_voice_search">Voice search</string>
+</resources>

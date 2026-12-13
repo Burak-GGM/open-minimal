@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Opt-in notification previews (Vertical favorites and the app popup). -->
+    <string name="notification_previews_title">Bildirim önizlemeleri</string>
+    <string name="notification_previews_summary_off">Kapalı: yalnızca uygulama başına bildirim sayısı okunur. Açıldığında en yeni bildirim her favorinin altında ve uygulama menüsünde görünür. Başlık ve metin yalnızca bu telefonun belleğinde tutulur; asla kaydedilmez veya bir yere gönderilmez.</string>
+    <string name="notification_previews_summary_on">En yeni bildirim favorilerin altında ve uygulama menüsünde gösteriliyor. Başlık ve metin yalnızca bu telefonun belleğinde tutulur; asla kaydedilmez veya bir yere gönderilmez.</string>
+    <string name="notification_previews_summary_needs_access">Android bildirim erişimi gerektirir. Başlık ve metin yalnızca bu telefonun belleğinde tutulur; asla kaydedilmez veya bir yere gönderilmez.</string>
+    <string name="notification_dots_summary_active_previews">Okunmamış bildirimi olan simgelerde bildirim noktaları gösteriliyor. Bildirim önizlemeleri açık olduğundan başlık ve metin de yalnızca bellekte okunur.</string>
+    <string name="icon_tinted_dots_title">Noktalar simge rengini alsın</string>
+    <string name="icon_tinted_dots_summary">Her bildirim noktasını uygulama simgesinin ana rengiyle boyar.</string>
+    <string name="notification_card_title">Bildirimler</string>
+    <string name="notification_more">+%d</string>
+    <string name="notification_age_now">şimdi</string>
+    <string name="notification_age_minutes">%d dk</string>
+    <string name="notification_age_hours">%d sa</string>
+    <string name="notification_age_days">%d g</string>
+    <string name="notification_preview_description">Bildirim: %1$s, %2$s</string>
+    <string name="notification_preview_dismiss">Bildirimi kapat</string>
+    <string name="notification_preview_show_actions">Bildirim eylemlerini göster</string>
+    <string name="notification_action_failed">Bu bildirim eylemi çalıştırılamadı.</string>
+</resources>

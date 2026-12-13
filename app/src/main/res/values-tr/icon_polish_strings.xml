@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="icon_synthesize_monochrome">Desteklenmeyen uygulamalar için temalı simge üret</string>
+    <string name="icon_synthesize_monochrome_summary">Yalnızca temalı simgelerde: tek renkli katmanı olmayan uygulamalar için tek renkli simge oluşturur. Kapalıyken bu uygulamalar kendi renklerinde kalır.</string>
+    <string name="edit_app_icons_suggested">Önerilen</string>
+    <string name="edit_app_icons_all">Tüm simgeler</string>
+</resources>

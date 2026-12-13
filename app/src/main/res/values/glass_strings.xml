@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="glass_effects">Glass effects</string>
+    <string name="glass_blur">Blur</string>
+    <string name="glass_blur_summary">Soften the wallpaper on Android 12 and newer. Follows system availability and Reduce transparency.</string>
+    <string name="glass_blur_strength">Blur strength</string>
+    <string name="glass_blur_light">Light</string>
+    <string name="glass_blur_medium">Medium</string>
+    <string name="glass_blur_strong">Strong</string>
+</resources>

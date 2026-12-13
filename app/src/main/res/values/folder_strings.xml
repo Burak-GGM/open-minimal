@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default name for a newly created folder -->
+    <string name="folder_default_name">Folder</string>
+
+    <!-- Accessibility description for a folder icon on the home screen or dock: %1$s folder name, %2$d app count -->
+    <plurals name="folder_content_description">
+        <item quantity="one">%1$s folder, %2$d app</item>
+        <item quantity="other">%1$s folder, %2$d apps</item>
+    </plurals>
+
+    <!-- Long-press accessibility label on a folder -->
+    <string name="folder_options_label">Show folder options</string>
+
+    <!-- Folder context menu & dialogs -->
+    <string name="folder_rename_action">Rename</string>
+    <string name="folder_remove_action">Remove folder</string>
+    <string name="folder_name_hint">Folder name</string>
+
+    <!-- Non-drag accessibility / menu actions -->
+    <string name="folder_add_to_action">Add to folder…</string>
+    <!-- %1$s app label -->
+    <string name="folder_add_to_title">Add %1$s to folder</string>
+    <string name="folder_existing_section">Existing folders</string>
+    <string name="folder_create_with_section">Create folder with</string>
+    <string name="folder_move_out_action">Move out of folder</string>
+
+    <!-- %1$d number of apps inside a folder -->
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d app</item>
+        <item quantity="other">%1$d apps</item>
+    </plurals>
+
+    <!-- Content description for closing/editing inside an open folder -->
+    <string name="folder_close">Close folder</string>
+
+    <!-- Accessibility state of a folder whose apps have notifications: %1$d unread total -->
+    <plurals name="folder_unread_state">
+        <item quantity="one">%1$d notification</item>
+        <item quantity="other">%1$d notifications</item>
+    </plurals>
+</resources>

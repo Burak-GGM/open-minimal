@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App shortcuts -->
+
+    <!-- Notification dots -->
+    <string name="notification_listener_label">OpenMinimal bildirim noktaları</string>
+    <string name="settings_section_notification_dots">Bildirim noktaları</string>
+    <string name="notification_dots_title">Bildirim noktaları</string>
+    <string name="notification_dots_summary_active">Okunmamış bildirimi olan simgelerde bildirim noktaları gösteriliyor. Yalnızca uygulama başına bildirim sayısı okunur.</string>
+    <string name="notification_dots_summary_granted_off">Bildirim erişimi verildi. Uygulama simgelerinde bildirim noktalarını göstermek için açın.</string>
+    <string name="notification_dots_summary_needs_access">Android bildirim erişimi gerektirir. Yalnızca uygulama başına bildirim sayısı okunur.</string>
+    <string name="notification_dots_count_title">Bildirim sayısını göster</string>
+    <string name="notification_dots_count_summary">Okunmamış bildirim sayısını bildirim noktalarının içinde gösterir.</string>
+    <string name="notification_access_title">Bildirim erişimi</string>
+    <string name="notification_access_granted">Verildi · Sistem ayarlarında yönetmek için dokunun</string>
+    <string name="notification_access_not_granted">Verilmedi · Sistem ayarlarını açmak için dokunun</string>
+    <string name="error_cannot_open_notification_access">Bu cihazda bildirim erişimi ayarları açılamadı.</string>
+
+    <!-- Icon packs -->
+    <string name="settings_section_icon_pack">Simge paketi</string>
+    <string name="icon_pack_title">Simge paketi</string>
+    <string name="icon_pack_picker_title">Simge paketi seç</string>
+    <string name="icon_pack_system_default">Sistem varsayılanı</string>
+    <string name="icon_pack_system_default_summary">Her uygulamanın orijinal Android simgesini kullanır.</string>
+    <string name="icon_pack_none_installed">Uyumlu simge paketi yüklü değil. Burada kullanmak için herhangi bir ADW, Nova veya Lawnchair simge paketi yükleyin.</string>
+    <string name="icon_pack_mask_unsupported">Desteklenmeyen simgelere paket maskesini uygula</string>
+    <string name="icon_pack_mask_unsupported_summary">Temalı olmayan simgeleri etkin paketin arka planını ve maskesini kullanarak biçimlendirir.</string>
+
+    <!-- Per-app edit -->
+    <string name="action_edit_app">Düzenle</string>
+    <string name="edit_app_title">Uygulamayı düzenle</string>
+    <string name="edit_app_label_field">Uygulama adı</string>
+    <string name="edit_app_original_label_hint">Varsayılan: %1$s</string>
+    <string name="edit_app_reset_label">Varsayılan adı geri yükle</string>
+    <string name="edit_app_choose_icon">Simge</string>
+    <string name="edit_app_icon_default_summary">Etkin simge stili kullanılıyor</string>
+    <string name="edit_app_icon_custom_summary">%1$s paketinden özel simge</string>
+    <string name="edit_app_use_default_icon">Varsayılan simgeyi kullan</string>
+    <string name="edit_app_reset_default">Sıfırla</string>
+    <string name="edit_app_save">Kaydet</string>
+    <string name="edit_app_pick_icon_title">%1$s için simge</string>
+    <string name="edit_app_no_icon_packs">Simge paketi yüklü değil. Özel simge seçmek için bir ADW, Nova veya Lawnchair simge paketi yükleyin.</string>
+    <string name="edit_app_search_icons_hint">Pakette simge ara</string>
+    <string name="edit_app_pack_empty">Bu simge paketinde seçilebilecek simge bulunmuyor.</string>
+    <string name="edit_app_no_matching_icons">Aramanızla eşleşen simge yok.</string>
+</resources>

@@ -1,0 +1,84 @@
+OpenMinimal
+Copyright The OpenMinimal contributors
+
+This product includes portions adapted from AOSP Launcher3 / Lawnchair,
+Copyright The Android Open Source Project / Lawnchair,
+licensed under the Apache License, Version 2.0
+(http://www.apache.org/licenses/LICENSE-2.0).
+The logic was rewritten in Kotlin; no source files were copied verbatim.
+
+Files that contain such portions, and what they adapt:
+
+- app/src/main/java/org/openminimal/launcher/data/ReorderSolver.kt
+  Launcher3 celllayout/ReorderAlgorithm.java and celllayout/ViewCluster.kt
+  (push, block-move and nearest-area reorder solution).
+- app/src/main/java/org/openminimal/launcher/ui/home/HomeGeometry.kt
+  Launcher3 CellLayout.java (reorder and folder-creation radii).
+- app/src/main/java/org/openminimal/launcher/ui/home/ClassicGrid.kt
+  Launcher3 Workspace.java (drag-over reorder and folder modes, REORDER_TIMEOUT) and
+  celllayout/ReorderPreviewAnimation.kt (lean hint and rocking preview of displaced items).
+- app/src/main/java/org/openminimal/launcher/ui/components/FolderPreviewLayout.kt
+  Launcher3 folder/ClippedFolderIconLayoutRule.java and folder/PreviewBackground.java
+  (folder preview item layout, clip overlap and accept-scale feedback).
+- app/src/main/java/org/openminimal/launcher/ui/home/FolderGrid.kt
+  Launcher3 folder/FolderGridOrganizer.java (folder grid size per item count, pages) and
+  folder/Folder.java (centerAboutIcon placement, REORDER_DELAY, ON_EXIT_CLOSE_DELAY), and the reveal/scale
+  model of folder/FolderAnimationManager.java (open from and close into the folder icon).
+- app/src/main/java/org/openminimal/launcher/ui/home/FolderOverlay.kt
+  Launcher3 folder/Folder.java and folder/FolderAnimationManager.java (open folder panel, footer name
+  editing, live reorder, closing when a drag leaves it, preview items moving to their cells).
+- app/src/main/java/org/openminimal/launcher/ui/home/HomeDrag.kt
+  Launcher3 folder/FolderIcon.java (drop-into-folder animation duration and target slot).
+- app/src/main/java/org/openminimal/launcher/ui/components/AppContextMenu.kt
+  Launcher3 popup/ArrowPopup.java, popup/PopupContainerWithArrow.java and the popup
+  dimens in res/values/dimens.xml (placement, sizes, collapse threshold, open/close animation),
+  and notification/NotificationItemView.java (the notification card's order and layout).
+- app/src/main/java/org/openminimal/launcher/ui/components/IconDotTint.kt
+  Launcher3 iconloaderlib icons/ColorExtractor.java (findDominantColorByHue, the icon-coloured dot).
+- app/src/main/java/org/openminimal/launcher/ui/home/ClassicHomeLayout.kt and
+  app/src/main/java/org/openminimal/launcher/data/StockHome.kt
+  Values from Launcher3 DeviceProfile.java, res/values/dimens.xml and res/xml/device_profiles.xml
+  (workspace edge, page indicator height, phone icon size and visible-area factor).
+- app/src/main/java/org/openminimal/launcher/data/IconNormalizer.kt
+  Launcher3 iconloaderlib IconNormalizer.java (convex-hull visible-area scale for legacy icons).
+- app/src/main/java/org/openminimal/launcher/ui/components/LetterScrubber.kt
+  Launcher3 views/RecyclerViewFastScroller.java and graphics/FastScrollThumbDrawable.java
+  (popup size, shape, placement and fades; hiding the keyboard while scrolling down).
+- app/src/main/java/org/openminimal/launcher/ui/home/WallpaperOffsets.kt
+  Launcher3 util/WallpaperOffsetInterpolator.java (page span, RTL offset, and page-count easing).
+- app/src/main/java/org/openminimal/launcher/pin/PinItemActivity.kt,
+  app/src/main/java/org/openminimal/launcher/data/PinnedShortcutRepository.kt and
+  app/src/main/java/org/openminimal/launcher/data/PinnedShortcuts.kt
+  Launcher3 dragndrop/AddItemActivity.java, dragndrop/PinShortcutRequestActivityInfo.java,
+  pm/PinRequestHelper.java, model/ItemInstallQueue.java and popup/PopupContainerWithArrow.java
+  (confirming pin requests, accepting with the bound widget id, first-free-cell placement,
+  keeping the launcher's pinned shortcut set with LauncherApps.pinShortcuts, dragging a deep
+  shortcut out of the app popup) and touch/ItemClickHandler.java (disabled shortcut taps).
+- app/src/main/java/org/openminimal/launcher/ui/widgets/WidgetPicker.kt,
+  app/src/main/java/org/openminimal/launcher/ui/widgets/WidgetPreviewHostView.kt,
+  app/src/main/java/org/openminimal/launcher/widget/WidgetCatalog.kt and
+  app/src/main/java/org/openminimal/launcher/widget/WidgetPreviewSizing.kt
+  Launcher3 widget/WidgetsFullSheet.java, widget/WidgetCell.java, WidgetPreviewLoader /
+  widget/DatabaseWidgetPreviewLoader.java and widget/LauncherAppWidgetHostView.java (preview order:
+  generated preview, previewLayout through the initial-layout workaround, preview image, icon;
+  laying the preview out at the widget's span size and scaling it to fit; a non-interactive host view).
+- app/src/main/java/org/openminimal/launcher/ui/widgets/WidgetController.kt and
+  app/src/main/java/org/openminimal/launcher/widget/WidgetCoordinator.kt
+  Launcher3 widget/PendingItemDragHelper.java, widget/PendingAddWidgetInfo.java and Workspace.java
+  onDropExternal (dragging a widget out of the picker onto the grid, committing the icon reorder on
+  drop, then binding and configuring the pending widget at the drop cells).
+- app/src/main/java/org/openminimal/launcher/data/IconRepository.kt
+  Launcher3 iconloaderlib BaseIconFactory.java (app badge on deep shortcut icons, ICON_BADGE_SCALE).
+- app/src/main/java/org/openminimal/launcher/data/DynamicCalendarIcon.kt
+  Launcher3 iconloaderlib IconProvider.java (dynamic calendar icon metadata lookup via
+  com.google.android.calendar.dynamic_icons and day-of-month typed-array resource mapping).
+- app/src/main/java/org/openminimal/launcher/data/DynamicClockIcon.kt
+  Launcher3 iconloaderlib ClockDrawableWrapper.java (clock app metadata com.android.launcher3.* naming the
+  icon and the hour/minute/second layers, and AnimationInfo.applyTime's per-hand levels).
+- app/src/main/java/org/openminimal/launcher/data/MonochromeIconSynthesizer.kt
+  Launcher3 iconloaderlib MonochromeIconFactory.java and Lawnchair MonochromeIconFactory.kt
+  (luminance-to-alpha monochrome icon synthesis for icons without an adaptive monochrome layer).
+- app/src/main/java/org/openminimal/launcher/data/DeviceProfile.kt
+  Launcher3 DeviceProfile.java, InvariantDeviceProfile.java and res/xml/device_profiles.xml
+  (large-screen tablet/foldable breakpoints, invariant grid sizing across orientation, phone
+  landscape vertical-bar hotseat layout, centered tablet hotseat sizing, and adaptive drawer columns).

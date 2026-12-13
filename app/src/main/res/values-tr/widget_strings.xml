@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Picker -->
+    <string name="widget_picker_title">Widget\'lar</string>
+    <string name="widget_picker_loading">Widget\'lar yükleniyor…</string>
+    <string name="widget_picker_empty">Yüklü uygulamalarınızda kullanılabilir widget yok.</string>
+    <string name="widget_picker_add_label">Ana ekrana ekle</string>
+    <string name="widget_picker_added">Eklendi</string>
+    <plurals name="widget_picker_vertical_rows">
+        <item quantity="one">%1$d satır yüksekliğinde</item>
+        <item quantity="other">%1$d satır yüksekliğinde</item>
+    </plurals>
+    <!-- %1$d columns, %2$d rows -->
+    <string name="widget_size_cells">%1$d × %2$d</string>
+    <!-- %1$s widget name, %2$d columns, %3$d rows -->
+    <string name="widget_picker_item_description">%1$s, %2$d × %3$d hücre</string>
+
+    <!-- A placed widget -->
+    <string name="widget_default_label">Widget</string>
+    <!-- %1$s widget name, %2$d columns, %3$d rows -->
+    <string name="widget_cell_description">%1$s widget\'ı, %2$d × %3$d hücre</string>
+    <string name="widget_action_edit">Yeniden boyutlandır veya taşı</string>
+    <string name="widget_unavailable_title">Widget kullanılamıyor</string>
+    <string name="widget_unavailable_body">Uygulaması kaldırıldı veya güncelleniyor.</string>
+    <string name="widget_restored_tap_to_set_up">Kurmak için dokunun</string>
+    <string name="widget_restored_app_missing">Uygulama yüklü değil</string>
+    <string name="widget_restored_set_up_action">Widget\'ı kur</string>
+    <!-- %1$s widget name, %2$s app name, %3$d columns, %4$d rows -->
+    <string name="widget_restored_description">%2$s uygulamasından %1$s widget yer tutucusu, %3$d × %4$d hücre. Kurmak için dokunun.</string>
+    <!-- %1$s widget name, %2$s app name, %3$d columns, %4$d rows -->
+    <string name="widget_restored_missing_description">%2$s uygulamasından %1$s widget yer tutucusu, %3$d × %4$d hücre. Uygulama yüklü değil.</string>
+    <!-- %1$s widget name, %2$s app name -->
+    <string name="widget_restored_vertical_description">%2$s uygulamasından %1$s widget yer tutucusu. Kurmak için dokunun.</string>
+    <!-- %1$s widget name, %2$s app name -->
+    <string name="widget_restored_vertical_missing_description">%2$s uygulamasından %1$s widget yer tutucusu. Uygulama yüklü değil.</string>
+
+    <!-- Edit mode -->
+    <string name="widget_action_wider">Daha geniş</string>
+    <string name="widget_action_narrower">Daha dar</string>
+    <string name="widget_action_taller">Daha uzun</string>
+    <string name="widget_action_shorter">Daha kısa</string>
+    <string name="widget_action_move_left">Sola taşı</string>
+    <string name="widget_action_move_right">Sağa taşı</string>
+    <string name="widget_action_move_up">Yukarı taşı</string>
+    <string name="widget_action_move_down">Aşağı taşı</string>
+    <string name="widget_action_settings">Widget ayarları</string>
+    <string name="widget_action_remove">Widget\'ı kaldır</string>
+    <string name="widget_action_done">Bitti</string>
+    <string name="widget_handle_start">Yeniden boyutlandırma tutamacı, başlangıç kenarı</string>
+    <string name="widget_handle_end">Yeniden boyutlandırma tutamacı, bitiş kenarı</string>
+    <string name="widget_handle_top">Yeniden boyutlandırma tutamacı, üst kenar</string>
+    <string name="widget_handle_bottom">Yeniden boyutlandırma tutamacı, alt kenar</string>
+
+    <!-- Results -->
+    <string name="widget_event_added">Widget eklendi</string>
+    <string name="widget_event_no_room">Ana ekranda bu widget için yer yok</string>
+    <string name="widget_event_provider_missing">Bu widget artık kullanılamıyor</string>
+    <string name="widget_event_bind_denied">Widget\'a izin verilmedi</string>
+    <string name="widget_event_configure_cancelled">Widget kurulumu iptal edildi</string>
+    <string name="widget_event_launch_failed">Widget kurulumu başlatılamadı</string>
+    <string name="widget_event_busy">Önce eklemekte olduğunuz widget\'ı tamamlayın</string>
+    <string name="widget_event_removed">Widget kaldırıldı</string>
+    <string name="widget_event_move_failed">Widget konumu kaydedilemedi</string>
+
+    <!-- At a Glance (built-in widget) -->
+    <string name="widget_at_a_glance_label">Bir Bakışta</string>
+    <string name="widget_at_a_glance_description">Bugünün tarihi, sonraki alarm ve pil</string>
+    <string name="widget_at_a_glance_open_calendar">Takvimi aç</string>
+    <!-- %1$s event title, %2$s start time -->
+    <string name="widget_at_a_glance_event">%1$s · %2$s</string>
+    <!-- %1$s event title currently happening -->
+    <string name="widget_at_a_glance_event_now">%1$s · Şimdi</string>
+    <!-- %1$s weekday and time of the next alarm -->
+    <string name="widget_at_a_glance_alarm">Alarm %1$s</string>
+    <!-- %1$d battery percent -->
+    <string name="widget_at_a_glance_charging">Şarj oluyor %%%1$d</string>
+    <string name="widget_at_a_glance_battery_low">Pil %%%1$d</string>
+    <string name="widget_event_already_placed">Bir Bakışta zaten ana ekranınızda</string>
+    <string name="at_a_glance_date_format_title">Tarih biçimi</string>
+    <string name="at_a_glance_date_format_default">Varsayılan</string>
+    <string name="at_a_glance_date_format_short">Kısa</string>
+    <string name="at_a_glance_date_format_long">Uzun</string>
+    <string name="at_a_glance_show_alarm_title">Sonraki alarm</string>
+    <string name="at_a_glance_show_alarm_summary">Önümüzdeki 12 saat içindeki alarmları gösterir</string>
+    <string name="at_a_glance_show_calendar_title">Yaklaşan takvim etkinliği</string>
+    <string name="at_a_glance_show_calendar_summary">Önümüzdeki 3 saat içindeki ilk etkinliği gösterir (yerel takvimi okur)</string>
+    <string name="at_a_glance_calendar_permission_denied">Yaklaşan etkinlikleri göstermek için takvim erişimi gerekiyor</string>
+    <string name="at_a_glance_show_battery_title">Şarj olurken pil durumu</string>
+    <string name="at_a_glance_show_battery_summary">Şarj durumunu ve düşük pil uyarısını gösterir</string>
+    <string name="at_a_glance_tap_calendar_title">Tarihe dokununca takvimi aç</string>
+    <string name="at_a_glance_tap_calendar_summary">Bir Bakışta\'ya dokunulduğunda takvim uygulamasını açar</string>
+
+    <!-- Picker (search, tabs, groups) -->
+    <string name="widget_picker_search">Ara</string>
+    <string name="widget_picker_clear_search">Aramayı temizle</string>
+    <string name="widget_picker_tab_personal">Kişisel</string>
+    <string name="widget_picker_tab_work">İş</string>
+    <string name="widget_picker_no_matches">Aramanızla eşleşen widget yok</string>
+    <string name="widget_picker_expand">Widget\'ları göster</string>
+    <string name="widget_picker_collapse">Widget\'ları gizle</string>
+    <plurals name="widget_picker_count">
+        <item quantity="one">%1$d widget</item>
+        <item quantity="other">%1$d widget</item>
+    </plurals>
+
+    <!-- Home long-press menu -->
+    <string name="home_menu_wallpapers">Duvar kâğıtları</string>
+
+    <!-- Native List-mode widgets -->
+    <string name="widget_native_agenda_label">Takvim ve Ajanda</string>
+    <string name="widget_native_agenda_description">Bugünün tarihi ve yaklaşan yerel takvim etkinlikleriniz sade bir kartta</string>
+    <string name="widget_native_agenda_enable">Takvime izin ver</string>
+    <string name="widget_native_agenda_permission_hint">Yaklaşan etkinliklerinizi burada görmek için takvim erişimine izin verin.</string>
+    <string name="widget_native_agenda_permission_needed">Etkinlikleri göstermek için takvim izni gerekir.</string>
+    <string name="widget_native_agenda_empty">Yaklaşan etkinlik yok — gününüz sakin.</string>
+    <string name="widget_native_agenda_all_day">Tüm gün</string>
+    <string name="widget_native_agenda_now">Şimdi</string>
+    <string name="widget_native_agenda_tomorrow">Yarın · %1$s</string>
+    <string name="widget_native_agenda_preview_event">Ekip toplantısı</string>
+
+    <string name="widget_native_media_label">Müzik ve Medya</string>
+    <string name="widget_native_media_description">Spotify, YouTube Music ve diğer oynatıcılar için çalma denetimleri ile hızlı başlatma</string>
+    <string name="widget_native_media_idle">Şu an çalan bir şey yok</string>
+    <string name="widget_native_media_connect_hint">Çalan müziği denetlemek için bildirim erişimine izin verin</string>
+    <string name="widget_native_media_connect">Bağla</string>
+    <string name="widget_native_media_preview_sub">Spotify · YouTube Music · Apple Music</string>
+
+    <string name="widget_native_ai_label">Yapay Zekâ Merkezi</string>
+    <string name="widget_native_ai_description">Yüklü yapay zekâ uygulamalarınıza, sesli aramaya ve aramaya tamamen çevrimdışı hızlı erişim</string>
+    <string name="widget_native_ai_voice">Ses</string>
+    <string name="widget_native_ai_empty">ChatGPT, Gemini, Claude veya Perplexity yüklediğinizde burada otomatik görünür.</string>
+
+    <string name="widget_native_screen_time_label">Ekran Süresi ve Odak</string>
+    <string name="widget_native_screen_time_description">Bugünkü ekran süreniz, günlük hedef ilerlemesi ve tek dokunuşla odak zamanlayıcıları</string>
+    <string name="widget_native_screen_time_grant_hint">Odak araçlarını açmak veya kullanım erişimi vermek için dokunun</string>
+    <plurals name="widget_native_screen_time_opens">
+        <item quantity="one">Bugün %1$d uygulama açılışı</item>
+        <item quantity="other">Bugün %1$d uygulama açılışı</item>
+    </plurals>
+</resources>

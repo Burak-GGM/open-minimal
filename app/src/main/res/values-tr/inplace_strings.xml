@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Home menu and edit mode -->
+    <string name="inplace_menu_customize">Özelleştir</string>
+    <string name="inplace_done">Bitti</string>
+    <string name="inplace_more_settings">Diğer ayarlar</string>
+
+    <!-- Editable home elements -->
+    <string name="inplace_element_dock">Dock</string>
+    <string name="inplace_element_search">Arama çubuğu</string>
+    <string name="inplace_element_grid">Ana ekran ızgarası</string>
+    <string name="inplace_element_list">Favori listesi</string>
+    <string name="inplace_element_hidden_suffix">%1$s (gizli)</string>
+
+    <!-- In-place bottom sheet titles -->
+    <string name="inplace_sheet_dock_title">Dock\'u özelleştir</string>
+    <string name="inplace_sheet_search_title">Arama çubuğunu özelleştir</string>
+    <string name="inplace_sheet_grid_title">Ana ekran ızgarasını özelleştir</string>
+    <string name="inplace_sheet_list_title">Favori listesini özelleştir</string>
+
+    <!-- Accessibility custom actions -->
+    <string name="inplace_action_customize_dock">Dock\'u özelleştir</string>
+    <string name="inplace_action_customize_search">Arama çubuğunu özelleştir</string>
+    <string name="inplace_action_customize_grid">Ana ekran ızgarasını özelleştir</string>
+    <string name="inplace_action_customize_list">Favori listesini özelleştir</string>
+    <string name="inplace_action_customize_clock">Saati özelleştir</string>
+    <string name="inplace_action_customize_widgets">Widget\'ları özelleştir</string>
+    <string name="inplace_action_customize_page_indicator">Sayfa göstergesini özelleştir</string>
+    <string name="inplace_action_enter_edit_mode">Ana ekranı özelleştir</string>
+    <string name="inplace_action_exit_edit_mode">Özelleştirme modundan çık</string>
+
+    <!-- Undo snackbar -->
+    <string name="inplace_message_customized">%1$s güncellendi</string>
+</resources>

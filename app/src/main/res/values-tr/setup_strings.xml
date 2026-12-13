@@ -1,0 +1,24 @@
+<resources>
+    <string name="setup_finish">Kurulumu tamamla</string>
+    <string name="setup_ready">Ana ekranınız hazır</string>
+    <string name="setup_ready_body">Kurulumu tamamlayabilir veya aşağıdan ana ekranınızı özelleştirebilirsiniz.</string>
+    <string name="setup_advanced">Gelişmiş kurulum</string>
+    <string name="setup_advanced_intro">İstediğiniz bölümü seçin. Değişiklikler otomatik kaydedilir.</string>
+    <string name="setup_advanced_summary">İsteğe bağlı · Ana ekranı, simgeleri, aramayı ve daha fazlasını önizleyin</string>
+    <string name="setup_add_apps">Uygulama ekle</string>
+    <string name="setup_keep_apps">Mevcut uygulamalarınız yerinde kalır. Yalnızca yeni seçimleriniz eklenir.</string>
+    <string name="setup_selected_apps">Bu uygulamalar ana ekranınıza eklenecek.</string>
+    <string name="message_dismiss">Mesajı kapat</string>
+    <string name="glass_icon_frame">Simgelerin çevresinde cam çerçeve</string>
+    <string name="glass_icon_frame_summary">Cam panelleri koruyarak simge çerçevelerini açıp kapatın.</string>
+    <string name="setup_step_number">Gelişmiş kurulum · %1$d / %2$d</string>
+    <string name="setup_question_grid">Ana ekrana kaç simge sığsın?</string>
+    <string name="setup_question_list">Favoriler nerede dursun?</string>
+    <string name="setup_question_search">Arama çubuğu nerede olsun?</string>
+    <string name="setup_question_dock">Dock nasıl görünsün?</string>
+    <string name="setup_question_widgets">Favorilerin üstünde ne olsun?</string>
+    <string name="setup_question_icons">Uygulamalar nasıl görünsün?</string>
+    <string name="setup_question_drawer">Uygulamalar nasıl sıralansın?</string>
+    <string name="setup_question_comfort">Ekranı nasıl kullanmak istersiniz?</string>
+    <string name="setup_comfort">Konfor</string>
+</resources>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Onboarding: Pick apps -->
+    <string name="onboarding_pick_apps">Uygulama seç</string>
+    <string name="onboarding_pick_done">Bitti</string>
+    <string name="onboarding_pick_none">Uygulama seçilmedi. İstediğiniz zaman uygulama çekmecesinden ekleyebilirsiniz.</string>
+    <plurals name="onboarding_pick_count">
+        <item quantity="one">%1$d uygulama</item>
+        <item quantity="other">%1$d uygulama</item>
+    </plurals>
+
+    <!-- Settings > About -->
+    <string name="about_licenses_title">Açık kaynak lisansları</string>
+    <string name="about_licenses_summary">Launcher3 ve Lawnchair için yasal bildirim ve atıflar (Apache 2.0)</string>
+    <string name="about_licenses_intro">OpenMinimal, GNU Genel Kamu Lisansı v3 kapsamında özgür yazılımdır. Bazı bölümler, Apache Lisansı 2.0 (apache.org/licenses/LICENSE-2.0) ile lisanslı AOSP Launcher3 ve Lawnchair projelerinden uyarlanmıştır. Uygulamayla birlikte gelen yasal bildirim aşağıdadır.</string>
+    <string name="about_licenses_notice_heading">Yasal bildirim</string>
+    <string name="about_licenses_missing">Yasal bildirim yüklenemedi.</string>
+    <string name="about_diagnostics_title">Tanılama bilgisini kopyala</string>
+    <string name="about_diagnostics_summary">Uygulama ve Android sürümü, cihaz modeli, düzen, stil ve ızgara boyutu. Uygulama listesi veya kişisel veri içermez.</string>
+    <string name="about_diagnostics_copied">Tanılama bilgisi kopyalandı</string>
+    <string name="about_diagnostics_failed">Tanılama bilgisi kopyalanamadı</string>
+
+    <!-- Settings > Renamed & customized apps -->
+    <string name="customized_apps_title">Yeniden adlandırılan ve özelleştirilen uygulamalar</string>
+    <string name="customized_apps_none_short">Yok</string>
+    <string name="customized_apps_none">Hiçbir uygulamanın özel adı veya simgesi yok. Değiştirmek için bir uygulamaya uzun basıp “Özelleştir” seçeneğini seçin.</string>
+    <string name="customized_apps_note">Özel adlar ve simgeler yalnızca OpenMinimal içinde geçerlidir. Bir uygulamayı sıfırladığınızda kendi adı ve simgesi geri gelir.</string>
+    <string name="customized_apps_original">Orijinal ad: %1$s</string>
+    <string name="customized_apps_custom_icon">Özel simge</string>
+    <string name="customized_apps_not_installed">Yüklü değil</string>
+    <string name="customized_apps_reset_all">Tümünü sıfırla</string>
+    <plurals name="customized_apps_summary">
+        <item quantity="one">%1$d uygulama</item>
+        <item quantity="other">%1$d uygulama</item>
+    </plurals>
+    <plurals name="customized_apps_reset_all_body">
+        <item quantity="one">%1$d uygulamanın orijinal adı ve simgesi geri getirilsin mi?</item>
+        <item quantity="other">%1$d uygulamanın orijinal adları ve simgeleri geri getirilsin mi?</item>
+    </plurals>
+
+    <!-- Settings > Search: web search engine -->
+    <string name="web_search_engine">Web arama motoru</string>
+    <string name="web_search_engine_summary">“Web\'de ara” seçeneğinin açıldığı yer. Başlatıcı isteği kendisi göndermez.</string>
+    <string name="web_search_engine_system">Sistem varsayılanı</string>
+    <string name="web_search_engine_custom">Özel adres</string>
+    <string name="web_search_custom_url">Arama adresi</string>
+    <string name="web_search_custom_hint">Arama sözcüklerinin geleceği yere %1$s yazın; örneğin https://example.com/search?q=%1$s</string>
+    <string name="web_search_custom_invalid">%1$s içeren bir http(s) adresi gerekir. Geçerli olana kadar sistem araması kullanılır.</string>
+</resources>

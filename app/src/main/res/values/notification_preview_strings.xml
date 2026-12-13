@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Opt-in notification previews (Vertical favorites and the app popup). -->
+    <string name="notification_previews_title">Notification previews</string>
+    <string name="notification_previews_summary_off">Off: only per-app counts are read. Turn on to see the newest notification under each favorite and in the app menu. Titles and text stay in memory on this phone and are never saved or sent anywhere.</string>
+    <string name="notification_previews_summary_on">Showing the newest notification under favorites and in the app menu. Titles and text stay in memory on this phone and are never saved or sent anywhere.</string>
+    <string name="notification_previews_summary_needs_access">Requires Android notification access. Titles and text stay in memory on this phone and are never saved or sent anywhere.</string>
+    <string name="notification_dots_summary_active_previews">Showing dots on icons with unread notifications. Notification previews are on, so titles and text are read too, in memory only.</string>
+    <string name="icon_tinted_dots_title">Dots follow icon colour</string>
+    <string name="icon_tinted_dots_summary">Tint each notification dot with its app icon\'s main colour.</string>
+    <string name="notification_card_title">Notifications</string>
+    <string name="notification_more">+%d</string>
+    <string name="notification_age_now">now</string>
+    <string name="notification_age_minutes">%dm</string>
+    <string name="notification_age_hours">%dh</string>
+    <string name="notification_age_days">%dd</string>
+    <string name="notification_preview_description">Notification: %1$s, %2$s</string>
+    <string name="notification_preview_dismiss">Dismiss notification</string>
+    <string name="notification_preview_show_actions">Show notification actions</string>
+    <string name="notification_action_failed">That notification action could not be run.</string>
+</resources>

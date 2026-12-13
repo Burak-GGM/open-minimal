@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App shortcuts -->
+
+    <!-- Notification dots -->
+    <string name="notification_listener_label">OpenMinimal notification dots</string>
+    <string name="settings_section_notification_dots">Notification dots</string>
+    <string name="notification_dots_title">Notification dots</string>
+    <string name="notification_dots_summary_active">Showing dots on icons with unread notifications. Only per-app counts are read.</string>
+    <string name="notification_dots_summary_granted_off">Notification access is granted. Turn on to show dots on app icons.</string>
+    <string name="notification_dots_summary_needs_access">Requires Android notification access. Only per-app counts are read.</string>
+    <string name="notification_dots_count_title">Show notification count</string>
+    <string name="notification_dots_count_summary">Display the unread count inside notification dots.</string>
+    <string name="notification_access_title">Notification access</string>
+    <string name="notification_access_granted">Granted · Tap to manage in system settings</string>
+    <string name="notification_access_not_granted">Not granted · Tap to open system settings</string>
+    <string name="error_cannot_open_notification_access">Notification access settings could not be opened on this device.</string>
+
+    <!-- Icon packs -->
+    <string name="settings_section_icon_pack">Icon pack</string>
+    <string name="icon_pack_title">Icon pack</string>
+    <string name="icon_pack_picker_title">Choose icon pack</string>
+    <string name="icon_pack_system_default">System default</string>
+    <string name="icon_pack_system_default_summary">Use each app’s original Android icon.</string>
+    <string name="icon_pack_none_installed">No compatible icon packs installed. Install any ADW, Nova, or Lawnchair icon pack to use it here.</string>
+    <string name="icon_pack_mask_unsupported">Apply pack mask to unsupported icons</string>
+    <string name="icon_pack_mask_unsupported_summary">Style unthemed icons using the active pack’s background and mask.</string>
+
+    <!-- Per-app edit -->
+    <string name="action_edit_app">Edit</string>
+    <string name="edit_app_title">Edit app</string>
+    <string name="edit_app_label_field">App name</string>
+    <string name="edit_app_original_label_hint">Default: %1$s</string>
+    <string name="edit_app_reset_label">Restore default name</string>
+    <string name="edit_app_choose_icon">Icon</string>
+    <string name="edit_app_icon_default_summary">Using active icon style</string>
+    <string name="edit_app_icon_custom_summary">Custom icon from %1$s</string>
+    <string name="edit_app_use_default_icon">Use default icon</string>
+    <string name="edit_app_reset_default">Reset</string>
+    <string name="edit_app_save">Save</string>
+    <string name="edit_app_pick_icon_title">Icon for %1$s</string>
+    <string name="edit_app_no_icon_packs">No icon packs installed. Install an ADW, Nova, or Lawnchair icon pack to pick custom icons.</string>
+    <string name="edit_app_search_icons_hint">Search icons in pack</string>
+    <string name="edit_app_pack_empty">This icon pack does not expose any browsable icons.</string>
+    <string name="edit_app_no_matching_icons">No icons match your search.</string>
+</resources>

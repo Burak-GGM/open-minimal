@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Classic grid: home pages -->
+    <string name="grid_rows">Satırlar</string>
+    <!-- %1$d current page number, %2$d number of pages -->
+    <string name="home_page_indicator">Sayfa %1$d / %2$d</string>
+    <string name="home_move_to_previous_page">Önceki sayfaya taşı</string>
+    <string name="home_move_to_next_page">Sonraki sayfaya taşı</string>
+    <string name="add_new_apps_title">Yeni uygulamaları ana ekrana ekle</string>
+    <string name="add_new_apps_summary">Yeni yüklenen uygulamalar Klasik ızgara düzeninin son sayfasındaki ilk boş yere eklenir.</string>
+    <string name="home_page_set_default">Ana sayfa yap</string>
+    <string name="home_page_is_default">Varsayılan ana sayfa</string>
+</resources>

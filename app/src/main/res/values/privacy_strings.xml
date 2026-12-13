@@ -1,0 +1,19 @@
+<resources>
+    <string name="privacy_policy_title">Privacy policy</string>
+    <string name="privacy_policy_summary">Data on your device, permissions and support</string>
+    <string name="privacy_intro">OpenMinimal · 13 December 2026\nOpenMinimal has no accounts, advertising or analytics. We do not operate a server that collects launcher data.</string>
+    <string name="privacy_local">On this device</string>
+    <string name="privacy_local_body">The launcher reads apps, profiles, icons and shortcuts to build your home screen and search results. Layouts, custom icons, hidden app identifiers, Focus settings and launch history are stored in app storage. Android handles authentication. OpenMinimal does not receive your fingerprint or PIN.</string>
+    <string name="privacy_permissions">Optional access</string>
+    <string name="privacy_permissions_body">Contact names and numbers are used for local search. Calendar events appear in widgets you enable. Usage access supplies screen time and limits. Notification access provides badges and media controls. If you also enable previews, titles, messages, pictures and actions are held in memory. The optional accessibility service locks the screen or opens notifications on your gesture. It does not read your screen or keyboard. You can revoke each permission in Android settings.</string>
+    <string name="privacy_sharing">When you choose another app</string>
+    <string name="privacy_sharing_body">Web and voice search, calls, messages, third-party widgets and file sharing use other apps or providers you choose. They can receive the query, phone number or file needed for your action and apply their own policies. Offline mode disables web search handoff. It cannot control those other apps. Diagnostics are copied only on request.</string>
+    <string name="privacy_delete">Retention and deletion</string>
+    <string name="privacy_delete_body">Clear OpenMinimal storage or uninstall to delete local data. Exported backups are unencrypted and may include hidden app IDs and launch counts. Delete your exports separately, including copies in cloud storage. If you email support, your address and message are used to answer your request. You can ask for deletion at the same address.</string>
+    <string name="privacy_contact">OpenMinimal support and privacy</string>
+    <string name="notification_disclosure">With Android notification access, OpenMinimal can count notifications and show media controls, even while the launcher is in the background. If you turn on previews, it also reads titles, messages, pictures and actions to display them on your home screen. These details stay in memory and are not sent to us. You can revoke access in Android settings.</string>
+    <string name="access_continue">Agree and continue</string>
+    <string name="support_email" translatable="false">burakserce001@gmail.com</string>
+    <string name="gpl_license" translatable="false">GNU GPL v3</string>
+    <string name="apache_license" translatable="false">Apache 2.0</string>
+</resources>

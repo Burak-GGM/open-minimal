@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Home menu and edit mode -->
+    <string name="inplace_menu_customize">Customize</string>
+    <string name="inplace_done">Done</string>
+    <string name="inplace_more_settings">More settings</string>
+
+    <!-- Editable home elements -->
+    <string name="inplace_element_dock">Dock</string>
+    <string name="inplace_element_search">Search bar</string>
+    <string name="inplace_element_grid">Home grid</string>
+    <string name="inplace_element_list">Favorites list</string>
+    <string name="inplace_element_hidden_suffix">%1$s (hidden)</string>
+
+    <!-- In-place bottom sheet titles -->
+    <string name="inplace_sheet_dock_title">Customize dock</string>
+    <string name="inplace_sheet_search_title">Customize search bar</string>
+    <string name="inplace_sheet_grid_title">Customize home grid</string>
+    <string name="inplace_sheet_list_title">Customize favorites list</string>
+
+    <!-- Accessibility custom actions -->
+    <string name="inplace_action_customize_dock">Customize dock</string>
+    <string name="inplace_action_customize_search">Customize search bar</string>
+    <string name="inplace_action_customize_grid">Customize home grid</string>
+    <string name="inplace_action_customize_list">Customize favorites list</string>
+    <string name="inplace_action_customize_clock">Customize clock</string>
+    <string name="inplace_action_customize_widgets">Customize widgets</string>
+    <string name="inplace_action_customize_page_indicator">Customize page indicator</string>
+    <string name="inplace_action_enter_edit_mode">Customize home</string>
+    <string name="inplace_action_exit_edit_mode">Exit customize mode</string>
+
+    <!-- Undo snackbar -->
+    <string name="inplace_message_customized">Updated %1$s</string>
+</resources>

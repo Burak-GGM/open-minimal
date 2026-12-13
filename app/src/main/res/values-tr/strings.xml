@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OpenMinimal</string>
+
+    <!-- Generic actions -->
+    <string name="action_back">Geri</string>
+    <string name="action_next">İleri</string>
+    <string name="action_skip">Atla</string>
+    <string name="action_not_now">Şimdi değil</string>
+    <string name="action_cancel">İptal</string>
+    <string name="action_reset">Sıfırla</string>
+    <string name="action_undo">Geri al</string>
+    <string name="action_remove">Çıkar</string>
+    <string name="action_unhide">Göster</string>
+    <string name="action_set_default_launcher">Varsayılan başlatıcı olarak ayarla</string>
+    <string name="action_replay_onboarding">Kurulumu yeniden çalıştır</string>
+
+    <!-- Home and drawer -->
+    <string name="search_apps">Uygulama ara</string>
+    <string name="action_open_all_apps">Tüm uygulamaları aç</string>
+    <string name="action_close_drawer">Tüm uygulamaları kapat</string>
+    <string name="action_clear_search">Aramayı temizle</string>
+    <string name="action_home_options">Ana ekran seçenekleri</string>
+    <string name="action_show_app_options">Uygulama seçeneklerini göster</string>
+    <string name="drawer_no_apps">Başlatılabilir uygulama bulunamadı.</string>
+    <string name="drawer_no_results">“%1$s” ile eşleşen uygulama yok</string>
+    <string name="drawer_search_web">“%1$s” için web\'de ara</string>
+
+    <!-- App context menu -->
+    <string name="action_add_to_home">Ana ekrana ekle</string>
+    <string name="action_remove_from_home">Ana ekrandan kaldır</string>
+    <string name="action_add_to_dock">Dock\'a ekle</string>
+    <string name="action_remove_from_dock">Dock\'tan kaldır</string>
+    <string name="action_add_to_favorites">Favorilere ekle</string>
+    <string name="action_remove_from_favorites">Favorilerden kaldır</string>
+    <string name="action_move_earlier">Öne taşı</string>
+    <string name="action_move_later">Arkaya taşı</string>
+    <string name="action_hide_app">Uygulamayı gizle</string>
+    <string name="action_app_widgets">Widget\'lar</string>
+    <string name="action_app_info">Uygulama bilgisi</string>
+    <string name="action_uninstall">Kaldır</string>
+    <string name="message_app_hidden">%1$s gizlendi</string>
+
+    <!-- Errors -->
+    <string name="error_cannot_open_app">Bu uygulama açılamadı.</string>
+    <string name="error_cannot_uninstall">Bu uygulama kaldırılamadı.</string>
+    <string name="error_no_browser">Web\'de arama yapabilecek uygulama yok.</string>
+    <string name="error_no_wallpaper_picker">Kullanılabilir duvar kâğıdı seçici yok.</string>
+
+    <!-- Layouts and styles -->
+    <string name="layout_grid">Klasik ızgara</string>
+    <string name="layout_grid_desc">Uygulama ızgarası, dock ve yukarı kaydırmayla açılan çekmece.</string>
+    <string name="layout_vertical">Dikey liste</string>
+    <string name="layout_vertical_desc">A–Z kenar diziniyle tek elle kullanılan favoriler.</string>
+    <string name="style_minimal">Minimal</string>
+    <string name="style_minimal_desc">Yalnızca metinli liste ve tek renkli ızgara simgeleri.</string>
+    <string name="style_android">Android</string>
+    <string name="style_android_desc">Duvar kâğıdı renklerinizle Material 3.</string>
+    <string name="style_glass">Cam</string>
+    <string name="style_glass_desc">Açık kenarlı yarı saydam paneller.</string>
+    <string name="style_vivid">Canlı</string>
+    <string name="style_vivid_desc">Belirgin renkler ve renk geçişleri.</string>
+    <string name="theme_system">Sistem</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="theme_mode">Açık veya koyu</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_step">Adım %1$d / %2$d</string>
+    <string name="onboarding_layout_title">Ana ekran düzeninizi seçin</string>
+    <string name="onboarding_layout_body">Her düzen kendi uygulamalarını ve konumlarını saklar. İstediğiniz zaman geçiş yapabilirsiniz.</string>
+    <string name="onboarding_style_title">Bir stil seçin</string>
+    <string name="onboarding_style_body">Ana ekranınızın görünümünü seçin. Simgeleri ayrıca özelleştirebilirsiniz.</string>
+    <string name="onboarding_style_hint">Daha sonra Ayarlar\'dan herhangi bir stili her iki düzenle de kullanabilirsiniz.</string>
+    <string name="onboarding_finish_title">OpenMinimal\'i ana ekranınız yapın</string>
+    <string name="onboarding_finish_body">Android sizden onay isteyecek. Bunu atlayıp daha sonra Ayarlar\'dan da ayarlayabilirsiniz.</string>
+    <string name="onboarding_starters">Temel uygulamalarla başlayın</string>
+    <string name="onboarding_starters_summary">Telefon, mesajlar, tarayıcı, kamera ve yüklüyse birkaç uygulama daha.</string>
+    <string name="onboarding_privacy">Reklam, hesap veya takip yok. Düzeniniz bu cihazda kalır.</string>
+
+    <!-- Settings: root -->
+    <string name="settings_title">Ayarlar</string>
+    <plurals name="summary_hidden_apps">
+        <item quantity="one">%1$d gizli uygulama</item>
+        <item quantity="other">%1$d gizli uygulama</item>
+    </plurals>
+    <string name="default_home_title">Henüz varsayılan başlatıcınız değil</string>
+    <string name="default_home_body">Ana ekran düğmesine bastığınızda açılması için OpenMinimal\'i varsayılan ana ekran uygulaması yapın.</string>
+    <string name="default_home_active">OpenMinimal varsayılan başlatıcınız.</string>
+
+    <!-- Settings: layout -->
+    <string name="layout_preserved_note">Izgara ve liste ayarlarınız birbirinden bağımsız kaydedilir.</string>
+    <string name="grid_columns">Sütunlar</string>
+    <string name="scroll_wallpaper">Duvar kâğıdını kaydır</string>
+    <string name="scroll_wallpaper_summary">Ana ekran sayfaları arasında kaydırırken duvar kâğıdını hareket ettirir.</string>
+    <string name="allow_home_rotation">Ana ekranın dönmesine izin ver</string>
+    <string name="allow_home_rotation_summary">Telefonu çevirdiğinizde ana ekranı döndürür.</string>
+    <string name="allow_home_rotation_large_screen">Tabletler ve açık katlanabilir ekranlar için her zaman açık.</string>
+    <string name="show_icons">Simgeleri göster</string>
+    <string name="list_position">Liste konumu</string>
+    <string name="list_position_top">Üst</string>
+    <string name="list_position_center">Orta</string>
+    <string name="list_position_bottom">Alt</string>
+    <string name="list_text_alignment">Metin hizalama</string>
+    <string name="list_text_alignment_summary">Simgeler gizliyken saati ve listeyi hizalar.</string>
+    <string name="list_text_alignment_start">Başlangıç</string>
+    <string name="list_text_alignment_center">Orta</string>
+    <string name="list_text_alignment_end">Son</string>
+    <string name="scrubber_side">A–Z dizini konumu</string>
+    <string name="scrubber_auto">Bitiş kenarı</string>
+    <string name="scrubber_left">Sol</string>
+    <string name="scrubber_right">Sağ</string>
+    <string name="scrubber_content_description">Alfabe dizini</string>
+    <string name="reset_layout">%1$s düzenini sıfırla</string>
+    <string name="reset_layout_title">Bu düzen sıfırlansın mı?</string>
+    <string name="reset_layout_body">Bu yalnızca %1$s için kaydedilen uygulamaları ve seçenekleri temizler. Diğer düzeniniz ve stiliniz değişmez.</string>
+
+    <!-- Settings: style -->
+    <string name="wallpaper_dim">Duvar kâğıdını karartma</string>
+
+    <!-- Settings: icons and text -->
+    <string name="density">Yoğunluk</string>
+    <string name="density_compact">Sıkı</string>
+    <string name="density_comfortable">Rahat</string>
+    <string name="density_spacious">Ferah</string>
+    <string name="text_size">Metin boyutu</string>
+    <string name="display_shared_note">Bu ayarlar her iki düzen için de geçerlidir. Uygulama adları ayrıca sistem yazı tipi boyutunuza uyar.</string>
+
+    <!-- Settings: apps -->
+    <string name="apps_on_home">Ana ekranda</string>
+    <string name="apps_in_dock">Dock\'ta</string>
+    <string name="apps_favorites">Favoriler</string>
+    <string name="apps_empty_hint">Henüz bir şey yok. Eklemek için Tüm uygulamalar ekranında bir uygulamaya dokunup basılı tutun.</string>
+
+    <!-- Settings: accessibility -->
+    <string name="contrast_boost">Kontrast artırma</string>
+    <string name="contrast_boost_summary">Opak yüzeyler, belirgin kenarlıklar, kapsül etiketler ve daha yüksek metin kontrastı kullanır.</string>
+    <string name="reduce_transparency">Saydamlığı azalt</string>
+    <string name="reduce_transparency_summary">Yarı saydam yüzeyler yerine opak yüzeyler kullanır.</string>
+    <string name="reduce_motion">Hareketi azalt</string>
+    <string name="reduce_motion_summary">Kaydırma animasyonları yerine hızlı geçiş efektleri kullanır.</string>
+    <string name="accessibility_note">Android ayarlarında animasyonları kapattığınızda burada da otomatik olarak azaltılır.</string>
+
+    <!-- Settings: privacy -->
+    <string name="offline_mode">Çevrimdışı mod</string>
+    <string name="offline_mode_summary">Başlatıcının tüm çevrimiçi özelliklerini kapatır.</string>
+    <string name="web_search_handoff">Web aramasına yönlendirme</string>
+    <string name="web_search_handoff_summary">Uygulama ararken tarayıcınızda web\'de arama yapmayı önerir.</string>
+    <string name="privacy_note">OpenMinimal hesap, reklam veya telemetri içermez. Uygulama başlatma, arama ve tüm özelleştirmeler tamamen çevrimdışı çalışır.</string>
+    <string name="privacy_scope_note">Çevrimdışı mod yalnızca OpenMinimal\'in kendi davranışlarını denetler. Açtığınız diğer uygulamaların interneti kullanmasını engelleyemez.</string>
+
+    <!-- Settings: about -->
+    <string name="about_version">Sürüm %1$s</string>
+    <string name="about_license">GNU Genel Kamu Lisansı v3 kapsamında özgür yazılım</string>
+    <string name="about_body">İki düzen ve dört stile sahip, dikkatinizi dağıtmamak için tasarlanmış bir başlatıcı.</string>
+    <string name="hidden_apps_title">Gizli uygulamalar</string>
+    <string name="hidden_apps_show_in_drawer">Uygulama çekmecesinde göster</string>
+    <string name="hidden_apps_show_in_drawer_summary">Uygulama listesinin sonunda kilitli bir bölüm</string>
+    <string name="hidden_apps_add">Gizlenecek uygulama ekle</string>
+    <string name="hidden_apps_hide_selected">Gizle</string>
+    <string name="hidden_apps_search">Uygulama ara</string>
+    <string name="hidden_apps_unlock">Kilidi açmak için dokunun</string>
+    <string name="hidden_apps_unlock_title">Gizli uygulamaların kilidini aç</string>
+    <string name="hidden_apps_manage">Yönet</string>
+    <string name="hidden_apps_lock">Kilitle</string>
+    <string name="hidden_apps_none">Gizli uygulama yok</string>
+    <string name="hidden_apps_note">Gizleme yalnızca OpenMinimal için geçerlidir. Diğer uygulamalar ve Android ayarları bu uygulamaları listeleyebilir. Ekran kilidi yoksa telefonu kullanan herkes gizli listeyi açabilir.</string>
+    <string name="folder_edit_name_hint">Adı düzenle</string>
+    <!-- Sabitleme istekleri ve sabitlenmiş kısayollar -->
+    <string name="pin_activity_label">Ana ekrana ekle</string>
+    <string name="pin_shortcut_title">Kısayol ekle</string>
+    <string name="pin_widget_title">Widget ekle</string>
+    <string name="pin_add_action">Ana ekrana ekle</string>
+    <string name="pin_added">Ana ekrana eklendi</string>
+    <string name="pin_no_room">Ana ekranda yer yok</string>
+    <string name="pin_failed">Ana ekrana eklenemedi</string>
+    <string name="pin_preview_description">%2$s uygulamasından %1$s</string>
+    <string name="pinned_shortcut_unavailable">Bu kısayol kullanılamıyor</string>
+    <string name="pinned_shortcut_disabled_message">%1$s</string>
+    <string name="pinned_shortcut_profile_paused">Bu kısayolun uygulamaları duraklatıldı. Kullanmak için yeniden açın.</string>
+    <string name="drawer_show_suggestions">Önerilen uygulamalar</string>
+    <string name="drawer_show_suggestions_summary">Bir sonraki açabileceğiniz uygulamaları uygulama çekmecesinin üstünde gösterir. Yalnızca bu cihazda hesaplanır.</string>
+    <string name="drawer_suggested_apps">Önerilen uygulamalar</string>
+    <string name="drawer_suggested_section">Önerilen</string>
+    <string name="vertical_group_expanded">Genişletildi</string>
+    <string name="vertical_group_collapsed">Daraltıldı</string>
+    <string name="icon_shape_teardrop">Damla</string>
+    <string name="folder_customize_title">Klasörü özelleştir</string>
+    <string name="folder_background_color">Arka plan rengi</string>
+    <string name="folder_option_auto">Otomatik</string>
+    <string name="folder_color_primary">Birincil</string>
+    <string name="folder_color_secondary">İkincil</string>
+    <string name="folder_color_tertiary">Üçüncül</string>
+    <string name="folder_preview_style">Önizleme stili</string>
+    <string name="folder_preview_grid">2 × 2 ızgara</string>
+    <string name="folder_preview_stack">Yığın</string>
+    <string name="folder_label_visibility">Klasör etiketi</string>
+    <string name="folder_label_show">Göster</string>
+    <string name="folder_label_hide">Gizle</string>
+    <plurals name="grid_columns_capped">
+        <item quantity="one">Mevcut ekran genişliği ve simge veya metin boyutuyla %1$d sütun sığıyor.</item>
+        <item quantity="other">Mevcut ekran genişliği ve simge veya metin boyutuyla %1$d sütun sığıyor.</item>
+    </plurals>
+    <string name="edit_app_choose_gallery">Galeriden seç</string>
+    <string name="edit_app_gallery_summary">Galeri görseli</string>
+    <string name="edit_app_gallery_loading">Görsel hazırlanıyor…</string>
+    <string name="edit_app_gallery_error">Bu görsel kullanılamadı.</string>
+    <string name="edit_app_save_error">Uygulama özelleştirmesi kaydedilemedi.</string>
+
+    <!-- Settings categories -->
+    <string name="settings_icons_and_style">Simgeler ve stil</string>
+    <string name="settings_folders">Klasörler</string>
+    <string name="settings_widgets">Widget\'lar</string>
+    <string name="category_dock_summary">Konum, simgeler, arka plan</string>
+    <string name="category_drawer_summary">Düzen ve gizli uygulamalar</string>
+    <string name="category_folders_summary">Arka plan, önizleme ve etiket</string>
+    <string name="settings_folders_empty">Klasörlerinizi burada özelleştirmek için ana ekranda bir klasör oluşturun.</string>
+    <string name="category_style_summary">Tema, yazı tipi ve simgeler</string>
+    <string name="category_glance_summary">Bir Bakışta ve takvim</string>
+    <string name="category_widgets_summary">Saat ve widget alanı</string>
+    <string name="category_search_summary">Sonuçlar ve çevrimdışı mod</string>
+    <string name="category_gestures_summary">Kaydırma ve çift dokunma</string>
+    <string name="category_backup_summary">Dışa aktarım ve geri yükleme</string>
+    <string name="category_about_summary">Sürüm, dil ve kurulum</string>
+    <string name="settings_icons_summary">Şekil, simge paketleri ve bildirim noktaları</string>
+    <string name="settings_accessibility_summary">Kontrast, saydamlık ve hareket</string>
+    <string name="settings_section_manage_apps">Uygulama yönetimi</string>
+    <string name="density_shared_summary">Ana ekrandaki ve uygulama çekmecesindeki boşlukları ayarlar.</string>
+    <string name="settings_reset_home_widgets">Ana ekran ve widget seçeneklerini sıfırla</string>
+    <string name="settings_reset_home_widgets_note">Her iki düzenin ızgara ve liste seçenekleri sıfırlanır.</string>
+    <string name="settings_reset_icons">Simge ve etiket seçeneklerini sıfırla</string>
+    <string name="settings_reset_search">Arama ve ana ekran çubuğu seçeneklerini sıfırla</string>
+    <string name="settings_reset_launcher">Başlatıcı tercihlerini sıfırla</string>
+    <string name="settings_reset_launcher_note">Durum çubuğu görünürlüğü, duvar kâğıdı karartma, erişilebilirlik seçenekleri, çevrimdışı mod ve web aramasına yönlendirme sıfırlanır.</string>
+    <string name="scrubber_jump_to_letter">%1$s harfine git</string>
+    <string name="scrubber_previous_letter">Önceki harf</string>
+    <string name="scrubber_next_letter">Sonraki harf</string>
+    <string name="scrubber_favorites_action">Favorilere dön</string>
+    <string name="scrubber_search_action">Aramayı aç</string>
+    <string name="scrubber_search_anchor">A–Z dizininin sonunda arama</string>
+    <string name="scrubber_search_anchor_summary">Aramayı açmak için Z\'nin altındaki arama simgesinde parmağınızı bırakın</string>
+    <string name="floating_search_button">Yüzen arama düğmesi</string>
+    <string name="floating_search_button_summary">A–Z dizininin karşı tarafındaki alt köşede, aramayı klavyeyle açan yuvarlak bir düğme. Dizinin kendi arama simgesi de çalışmaya devam eder, ikisini birlikte kullanabilirsiniz</string>
+    <string name="scrubber_auto_hide">A–Z dizinini otomatik gizle</string>
+    <string name="scrubber_auto_hide_summary">Kullanılmadığında solar; geri getirmek için kenara dokunun veya listeyi kaydırın</string>
+    <string name="vertical_swipe_app_actions">Uygulamalarda kaydırma kısayolları açar</string>
+    <string name="vertical_swipe_app_actions_summary">Bir uygulamayı ortaya doğru kaydırarak kısayollarını ve seçeneklerini hemen açın</string>
+    <string name="vertical_folder_style">Klasör stili</string>
+    <string name="vertical_folder_style_summary">Klasörleri listenin içinde ya da klasörün yanında açılan bir kartta açın</string>
+    <string name="vertical_folder_style_inline">Liste içi</string>
+    <string name="vertical_folder_style_popup">Açılır kart</string>
+    <string name="accessibility_previous_page">Önceki sayfa</string>
+    <string name="accessibility_next_page">Sonraki sayfa</string>
+    <string name="accessibility_replace_dock_item">Dock’ta %1$s yerine koy</string>
+    <string name="lock_home_layout">Ana ekran düzenini kilitle</string>
+    <string name="lock_home_layout_summary">Uygulamalar, klasörler ve widget’lar oldukları yerde kalır. Uzun basma yine uygulama seçeneklerini, ana ekran menüsü yine ayarları ve duvar kâğıdını açar.</string>
+    <string name="home_layout_locked_message">Ana ekran düzeni kilitli. Kapatmak için Ayarlar › Ana ekran yolunu izleyin.</string>
+    <string name="pages_overview_title">Ana ekran sayfaları</string>
+    <string name="pages_overview_empty">Boş sayfa</string>
+    <string name="pages_overview_move_earlier">Sayfayı öne al</string>
+    <string name="pages_overview_move_later">Sayfayı sonraya al</string>
+    <string name="pages_overview_remove">Sayfayı kaldır</string>
+    <string name="pages_overview_add">Sayfa ekle</string>
+    <string name="pages_overview_open">Sayfayı aç</string>
+    <string name="row_spacing">Satır aralığı</string>
+    <string name="favorites_editor_count">%1$d / %2$d favori tek ekrana rahatça sığar</string>
+    <string name="favorites_editor_count_over">%1$d favori: liste ilk %2$d öğeden sonra kayar</string>
+    <string name="settings_group_appearance">Görünüm ve düzen</string>
+    <string name="settings_group_experience">Dijital denge ve gezinme</string>
+    <string name="settings_group_system">Sistem</string>
+    <string name="settings_advanced_options">Gelişmiş seçenekler</string>
+    <string name="settings_advanced_home_summary">Harf çubuğu, kaydırma hareketleri, düzen kilidi, döndürme ve durum çubuğu</string>
+    <string name="settings_search_placeholder">Ayarlarda ara</string>
+    <string name="settings_search_empty">“%1$s” ile eşleşen ayar yok</string>
+</resources>

@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OpenMinimal</string>
+
+    <!-- Generic actions -->
+    <string name="action_back">Back</string>
+    <string name="action_next">Next</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_not_now">Not now</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_unhide">Unhide</string>
+    <string name="action_set_default_launcher">Set as default launcher</string>
+    <string name="action_replay_onboarding">Run setup again</string>
+
+    <!-- Home and drawer -->
+    <string name="search_apps">Search apps</string>
+    <string name="action_open_all_apps">Open all apps</string>
+    <string name="action_close_drawer">Close all apps</string>
+    <string name="action_clear_search">Clear search</string>
+    <string name="action_home_options">Home options</string>
+    <string name="action_show_app_options">Show app options</string>
+    <string name="drawer_no_apps">No launchable apps were found.</string>
+    <string name="drawer_no_results">No apps match “%1$s”</string>
+    <string name="drawer_search_web">Search the web for “%1$s”</string>
+
+    <!-- App context menu -->
+    <string name="action_add_to_home">Add to home</string>
+    <string name="action_remove_from_home">Remove from home</string>
+    <string name="action_add_to_dock">Add to dock</string>
+    <string name="action_remove_from_dock">Remove from dock</string>
+    <string name="action_add_to_favorites">Add to favorites</string>
+    <string name="action_remove_from_favorites">Remove from favorites</string>
+    <string name="action_move_earlier">Move earlier</string>
+    <string name="action_move_later">Move later</string>
+    <string name="action_hide_app">Hide app</string>
+    <string name="action_app_widgets">Widgets</string>
+    <string name="action_app_info">App info</string>
+    <string name="action_uninstall">Uninstall</string>
+    <string name="message_app_hidden">%1$s hidden</string>
+
+    <!-- Errors -->
+    <string name="error_cannot_open_app">This app could not be opened.</string>
+    <string name="error_cannot_uninstall">This app could not be uninstalled.</string>
+    <string name="error_no_browser">No app available to search the web.</string>
+    <string name="error_no_wallpaper_picker">No wallpaper picker is available.</string>
+
+    <!-- Layouts and styles -->
+    <string name="layout_grid">Classic Grid</string>
+    <string name="layout_grid_desc">App grid, a dock and a swipe-up drawer.</string>
+    <string name="layout_vertical">Vertical List</string>
+    <string name="layout_vertical_desc">One-handed favorites with an A–Z edge index.</string>
+    <string name="style_minimal">Minimal</string>
+    <string name="style_minimal_desc">Text-only list and monochrome grid icons.</string>
+    <string name="style_android">Android</string>
+    <string name="style_android_desc">Material 3 with your wallpaper colors.</string>
+    <string name="style_glass">Glass</string>
+    <string name="style_glass_desc">Translucent panels with light edges.</string>
+    <string name="style_vivid">Vivid</string>
+    <string name="style_vivid_desc">Bold color and gradients.</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_mode">Light or dark</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_step">Step %1$d of %2$d</string>
+    <string name="onboarding_layout_title">Choose your home layout</string>
+    <string name="onboarding_layout_body">Each layout keeps its own apps and positions. Switch whenever you like.</string>
+    <string name="onboarding_style_title">Choose a style</string>
+    <string name="onboarding_style_body">Pick a look for your home screen. You can style the icons separately.</string>
+    <string name="onboarding_style_hint">You can mix any style with either layout later in Settings.</string>
+    <string name="onboarding_finish_title">Make OpenMinimal your home</string>
+    <string name="onboarding_finish_body">Android will ask you to confirm. You can also skip this and set it later in Settings.</string>
+    <string name="onboarding_starters">Start with common apps</string>
+    <string name="onboarding_starters_summary">Phone, messages, browser, camera and a few more, when installed.</string>
+    <string name="onboarding_privacy">No ads, accounts or tracking. Your layout stays on this device.</string>
+
+    <!-- Settings: root -->
+    <string name="settings_title">Settings</string>
+    <plurals name="summary_hidden_apps">
+        <item quantity="one">%1$d hidden app</item>
+        <item quantity="other">%1$d hidden apps</item>
+    </plurals>
+    <string name="default_home_title">Not your default launcher yet</string>
+    <string name="default_home_body">Make OpenMinimal your home app so the Home button opens it.</string>
+    <string name="default_home_active">OpenMinimal is your default launcher.</string>
+
+    <!-- Settings: layout -->
+    <string name="layout_preserved_note">Your grid and list options are saved separately.</string>
+    <string name="grid_columns">Columns</string>
+    <string name="scroll_wallpaper">Scroll wallpaper</string>
+    <string name="scroll_wallpaper_summary">Move the wallpaper when you swipe between home pages.</string>
+    <string name="allow_home_rotation">Allow home screen rotation</string>
+    <string name="allow_home_rotation_summary">Rotate the home screen when you turn your phone.</string>
+    <string name="allow_home_rotation_large_screen">Always on for tablets and unfolded screens.</string>
+    <string name="show_icons">Show icons</string>
+    <string name="list_position">List position</string>
+    <string name="list_position_top">Top</string>
+    <string name="list_position_center">Center</string>
+    <string name="list_position_bottom">Bottom</string>
+    <string name="list_text_alignment">Text alignment</string>
+    <string name="list_text_alignment_summary">Aligns the clock and list when icons are hidden.</string>
+    <string name="list_text_alignment_start">Start</string>
+    <string name="list_text_alignment_center">Center</string>
+    <string name="list_text_alignment_end">End</string>
+    <string name="scrubber_side">A–Z index side</string>
+    <string name="scrubber_auto">Trailing edge</string>
+    <string name="scrubber_left">Left</string>
+    <string name="scrubber_right">Right</string>
+    <string name="scrubber_content_description">Alphabet index</string>
+    <string name="reset_layout">Reset %1$s</string>
+    <string name="reset_layout_title">Reset this layout?</string>
+    <string name="reset_layout_body">This clears the apps and options saved for %1$s only. Your other layout and your style are not changed.</string>
+
+    <!-- Settings: style -->
+    <string name="wallpaper_dim">Wallpaper dimming</string>
+
+    <!-- Settings: icons and text -->
+    <string name="density">Density</string>
+    <string name="density_compact">Compact</string>
+    <string name="density_comfortable">Comfortable</string>
+    <string name="density_spacious">Spacious</string>
+    <string name="text_size">Text size</string>
+    <string name="display_shared_note">These settings apply to both layouts. App names also follow your system font size.</string>
+
+    <!-- Settings: apps -->
+    <string name="apps_on_home">On home</string>
+    <string name="apps_in_dock">In dock</string>
+    <string name="apps_favorites">Favorites</string>
+    <string name="apps_empty_hint">Nothing yet. Touch and hold an app in All apps to add it.</string>
+
+    <!-- Settings: accessibility -->
+    <string name="contrast_boost">Contrast boost</string>
+    <string name="contrast_boost_summary">Uses solid surfaces, stronger borders, label pills and higher text contrast.</string>
+    <string name="reduce_transparency">Reduce transparency</string>
+    <string name="reduce_transparency_summary">Uses solid surfaces instead of translucent ones.</string>
+    <string name="reduce_motion">Reduce motion</string>
+    <string name="reduce_motion_summary">Uses quick fades instead of sliding animations.</string>
+    <string name="accessibility_note">Animations are also turned down automatically when you disable them in Android’s settings.</string>
+
+    <!-- Settings: privacy -->
+    <string name="offline_mode">Offline mode</string>
+    <string name="offline_mode_summary">Turns off everything the launcher itself would do online.</string>
+    <string name="web_search_handoff">Web search handoff</string>
+    <string name="web_search_handoff_summary">Offer to search the web in your browser when you search apps.</string>
+    <string name="privacy_note">OpenMinimal has no account, no ads and no telemetry. Launching, search and all customization work fully offline.</string>
+    <string name="privacy_scope_note">Offline mode only controls what OpenMinimal itself does. It cannot stop other apps you open from using the internet.</string>
+
+    <!-- Settings: about -->
+    <string name="about_version">Version %1$s</string>
+    <string name="about_license">Free software under the GNU General Public License v3</string>
+    <string name="about_body">A launcher with two layouts and four styles, built to stay out of your way.</string>
+    <string name="hidden_apps_title">Hidden apps</string>
+    <string name="hidden_apps_show_in_drawer">Show in app drawer</string>
+    <string name="hidden_apps_show_in_drawer_summary">A locked section at the end of the app list</string>
+    <string name="hidden_apps_add">Add apps to hide</string>
+    <string name="hidden_apps_hide_selected">Hide</string>
+    <string name="hidden_apps_search">Search apps</string>
+    <string name="hidden_apps_unlock">Tap to unlock</string>
+    <string name="hidden_apps_unlock_title">Unlock hidden apps</string>
+    <string name="hidden_apps_manage">Manage</string>
+    <string name="hidden_apps_lock">Lock</string>
+    <string name="hidden_apps_none">No hidden apps</string>
+    <string name="hidden_apps_note">Hiding only changes OpenMinimal. Other apps and Android settings can still list these apps. Without a device lock, anyone using this phone can open the hidden list.</string>
+    <!-- Hint on an open folder's name while it is being edited, as on Pixel Launcher -->
+    <string name="folder_edit_name_hint">Edit name</string>
+    <!-- Pin requests (Chrome "Add to Home screen", in-app "Add widget") and pinned shortcuts -->
+    <string name="pin_activity_label">Add to home screen</string>
+    <string name="pin_shortcut_title">Add shortcut</string>
+    <string name="pin_widget_title">Add widget</string>
+    <string name="pin_add_action">Add to home screen</string>
+    <string name="pin_added">Added to home screen</string>
+    <string name="pin_no_room">No room on the home screen</string>
+    <string name="pin_failed">Couldn\'t add to the home screen</string>
+    <string name="pin_preview_description">%1$s from %2$s</string>
+    <string name="pinned_shortcut_unavailable">This shortcut isn\'t available</string>
+    <string name="pinned_shortcut_disabled_message">%1$s</string>
+    <string name="pinned_shortcut_profile_paused">This shortcut\'s apps are paused. Turn them back on to use it.</string>
+    <string name="drawer_show_suggestions">Suggested apps</string>
+    <string name="drawer_show_suggestions_summary">Show apps you are likely to open next at the top of the drawer. Worked out on this device only.</string>
+    <string name="drawer_suggested_apps">Suggested apps</string>
+    <string name="drawer_suggested_section">Suggested</string>
+    <string name="vertical_group_expanded">Expanded</string>
+    <string name="vertical_group_collapsed">Collapsed</string>
+    <string name="icon_shape_teardrop">Teardrop</string>
+    <string name="folder_customize_title">Customize folder</string>
+    <string name="folder_background_color">Background color</string>
+    <string name="folder_option_auto">Auto</string>
+    <string name="folder_color_primary">Primary</string>
+    <string name="folder_color_secondary">Secondary</string>
+    <string name="folder_color_tertiary">Tertiary</string>
+    <string name="folder_preview_style">Preview style</string>
+    <string name="folder_preview_grid">2 × 2 grid</string>
+    <string name="folder_preview_stack">Stacked</string>
+    <string name="folder_label_visibility">Folder label</string>
+    <string name="folder_label_show">Show</string>
+    <string name="folder_label_hide">Hide</string>
+    <plurals name="grid_columns_capped">
+        <item quantity="one">%1$d column fits at the current screen width and icon or text size.</item>
+        <item quantity="other">%1$d columns fit at the current screen width and icon or text size.</item>
+    </plurals>
+    <string name="edit_app_choose_gallery">Choose from gallery</string>
+    <string name="edit_app_gallery_summary">Gallery image</string>
+    <string name="edit_app_gallery_loading">Preparing image…</string>
+    <string name="edit_app_gallery_error">Could not use that image.</string>
+    <string name="edit_app_save_error">Could not save app customization.</string>
+
+    <!-- Settings categories -->
+    <string name="settings_icons_and_style">Icons &amp; style</string>
+    <string name="settings_folders">Folders</string>
+    <string name="settings_widgets">Widgets</string>
+    <string name="category_dock_summary">Position, icons, background</string>
+    <string name="category_drawer_summary">Layout and hidden apps</string>
+    <string name="category_folders_summary">Background, preview and label</string>
+    <string name="settings_folders_empty">Create a folder on your home screen to customize it here.</string>
+    <string name="category_style_summary">Themes, fonts and icon packs</string>
+    <string name="category_glance_summary">At a Glance and calendar</string>
+    <string name="category_widgets_summary">Clock and widget area</string>
+    <string name="category_search_summary">Results and offline mode</string>
+    <string name="category_gestures_summary">Swipe and double tap</string>
+    <string name="category_backup_summary">Export and restore backups</string>
+    <string name="category_about_summary">Version, language, setup</string>
+    <string name="settings_icons_summary">Shape, packs and notification dots</string>
+    <string name="settings_accessibility_summary">Contrast, transparency and motion</string>
+    <string name="settings_section_manage_apps">Manage apps</string>
+    <string name="density_shared_summary">Adjusts spacing on the home screen and in the app drawer.</string>
+    <string name="settings_reset_home_widgets">Reset home and widget options</string>
+    <string name="settings_reset_home_widgets_note">Resets grid and list options for both layouts.</string>
+    <string name="settings_reset_icons">Reset icon and label options</string>
+    <string name="settings_reset_search">Reset search and home bar options</string>
+    <string name="settings_reset_launcher">Reset launcher preferences</string>
+    <string name="settings_reset_launcher_note">Resets status bar visibility, wallpaper dimming, accessibility options, offline mode and web search handoff.</string>
+    <string name="scrubber_jump_to_letter">Jump to %1$s</string>
+    <string name="scrubber_previous_letter">Previous letter</string>
+    <string name="scrubber_next_letter">Next letter</string>
+    <string name="scrubber_favorites_action">Back to favorites</string>
+    <string name="scrubber_search_action">Open search</string>
+    <string name="scrubber_search_anchor">Search at the end of the A–Z index</string>
+    <string name="scrubber_search_anchor_summary">Let go on the search icon below Z to open search</string>
+    <string name="floating_search_button">Floating search button</string>
+    <string name="floating_search_button_summary">A round button in the bottom corner opposite the A–Z index that opens search with the keyboard. The index\'s own search icon keeps working, so you can use both</string>
+    <string name="scrubber_auto_hide">Auto-hide A–Z index</string>
+    <string name="scrubber_auto_hide_summary">Fades out when idle; touch the edge or scroll the list to bring it back</string>
+    <string name="vertical_swipe_app_actions">Swipe on apps opens shortcuts</string>
+    <string name="vertical_swipe_app_actions_summary">Swipe an app toward the centre to open its shortcuts and options right away</string>
+    <string name="vertical_folder_style">Folder style</string>
+    <string name="vertical_folder_style_summary">Open folders inside the list, or as a pop-up card next to the folder</string>
+    <string name="vertical_folder_style_inline">Inline</string>
+    <string name="vertical_folder_style_popup">Pop-up</string>
+    <string name="accessibility_previous_page">Previous page</string>
+    <string name="accessibility_next_page">Next page</string>
+    <string name="accessibility_replace_dock_item">Replace %1$s in dock</string>
+    <string name="lock_home_layout">Lock home screen layout</string>
+    <string name="lock_home_layout_summary">Apps, folders and widgets stay where they are. Long-press still opens app options, and the home menu still opens settings and wallpaper.</string>
+    <string name="home_layout_locked_message">Home screen layout is locked. Turn it off in Settings › Home screen.</string>
+    <string name="pages_overview_title">Home pages</string>
+    <string name="pages_overview_empty">Empty page</string>
+    <string name="pages_overview_move_earlier">Move page earlier</string>
+    <string name="pages_overview_move_later">Move page later</string>
+    <string name="pages_overview_remove">Remove page</string>
+    <string name="pages_overview_add">Add page</string>
+    <string name="pages_overview_open">Open page</string>
+    <string name="row_spacing">Row spacing</string>
+    <string name="favorites_editor_count">Favorites on this screen · %1$d of %2$d</string>
+    <string name="favorites_editor_count_over">Favorites · %1$d. Scroll to see more than %2$d.</string>
+    <string name="settings_group_appearance">Look &amp; layout</string>
+    <string name="settings_group_experience">Wellbeing &amp; navigation</string>
+    <string name="settings_group_system">System</string>
+    <string name="settings_advanced_options">Advanced options</string>
+    <string name="settings_advanced_home_summary">Fine-tune scrubber, swipe gestures, layout lock, rotation and status bar</string>
+    <string name="settings_search_placeholder">Search settings</string>
+    <string name="settings_search_empty">No settings match “%1$s”</string>
+</resources>

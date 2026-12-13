@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Appearance settings navigation & headers -->
+    <string name="settings_section_base_style">Base style</string>
+
+    <!-- Appearance notes -->
+    <string name="appearance_style_overrides_note">Pick a base style. Icon and home bar customizations persist when you switch styles.</string>
+    <string name="appearance_preview_title">Live preview</string>
+    <string name="appearance_preview_no_bars">Home dock and search bar hidden</string>
+
+    <!-- Icon treatment -->
+    <string name="appearance_icon_treatment">Icon treatment</string>
+    <string name="icon_treatment_style">Follow style</string>
+    <string name="icon_treatment_native">Stock Android</string>
+    <string name="icon_treatment_monochrome">Monochrome</string>
+    <string name="icon_treatment_desc_android_style">Native Android icons with no extra framing.</string>
+    <string name="icon_treatment_desc_other_style">Uses the active base style’s icon framing.</string>
+    <string name="icon_treatment_desc_native">Use the system shape without frames. A custom shape or icon pack still takes priority.</string>
+    <string name="icon_treatment_desc_monochrome">Uses themed monochrome adaptive icons on Android 13+ with a grayscale fallback.</string>
+
+    <!-- Icon shape -->
+    <string name="appearance_icon_shape">Icon shape</string>
+    <string name="icon_shape_style">Follow style</string>
+    <string name="icon_shape_system">System</string>
+    <string name="icon_shape_circle">Circle</string>
+    <string name="icon_shape_squircle">Squircle</string>
+    <string name="icon_shape_rounded_square">Rounded</string>
+    <string name="icon_shape_square">Square</string>
+    <string name="icon_shape_desc_system">Follows your device’s native adaptive icon mask.</string>
+
+    <!-- Text-only vertical list reuse -->
+    <string name="appearance_vertical_show_icons_summary">Turn off for a text-only vertical list.</string>
+
+    <!-- Home dock & search controls -->
+    <string name="appearance_show_dock">Show dock</string>
+    <string name="appearance_show_dock_summary_grid">Show your pinned dock row at the bottom of home.</string>
+    <string name="appearance_show_dock_summary_vertical">Applies when using Classic Grid layout.</string>
+    <string name="appearance_show_dock_labels">Show dock labels</string>
+    <string name="appearance_show_dock_labels_summary">Display app names beneath icons in the dock.</string>
+    <string name="appearance_dock_surface">Dock surface</string>
+
+    <string name="appearance_show_search_bar">Show home search bar</string>
+    <string name="appearance_show_search_bar_summary">Optional on home. Swipe up for all apps and search anytime.</string>
+    <string name="appearance_search_surface">Search bar surface</string>
+
+    <!-- Surface choices -->
+    <string name="surface_style_default">Follow style</string>
+    <string name="surface_style_solid">Solid</string>
+    <string name="surface_style_transparent">Transparent</string>
+
+    <!-- Reset overrides -->
+</resources>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Back up & restore -->
+    <string name="settings_section_backup_restore">Yedekle ve geri yükle</string>
+    <string name="backup_export_action">Yedeği dışa aktar</string>
+    <string name="backup_restore_action">Yedeği geri yükle</string>
+    <string name="backup_section_summary">Her iki düzeni ve ayarları dışa aktarın veya geri yükleyin. Şifrelenmemiş JSON dosyası gizli uygulama kimlikleri, açılış sayıları, kısayollar ve özel simgeler içerebilir. Dosyayı güvenli bir yerde saklayın.</string>
+    <string name="backup_widgets_note">Yedekler widget konumlarını içerir. Yerleşik widget\'lar otomatik olarak geri yüklenir. Mevcut uygulama widget\'ları korunur.</string>
+    <string name="backup_confirm_title">Yedek geri yüklensin mi?</string>
+    <string name="backup_confirm_body">Bu işlem mevcut ayarlarınızı ve ana ekran düzenlerinizi seçilen yedekle değiştirir. Geri yükledikten hemen sonra işlemi geri alabilirsiniz.</string>
+    <string name="backup_confirm_widgets_note">Mevcut uygulama widget\'larınız korunur. Tamamlanması gereken widget yerleşimleri Yedekle ve geri yükle bölümünün altında görünür.</string>
+    <plurals name="backup_confirm_missing_apps">
+        <item quantity="one">Bu yedekteki %1$d uygulama bu cihazda yüklü değil ve atlanacak.</item>
+        <item quantity="other">Bu yedekteki %1$d uygulama bu cihazda yüklü değil ve atlanacak.</item>
+    </plurals>
+    <string name="action_restore">Geri yükle</string>
+    <string name="message_backup_exported">Yedek kaydedildi</string>
+    <string name="message_backup_export_failed">Yedek dosyası kaydedilemedi.</string>
+    <string name="message_backup_restored">Yedek geri yüklendi</string>
+    <plurals name="message_backup_restored_widgets_needing_attention">
+        <item quantity="one">Yedek geri yüklendi · %1$d widget yerleşimi tamamlanmalı</item>
+        <item quantity="other">Yedek geri yüklendi · %1$d widget yerleşimi tamamlanmalı</item>
+    </plurals>
+    <plurals name="backup_widget_builtin_position_unavailable">
+        <item quantity="one">%1$d yerleşik widget kayıtlı konumuna yerleştirilemedi.</item>
+        <item quantity="other">%1$d yerleşik widget kayıtlı konumuna yerleştirilemedi.</item>
+    </plurals>
+    <string name="backup_widget_report_title">Tamamlanacak widget yerleşimleri</string>
+    <string name="backup_widget_move">%1$s öğesini taşı veya yeniden boyutlandır</string>
+    <string name="backup_widget_tap_to_set_up">Kurmak için dokunun: %1$s</string>
+    <string name="backup_widget_set_up">%1$s kuruldu</string>
+    <string name="backup_widget_dismiss">Kapat</string>
+    <string name="backup_widget_profile">%1$s (profil %2$d)</string>
+    <string name="backup_widget_vertical_position">Dikey liste · %1$d. satırdan başlar · %2$d satır yüksekliğinde</string>
+    <string name="backup_widget_grid_position">Klasik ızgara · %1$d. sayfa · %2$d. satır · %3$d. sütun · %4$d × %5$d hücre</string>
+    <string name="message_backup_restore_failed">Yedek geri yüklenemedi.</string>
+    <string name="message_backup_widgets_undo_incomplete">Bazı yerleşik widget konumları geri alınamadı.</string>
+    <string name="message_backup_invalid">Bu dosya geçerli bir OpenMinimal yedeği değil.</string>
+    <string name="message_backup_version_mismatch">Bu yedek, OpenMinimal\'in bu sürümü tarafından desteklenmeyen %1$d biçim sürümünü kullanıyor.</string>
+
+    <!-- Style presets -->
+    <string name="settings_style_presets">Stil ön ayarları</string>
+    <string name="summary_style_presets_builtin_only">Yerleşik görünümler · Kendinizinkini kaydedin ve paylaşın</string>
+    <plurals name="summary_style_presets_with_saved">
+        <item quantity="one">%1$d kayıtlı ön ayar · Paylaşılabilir görünümler</item>
+        <item quantity="other">%1$d kayıtlı ön ayar · Paylaşılabilir görünümler</item>
+    </plurals>
+    <string name="presets_save_current">Mevcut görünümü ön ayar olarak kaydet</string>
+    <string name="presets_import_action">Ön ayarı içe aktar</string>
+    <string name="presets_section_saved">Kayıtlı ön ayarlar</string>
+    <string name="presets_section_builtin">Yerleşik ön ayarlar</string>
+    <string name="presets_saved_empty">Henüz kayıtlı ön ayar yok. Stilinizi, simgelerinizi, dock\'u veya renklerinizi özelleştirip görünümünüzü yukarıdan kaydedin.</string>
+    <string name="presets_look_only_note">Ön ayarlar yalnızca başlatıcının nasıl göründüğünü değiştirir. Uygulamalarınız, ana ekran sayfalarınız, dock öğeleriniz ve favorileriniz olduğu gibi kalır.</string>
+
+    <string name="preset_builtin_stock_android">Saf Android</string>
+    <string name="preset_builtin_stock_android_desc">Uyarlanabilir Android simgeleri, alt dock, arama kapsülü ve Material You renkleri.</string>
+    <string name="preset_builtin_minimal_text">Minimal metin</string>
+    <string name="preset_builtin_minimal_text_desc">Sakin bir ekran için yalnızca metinli ana ekran, gizli dock ve gizli arama çubuğu.</string>
+    <string name="preset_builtin_glass">Cam</string>
+    <string name="preset_builtin_glass_desc">Buzlu yarı saydam yüzeyler, yuvarlak kare simgeler ve yumuşak duvar kâğıdı karartması.</string>
+    <string name="preset_builtin_dense_widgets">Yoğun widget\'lar</string>
+    <string name="preset_builtin_dense_widgets_desc">Daha fazla alan için sıkı aralıklar, daha küçük simge ve etiketler ile gizli arama çubuğu.</string>
+
+    <string name="preset_active_badge">Etkin</string>
+    <string name="action_apply_preset">Uygula</string>
+    <string name="action_share_preset">Ön ayarı paylaş</string>
+    <string name="action_rename_preset">Ön ayarı yeniden adlandır</string>
+    <string name="action_delete_preset">Ön ayarı sil</string>
+    <string name="action_save">Kaydet</string>
+    <string name="action_delete">Sil</string>
+    <string name="preset_save_dialog_title">Mevcut görünümü kaydet</string>
+    <string name="preset_rename_dialog_title">Ön ayarı yeniden adlandır</string>
+    <string name="preset_name_hint">Ön ayar adı</string>
+    <string name="preset_delete_dialog_title">Ön ayar silinsin mi?</string>
+    <string name="preset_delete_dialog_body">“%1$s” kayıtlı ön ayarlarınızdan kaldırılsın mı?</string>
+    <string name="preset_share_chooser_title">Stil ön ayarını paylaş</string>
+
+    <string name="message_preset_saved">“%1$s” ön ayarı kaydedildi</string>
+    <string name="message_preset_applied">“%1$s” uygulandı</string>
+    <string name="message_preset_renamed">“%1$s” olarak yeniden adlandırıldı</string>
+    <string name="message_preset_deleted">“%1$s” silindi</string>
+    <string name="message_preset_imported">“%1$s” ön ayarı içe aktarıldı</string>
+    <string name="message_preset_invalid">Bu dosya geçerli bir stil ön ayarı değil.</string>
+    <string name="message_preset_version_mismatch">Bu ön ayar, desteklenmeyen %1$d biçim sürümünü kullanıyor.</string>
+    <string name="message_preset_share_failed">Ön ayar dosyası paylaşılamadı.</string>
+
+    <!-- Undo snackbar messages -->
+    <string name="message_section_reset">Bölüm sıfırlandı</string>
+    <string name="message_layout_reset">%1$s sıfırlandı</string>
+    <string name="message_removed_from_home">%1$s ana ekrandan kaldırıldı</string>
+    <string name="message_removed_from_dock">%1$s dock\'tan kaldırıldı</string>
+    <string name="message_removed_from_favorites">%1$s favorilerden kaldırıldı</string>
+    <string name="message_app_removed_generic">Uygulama kaldırıldı</string>
+
+    <!-- App drawer options -->
+    <string name="settings_section_drawer_behavior">Düzen ve sıralama</string>
+    <string name="drawer_layout_title">Çekmece düzeni</string>
+    <string name="drawer_layout_grid">Izgara</string>
+    <string name="drawer_layout_list">Liste</string>
+    <string name="drawer_columns_title">Sütunlar</string>
+    <string name="drawer_background_opacity">Arka plan opaklığı</string>
+    <string name="drawer_sort_title">Sıralama düzeni</string>
+    <string name="drawer_sort_alphabetical">A–Z</string>
+    <string name="drawer_sort_most_used">En çok kullanılan</string>
+    <string name="drawer_sort_most_used_summary">Başlatma sayıları yalnızca cihazınızda tutulur.</string>
+    <string name="drawer_search_position_title">Arama çubuğu konumu</string>
+    <string name="drawer_search_top">Üst</string>
+    <string name="drawer_search_bottom">Alt</string>
+</resources>

@@ -1,0 +1,74 @@
+# Hand-written baseline profile; replace or refine with rules captured on a device (Macrobenchmark).
+# Flags: H hot, S startup, P post-startup. In class names `*` stays inside one package segment and `**`
+# crosses them, so `FooKt**` also covers the `FooKt$Bar$1` classes Compose and Kotlin generate.
+# AGP expands these wildcards against the app's classes before R8, and R8 carries the expanded rules over
+# to obfuscated and synthesized names (check app/build/intermediates/r8_art_profile/ after a release build).
+# AndroidX Compose, Activity, Lifecycle and DataStore ship their own profiles, which AGP merges in; the
+# library rules below add the paths a launcher leans on harder than their generic profiles assume.
+
+# --- Startup: application, activity, view model, settings decoding, app list, theme --------------------
+# Every app class is resolved ahead of time; the launcher is resident and loads most of them on day one.
+Lorg/openminimal/launcher/**;
+HSPLorg/openminimal/launcher/*;->**(**)**
+HSPLorg/openminimal/launcher/ui/*;->**(**)**
+HSPLorg/openminimal/launcher/data/**;->**(**)**
+HSPLorg/openminimal/launcher/system/**;->**(**)**
+HSPLorg/openminimal/launcher/ui/theme/**;->**(**)**
+# Coroutines and flows carry state publication and every off-main load (no profile of their own).
+HSPLkotlinx/coroutines/*;->**(**)**
+HSPLkotlinx/coroutines/flow/**;->**(**)**
+HSPLkotlinx/coroutines/internal/**;->**(**)**
+HSPLkotlinx/coroutines/scheduling/**;->**(**)**
+HSPLkotlinx/coroutines/sync/**;->**(**)**
+HSPLkotlinx/coroutines/android/**;->**(**)**
+HSPLkotlinx/coroutines/intrinsics/**;->**(**)**
+HSPLandroidx/compose/runtime/ComposerImpl;->**(**)**
+HSPLandroidx/compose/runtime/Recomposer;->**(**)**
+HSPLandroidx/compose/ui/platform/AndroidComposeView;->**(**)**
+HSPLandroidx/compose/ui/node/LayoutNode;->**(**)**
+
+# --- Home: pages, cells, dock, folder icons, At a Glance, widgets, vertical list ----------------------
+HSPLorg/openminimal/launcher/ui/home/**;->**(**)**
+HSPLorg/openminimal/launcher/ui/components/**;->**(**)**
+HSPLorg/openminimal/launcher/widget/**;->**(**)**
+HSPLorg/openminimal/launcher/ui/widgets/AtAGlanceWidgetKt**;->**(**)**
+HSPLorg/openminimal/launcher/ui/widgets/WidgetCanvasKt**;->**(**)**
+HSPLorg/openminimal/launcher/ui/widgets/WidgetController**;->**(**)**
+HSPLorg/openminimal/launcher/ui/widgets/WidgetHostView**;->**(**)**
+HSPLorg/openminimal/launcher/ui/widgets/LauncherAppWidgetHostView**;->**(**)**
+HSPLandroidx/compose/foundation/pager/**;->**(**)**
+
+# --- Drawer: warm composition, open/close motion, fling, A-Z scrubbing, search ------------------------
+HSPLorg/openminimal/launcher/ui/drawer/**;->**(**)**
+HSPLandroidx/compose/foundation/lazy/**;->**(**)**
+HSPLandroidx/compose/foundation/gestures/**;->**(**)**
+HSPLandroidx/compose/foundation/text/**;->**(**)**
+HSPLandroidx/compose/foundation/**;->**(**)**
+HSPLandroidx/compose/animation/core/**;->**(**)**
+HSPLandroidx/compose/ui/text/**;->**(**)**
+HSPLandroidx/compose/ui/graphics/**;->**(**)**
+HSPLandroidx/compose/ui/semantics/**;->**(**)**
+HSPLandroidx/compose/ui/input/**;->**(**)**
+HSPLandroidx/compose/ui/draw/**;->**(**)**
+HSPLandroidx/compose/ui/node/**;->**(**)**
+HSPLandroidx/compose/ui/layout/**;->**(**)**
+HSPLandroidx/compose/material3/Text**;->**(**)**
+HSPLandroidx/compose/material3/Tab**;->**(**)**
+
+# --- Folder open: overlay, backdrop, folder grid (in ui/home above), popup menus -----------------------
+HSPLorg/openminimal/launcher/ui/home/FolderOverlayKt**;->**(**)**
+HSPLandroidx/compose/ui/window/**;->**(**)**
+
+# --- Widget picker: catalog, previews, preview host views, drag out --------------------------------
+HSPLorg/openminimal/launcher/ui/widgets/WidgetPickerKt**;->**(**)**
+HSPLorg/openminimal/launcher/ui/widgets/WidgetPreviewHostView**;->**(**)**
+HSPLandroidx/compose/ui/viewinterop/**;->**(**)**
+HSPLandroidx/compose/material3/ModalBottomSheet**;->**(**)**
+HSPLandroidx/compose/material3/SheetState**;->**(**)**
+
+# --- Later: settings, customization, onboarding, pin requests (hot once opened, not at startup) ------
+HPLorg/openminimal/launcher/ui/settings/**;->**(**)**
+HPLorg/openminimal/launcher/ui/customize/**;->**(**)**
+HPLorg/openminimal/launcher/ui/onboarding/**;->**(**)**
+HPLorg/openminimal/launcher/ui/widgets/**;->**(**)**
+HPLorg/openminimal/launcher/pin/**;->**(**)**

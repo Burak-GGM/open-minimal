@@ -1,0 +1,1 @@
+İsteğe bağlı altı bölümle ana ekranı, arama çubuğunu, simgeleri ve uygulama çekmecesini önizleyin. Cam dock’u koruyup simge çerçevelerini kapatın. Dikey listede Widget ekle artık doğrudan seçiciyi açıyor. Düzenler arasında Ayarlar’dan geçin. Kısa mesajları yana kaydırarak kapatın.

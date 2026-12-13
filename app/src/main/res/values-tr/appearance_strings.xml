@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Appearance settings navigation & headers -->
+    <string name="settings_section_base_style">Temel stil</string>
+
+    <!-- Appearance notes -->
+    <string name="appearance_style_overrides_note">Bir temel stil seçin. Stil değiştirdiğinizde simge ve ana ekran çubuğu özelleştirmeleri korunur.</string>
+    <string name="appearance_preview_title">Canlı önizleme</string>
+    <string name="appearance_preview_no_bars">Ana ekran dock\'u ve arama çubuğu gizli</string>
+
+    <!-- Icon treatment -->
+    <string name="appearance_icon_treatment">Simge görünümü</string>
+    <string name="icon_treatment_style">Stili takip et</string>
+    <string name="icon_treatment_native">Stok Android</string>
+    <string name="icon_treatment_monochrome">Tek renk</string>
+    <string name="icon_treatment_desc_android_style">Ek çerçeve olmadan standart Android simgeleri.</string>
+    <string name="icon_treatment_desc_other_style">Etkin temel stilin simge çerçevelemesini kullanır.</string>
+    <string name="icon_treatment_desc_native">Sistem şeklini çerçevesiz kullanır. Seçtiğiniz özel şekil ve simge paketi önceliklidir.</string>
+    <string name="icon_treatment_desc_monochrome">Android 13 ve üzerinde temalı tek renkli uyarlanabilir simgeleri kullanır; desteklenmeyenlerde gri tonlama uygular.</string>
+
+    <!-- Icon shape -->
+    <string name="appearance_icon_shape">Simge şekli</string>
+    <string name="icon_shape_style">Stili takip et</string>
+    <string name="icon_shape_system">Sistem</string>
+    <string name="icon_shape_circle">Daire</string>
+    <string name="icon_shape_squircle">Yuvarlak kare</string>
+    <string name="icon_shape_rounded_square">Yuvarlatılmış</string>
+    <string name="icon_shape_square">Kare</string>
+    <string name="icon_shape_desc_system">Cihazınızın uyarlanabilir simge maskesini izler.</string>
+
+    <!-- Text-only vertical list reuse -->
+    <string name="appearance_vertical_show_icons_summary">Yalnızca metin içeren dikey liste için kapatın.</string>
+
+    <!-- Home dock & search controls -->
+    <string name="appearance_show_dock">Dock\'u göster</string>
+    <string name="appearance_show_dock_summary_grid">Sabitlenmiş dock satırını ana ekranın altında gösterir.</string>
+    <string name="appearance_show_dock_summary_vertical">Klasik ızgara düzeninde geçerlidir.</string>
+    <string name="appearance_show_dock_labels">Dock etiketlerini göster</string>
+    <string name="appearance_show_dock_labels_summary">Dock\'taki simgelerin altında uygulama adlarını gösterir.</string>
+    <string name="appearance_dock_surface">Dock yüzeyi</string>
+
+    <string name="appearance_show_search_bar">Ana ekran arama çubuğunu göster</string>
+    <string name="appearance_show_search_bar_summary">Ana ekranda isteğe bağlı. Tüm uygulamalar için yukarı kaydırın ve istediğiniz zaman arama yapın.</string>
+    <string name="appearance_search_surface">Arama çubuğu yüzeyi</string>
+
+    <!-- Surface choices -->
+    <string name="surface_style_default">Stili takip et</string>
+    <string name="surface_style_solid">Opak</string>
+    <string name="surface_style_transparent">Saydam</string>
+
+    <!-- Reset overrides -->
+</resources>

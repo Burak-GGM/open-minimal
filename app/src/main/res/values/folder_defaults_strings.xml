@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="folder_defaults_title">Default folder look</string>
+    <string name="folder_defaults_note">Used by new folders and by every folder you have not customized. A folder’s own Customize choices always win.</string>
+    <string name="folder_option_default">Default</string>
+    <string name="folder_add_apps">Add apps</string>
+    <string name="folder_add_apps_title">Add apps to %1$s</string>
+    <string name="folder_add_apps_confirm">Add</string>
+    <string name="folder_add_apps_search">Search apps</string>
+    <string name="folder_add_apps_none">Every app is already in this folder.</string>
+</resources>

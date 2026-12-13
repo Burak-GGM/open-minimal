@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Top-level Lawnchair-style settings categories -->
+    <string name="settings_home_screen">Ana ekran</string>
+    <string name="settings_dock">Dock</string>
+    <string name="settings_drawer">Uygulama çekmecesi</string>
+    <string name="settings_search">Arama</string>
+    <string name="settings_icons">Simgeler</string>
+    <string name="settings_fonts_and_colors">Yazı tipleri ve renkler</string>
+    <string name="settings_gestures">Hareketler</string>
+
+    <!-- Root summaries -->
+    <string name="summary_fonts_colors">%1$s · %2$s · %3$s</string>
+
+    <!-- Section labels & reset -->
+    <string name="settings_section_layout_mode">Düzen</string>
+    <string name="settings_section_home_grid">Izgara ve aralık</string>
+    <string name="settings_section_home_list">Liste seçenekleri</string>
+    <string name="settings_section_dock_visibility">Görünürlük ve etiketler</string>
+    <string name="settings_section_dock_style">Görünüm ve boyut</string>
+    <string name="settings_section_drawer_display">Görünüm</string>
+    <string name="settings_section_search_bar">Ana ekran arama çubuğu</string>
+    <string name="settings_section_search_behavior">Arama davranışı</string>
+    <string name="settings_section_icon_style">Simge stili</string>
+    <string name="settings_section_labels">Etiketler</string>
+    <string name="settings_section_colors">Tema ve vurgu</string>
+    <string name="settings_section_typography">Tipografi</string>
+    <string name="settings_section_gestures_home">Ana ekran hareketleri</string>
+    <string name="settings_section_display_system">Ekran</string>
+    <string name="language_title">Dil</string>
+    <string name="error_cannot_open_language_settings">Bu cihazda dil ayarları açılamadı.</string>
+    <string name="settings_section_accessibility">Erişilebilirlik</string>
+    <string name="settings_section_privacy">Gizlilik ve çevrimdışı</string>
+    <string name="settings_section_about">Hakkında</string>
+    <string name="action_reset_section">Bu bölümü sıfırla</string>
+    <string name="value_dp">%1$d dp</string>
+    <string name="value_percent">%%%1$d</string>
+
+    <!-- Preview labels -->
+    <string name="preview_home">Ana ekran</string>
+    <string name="preview_drawer">Uygulama çekmecesi</string>
+
+    <!-- Icons & labels -->
+    <string name="icon_size_home">Ana ekran simge boyutu</string>
+    <string name="icon_size_drawer">Çekmece simge boyutu</string>
+    <string name="icon_size_dock">Dock simge boyutu</string>
+    <string name="show_home_labels">Ana ekran etiketlerini göster</string>
+    <string name="show_home_labels_summary">Ana ekran ızgarasındaki simgelerin altında uygulama adlarını gösterir.</string>
+    <string name="show_drawer_labels">Çekmece etiketlerini göster</string>
+    <string name="show_drawer_labels_summary">Uygulama çekmecesindeki simgelerin altında uygulama adlarını gösterir.</string>
+    <string name="label_size">Etiket boyutu</string>
+    <string name="label_color">Etiket rengi</string>
+    <string name="label_color_auto">Otomatik</string>
+    <string name="label_color_white">Beyaz</string>
+    <string name="label_color_black">Siyah</string>
+    <string name="label_color_accent">Vurgu</string>
+    <string name="label_shadow">Etiket gölgesi</string>
+    <string name="label_shadow_summary">Duvar kâğıdı üzerindeki açık renkli etiketlerin arkasına yumuşak bir gölge ekler.</string>
+    <string name="home_text_only">Yalnızca metinli ana ekran ızgarası</string>
+    <string name="home_text_only_summary">Ana ekran ızgarasında simgeleri gizler ve yalnızca uygulama adlarını gösterir.</string>
+
+    <!-- Fonts & colors -->
+    <string name="font_family">Yazı tipi ailesi</string>
+    <string name="font_system">Sistem</string>
+    <string name="font_sans">Sans</string>
+    <string name="font_serif">Serif</string>
+    <string name="font_monospace">Eş aralıklı</string>
+    <string name="font_rounded">Yuvarlatılmış</string>
+    <string name="font_condensed">Sıkıştırılmış</string>
+    <string name="font_device_note">Cihazınızda zaten yüklü olan yazı tiplerini kullanır.</string>
+
+    <string name="accent_color">Vurgu rengi</string>
+    <string name="accent_style">Stili takip et</string>
+    <string name="accent_wallpaper">Duvar kâğıdı</string>
+    <string name="accent_wallpaper_note">Android 12 ve üzerinde Material You duvar kâğıdı renklerini, daha eski sürümlerde menekşe rengini kullanır.</string>
+    <string name="accent_palette_label">Renk örnekleri</string>
+    <string name="accent_violet">Menekşe</string>
+    <string name="accent_blue">Mavi</string>
+    <string name="accent_teal">Deniz mavisi</string>
+    <string name="accent_green">Yeşil</string>
+    <string name="accent_amber">Amber</string>
+    <string name="accent_coral">Mercan</string>
+    <string name="accent_rose">Gül</string>
+    <string name="accent_slate">Füme</string>
+
+    <!-- Search -->
+    <string name="search_bar_position">Arama çubuğu konumu</string>
+    <string name="search_position_bottom">Alt</string>
+    <string name="search_position_top">Üst</string>
+    <string name="search_position_hidden">Gizli</string>
+    <string name="search_bar_corner">Köşe stili</string>
+    <string name="search_corner_style">Stili takip et</string>
+    <string name="search_corner_pill">Kapsül</string>
+    <string name="search_corner_rounded">Yuvarlatılmış</string>
+    <string name="search_corner_square">Kare</string>
+    <string name="search_offline_note">Genel ve hakkında bölümünde Çevrimdışı mod etkinken web aramasına yönlendirme kapalıdır.</string>
+
+    <!-- Dock -->
+    <string name="dock_position">Dock konumu</string>
+    <string name="dock_position_bottom">Alt</string>
+    <string name="dock_position_top">Üst</string>
+    <string name="dock_max_icons">Dock\'taki en fazla simge sayısı</string>
+    <string name="bar_order">Çubuk sırası</string>
+    <string name="bar_order_summary">Dock ve arama çubuğu aynı kenardayken geçerlidir.</string>
+    <string name="bar_order_dock_above_search">Dock aramanın üstünde</string>
+    <string name="bar_order_search_above_dock">Arama dock\'un üstünde</string>
+    <string name="dock_background_opacity">Arka plan opaklığı</string>
+    <string name="dock_corner_radius">Köşe yarıçapı</string>
+
+    <!-- Gestures -->
+    <string name="gesture_double_tap">Boş alana çift dokun</string>
+    <string name="gesture_swipe_down">Ana ekranda aşağı kaydır</string>
+    <string name="gesture_vertical_scroll_note">Dikey listede favorilerden tüm uygulamalara geçmek için yukarı kaydırın.</string>
+    <string name="gesture_vertical_swipe_left">Ana ekranda sola kaydır</string>
+    <string name="gesture_vertical_swipe_right">Ana ekranda sağa kaydır</string>
+    <string name="gesture_vertical_horizontal_note">Yatay kaydırmalar ekran kenarlarından uzakta başlar; böylece A–Z dizini, uygulama satırı kaydırmaları ve Android Geri hareketi çalışmaya devam eder.</string>
+    <string name="gesture_swipe_up">Ana ekranda yukarı kaydır</string>
+    <string name="gesture_action_none">Yok</string>
+    <string name="gesture_action_drawer">Tüm uygulamaları aç</string>
+    <string name="gesture_action_search">Aramayı aç</string>
+    <string name="gesture_action_settings">Ayarları aç</string>
+    <string name="gesture_action_notifications">Bildirimleri aç</string>
+    <string name="gesture_long_press_note">Boş alana dokunup basılı tutmak her zaman duvar kâğıdı, widget\'lar ve ayarlar için ana ekran menüsünü açar.</string>
+    <string name="gesture_notifications_note">Bildirimleri açma, ekran kilidi erişilebilirlik hizmeti açıksa onu kullanır; değilse cihazınız izin verdiğinde Android\'in durum çubuğu hizmetini kullanır.</string>
+    <string name="settings_section_feedback">Geri bildirim</string>
+    <string name="gesture_haptic_feedback">Dokunsal geri bildirim</string>
+    <string name="gesture_haptic_feedback_summary">Hareketler, klasörler ve sürüklemeler için hafif titreşim. Cihazınızın dokunma geri bildirimi ayarını izler.</string>
+    <string name="error_cannot_open_notifications">Bu cihazda bildirimler açılamadı.</string>
+
+    <!-- General -->
+    <string name="hide_status_bar">Ana ekranda durum çubuğunu gizle</string>
+    <string name="hide_status_bar_summary">Ana ekranda üstteki durum çubuğunu gizler. Göz atmak için üst kenardan aşağı kaydırın.</string>
+
+    <!-- Lock screen gesture (opt-in accessibility service) -->
+    <string name="accessibility_service_label">OpenMinimal ekran kilidi</string>
+    <string name="accessibility_service_description">Ana ekranda boş alana çift dokunduğunuzda ekranı kilitlemeyi, aşağı kaydırdığınızda da bildirim panelini açmayı sağlar. Hiçbir şey okumaz: ekranınızı, yazdıklarınızı veya bildirimlerinizi göremez; yalnızca sizin yerinize Ekranı kilitle veya Bildirimler işlemini yapar. Siz açana kadar kapalı kalır.</string>
+    <string name="gesture_action_lock_screen">Ekranı kilitle</string>
+    <string name="gesture_lock_access_title">Ekran kilidi erişimi</string>
+    <string name="gesture_lock_access_on">Açık · Erişilebilirlik ayarlarında yönetmek için dokunun</string>
+    <string name="gesture_lock_access_off">Kapalı · Kilitlemek için bir erişilebilirlik hizmeti gerekir. Ekranınızdan hiçbir şey okumaz. Erişilebilirlik ayarlarını açmak için dokunun.</string>
+    <string name="gesture_lock_note">Android, bir uygulamanın ekranı kilitlemesine yalnızca erişilebilirlik hizmetiyle izin verir. OpenMinimal\'inki hiçbir olay ve ekran içeriği istemez; yalnızca Ekranı kilitle işlemini, açıksa aşağı kaydırma için de Bildirimler işlemini yapar.</string>
+    <string name="gesture_lock_sheet_title">Ana ekran hareketlerine izin verilsin mi?</string>
+    <string name="gesture_lock_sheet_body">OpenMinimal, çift dokunduğunuzda ekranı kilitlemek veya istediğinizde bildirim panelini açmak için Android erişilebilirlik hizmetini kullanır. Ekran içeriğini, tuş girişlerini veya erişilebilirlik olaylarını okumaz. Bu hizmetten veri kaydetmez veya paylaşmaz. Android erişilebilirlik ayarlarından istediğiniz zaman kapatabilirsiniz.</string>
+    <string name="gesture_lock_sheet_open">Kabul et ve devam et</string>
+    <string name="gesture_lock_sheet_dismiss">Şimdi değil</string>
+    <string name="error_cannot_open_accessibility">Bu cihazda erişilebilirlik ayarları açılamadı.</string>
+</resources>

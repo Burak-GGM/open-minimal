@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Onboarding: Pick apps -->
+    <string name="onboarding_pick_apps">Pick apps</string>
+    <string name="onboarding_pick_done">Done</string>
+    <string name="onboarding_pick_none">No apps selected. You can add apps from the drawer any time.</string>
+    <plurals name="onboarding_pick_count">
+        <item quantity="one">%1$d app</item>
+        <item quantity="other">%1$d apps</item>
+    </plurals>
+
+    <!-- Settings > About -->
+    <string name="about_dev_label" translatable="false">Dev</string>
+    <string name="about_licenses_title">Open-source licenses</string>
+    <string name="about_licenses_summary">Notice and attribution for Launcher3 and Lawnchair (Apache 2.0)</string>
+    <string name="about_licenses_intro">OpenMinimal is free software under the GNU General Public License v3. Portions are adapted from AOSP Launcher3 and Lawnchair, which are licensed under the Apache License, Version 2.0 (apache.org/licenses/LICENSE-2.0). The notice shipped with the app follows.</string>
+    <string name="about_licenses_notice_heading">Notice</string>
+    <string name="about_licenses_missing">The notice could not be loaded.</string>
+    <string name="about_diagnostics_title">Copy diagnostics</string>
+    <string name="about_diagnostics_summary">App and Android version, device model, layout, style and grid size. No app lists or personal data.</string>
+    <string name="about_diagnostics_copied">Diagnostics copied</string>
+    <string name="about_diagnostics_failed">Could not copy diagnostics</string>
+
+    <!-- Settings > Renamed & customized apps -->
+    <string name="customized_apps_title">Renamed &amp; customized apps</string>
+    <string name="customized_apps_none_short">None</string>
+    <string name="customized_apps_none">No apps have a custom name or icon. Long-press an app and choose Customize to change one.</string>
+    <string name="customized_apps_note">Custom names and icons only apply inside OpenMinimal. Reset an app to bring back its own name and icon.</string>
+    <string name="customized_apps_original">Originally %1$s</string>
+    <string name="customized_apps_custom_icon">Custom icon</string>
+    <string name="customized_apps_not_installed">Not installed</string>
+    <string name="customized_apps_reset_all">Reset all</string>
+    <plurals name="customized_apps_summary">
+        <item quantity="one">%1$d app</item>
+        <item quantity="other">%1$d apps</item>
+    </plurals>
+    <plurals name="customized_apps_reset_all_body">
+        <item quantity="one">Bring back the original name and icon of %1$d app?</item>
+        <item quantity="other">Bring back the original names and icons of %1$d apps?</item>
+    </plurals>
+
+    <!-- Settings > Search: web search engine -->
+    <string name="web_search_engine">Web search engine</string>
+    <string name="web_search_engine_summary">Where “Search the web” opens. The launcher never makes the request itself.</string>
+    <string name="web_search_engine_system">System default</string>
+    <string name="web_search_engine_google" translatable="false">Google</string>
+    <string name="web_search_engine_duckduckgo" translatable="false">DuckDuckGo</string>
+    <string name="web_search_engine_bing" translatable="false">Bing</string>
+    <string name="web_search_engine_startpage" translatable="false">Startpage</string>
+    <string name="web_search_engine_brave" translatable="false">Brave</string>
+    <string name="web_search_engine_custom">Custom URL</string>
+    <string name="web_search_custom_url">Search URL</string>
+    <string name="web_search_custom_hint">Put %1$s where the search words go, for example https://example.com/search?q=%1$s</string>
+    <string name="web_search_custom_invalid">Needs an http(s) address containing %1$s. System search is used until it is valid.</string>
+</resources>

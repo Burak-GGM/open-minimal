@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="media_card_now_playing">Şimdi çalıyor: %2$s, %1$s</string>
+    <string name="media_card_now_playing_no_artist">Şimdi çalıyor: %1$s</string>
+    <string name="media_card_open">%1$s uygulamasını aç</string>
+    <string name="media_card_play">Oynat</string>
+    <string name="media_card_pause">Duraklat</string>
+    <string name="media_card_previous">Önceki parça</string>
+    <string name="media_card_next">Sonraki parça</string>
+
+    <string name="media_show_title">Medya kontrollerini göster</string>
+    <string name="media_show_summary">Müzik veya video oynarken bir çalan parça kartı görünür, duraklatınca gizlenir</string>
+    <string name="media_show_summary_needs_access">Bildirim erişimi gerekir. Vermek için açın.</string>
+    <string name="at_a_glance_show_media_title">Medya kontrollerini göster</string>
+    <string name="at_a_glance_show_media_summary">Bir şey çalarken oynat/duraklat düğmeli bir çalan parça satırı</string>
+</resources>

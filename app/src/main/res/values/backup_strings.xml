@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Back up & restore -->
+    <string name="settings_section_backup_restore">Back up &amp; restore</string>
+    <string name="backup_export_action">Export backup</string>
+    <string name="backup_restore_action">Restore backup</string>
+    <string name="backup_section_summary">Export or restore both layouts and settings. The unencrypted JSON file can include hidden app identifiers, launch counts, shortcuts and custom icons. Keep it somewhere private.</string>
+    <string name="backup_widgets_note">Backups include widget positions. Built-in widgets are restored automatically. Existing app widgets are kept.</string>
+    <string name="backup_confirm_title">Restore backup?</string>
+    <string name="backup_confirm_body">This replaces your current settings and home layouts with the selected backup. You can undo right after restoring.</string>
+    <string name="backup_confirm_widgets_note">Your existing app widgets are kept. Any saved widget positions that need attention appear below Back up &amp; restore.</string>
+    <plurals name="backup_confirm_missing_apps">
+        <item quantity="one">%1$d app in this backup is not installed on this device and will be skipped.</item>
+        <item quantity="other">%1$d apps in this backup are not installed on this device and will be skipped.</item>
+    </plurals>
+    <string name="action_restore">Restore</string>
+    <string name="message_backup_exported">Backup saved</string>
+    <string name="message_backup_export_failed">Could not save backup file.</string>
+    <string name="message_backup_restored">Backup restored</string>
+    <plurals name="message_backup_restored_widgets_needing_attention">
+        <item quantity="one">Backup restored · %1$d widget placement needs attention</item>
+        <item quantity="other">Backup restored · %1$d widget placements need attention</item>
+    </plurals>
+    <plurals name="backup_widget_builtin_position_unavailable">
+        <item quantity="one">%1$d built-in widget could not be placed at its saved position.</item>
+        <item quantity="other">%1$d built-in widgets could not be placed at their saved positions.</item>
+    </plurals>
+    <string name="backup_widget_report_title">Widget placements to finish</string>
+    <string name="backup_widget_move">Move or resize %1$s</string>
+    <string name="backup_widget_tap_to_set_up">Tap to set up %1$s</string>
+    <string name="backup_widget_set_up">%1$s is set up</string>
+    <string name="backup_widget_dismiss">Dismiss</string>
+    <string name="backup_widget_profile">%1$s (profile %2$d)</string>
+    <string name="backup_widget_vertical_position">Vertical List · starts at row %1$d · height in rows · %2$d</string>
+    <string name="backup_widget_grid_position">Classic Grid · page %1$d · row %2$d · column %3$d · size · %4$d × %5$d</string>
+    <string name="message_backup_restore_failed">Could not restore the backup.</string>
+    <string name="message_backup_widgets_undo_incomplete">Some built-in widget positions could not be undone.</string>
+    <string name="message_backup_invalid">That file is not a valid OpenMinimal backup.</string>
+    <string name="message_backup_version_mismatch">This backup uses format version %1$d, which is not supported by this version of OpenMinimal.</string>
+
+    <!-- Style presets -->
+    <string name="settings_style_presets">Style presets</string>
+    <string name="summary_style_presets_builtin_only">Built-in looks · Save and share your own</string>
+    <plurals name="summary_style_presets_with_saved">
+        <item quantity="one">%1$d saved preset · Shareable looks</item>
+        <item quantity="other">%1$d saved presets · Shareable looks</item>
+    </plurals>
+    <string name="presets_save_current">Save current look as preset</string>
+    <string name="presets_import_action">Import preset</string>
+    <string name="presets_section_saved">Saved presets</string>
+    <string name="presets_section_builtin">Built-in presets</string>
+    <string name="presets_saved_empty">No saved presets yet. Customize your style, icons, dock, or colors, then save your look above.</string>
+    <string name="presets_look_only_note">Presets only change how the launcher looks. Your apps, home pages, dock items, and favorites stay untouched.</string>
+
+    <string name="preset_builtin_stock_android">Stock Android</string>
+    <string name="preset_builtin_stock_android_desc">Native adaptive icons, bottom dock, search pill, and Material You colors.</string>
+    <string name="preset_builtin_minimal_text">Minimal text</string>
+    <string name="preset_builtin_minimal_text_desc">Text-only home, no dock, and hidden search bar for a quiet screen.</string>
+    <string name="preset_builtin_glass">Glass</string>
+    <string name="preset_builtin_glass_desc">Frosted translucent surfaces, squircle icons, and soft wallpaper dimming.</string>
+    <string name="preset_builtin_dense_widgets">Dense widgets</string>
+    <string name="preset_builtin_dense_widgets_desc">Compact spacing, smaller icons and labels, and hidden search bar for more room.</string>
+
+    <string name="preset_active_badge">Active</string>
+    <string name="action_apply_preset">Apply</string>
+    <string name="action_share_preset">Share preset</string>
+    <string name="action_rename_preset">Rename preset</string>
+    <string name="action_delete_preset">Delete preset</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="preset_save_dialog_title">Save current look</string>
+    <string name="preset_rename_dialog_title">Rename preset</string>
+    <string name="preset_name_hint">Preset name</string>
+    <string name="preset_delete_dialog_title">Delete preset?</string>
+    <string name="preset_delete_dialog_body">Remove “%1$s” from your saved presets?</string>
+    <string name="preset_share_chooser_title">Share style preset</string>
+
+    <string name="message_preset_saved">Saved preset “%1$s”</string>
+    <string name="message_preset_applied">Applied “%1$s”</string>
+    <string name="message_preset_renamed">Renamed to “%1$s”</string>
+    <string name="message_preset_deleted">Deleted “%1$s”</string>
+    <string name="message_preset_imported">Imported preset “%1$s”</string>
+    <string name="message_preset_invalid">That file is not a valid style preset.</string>
+    <string name="message_preset_version_mismatch">This preset uses format version %1$d, which is not supported.</string>
+    <string name="message_preset_share_failed">Could not share preset file.</string>
+
+    <!-- Undo snackbar messages -->
+    <string name="message_section_reset">Section reset</string>
+    <string name="message_layout_reset">%1$s reset</string>
+    <string name="message_removed_from_home">%1$s removed from home</string>
+    <string name="message_removed_from_dock">%1$s removed from dock</string>
+    <string name="message_removed_from_favorites">%1$s removed from favorites</string>
+    <string name="message_app_removed_generic">App removed</string>
+
+    <!-- App drawer options -->
+    <string name="settings_section_drawer_behavior">Layout and sorting</string>
+    <string name="drawer_layout_title">Drawer layout</string>
+    <string name="drawer_layout_grid">Grid</string>
+    <string name="drawer_layout_list">List</string>
+    <string name="drawer_columns_title">Columns</string>
+    <string name="drawer_background_opacity">Background opacity</string>
+    <string name="drawer_sort_title">Sort order</string>
+    <string name="drawer_sort_alphabetical">A–Z</string>
+    <string name="drawer_sort_most_used">Most used</string>
+    <string name="drawer_sort_most_used_summary">Launch counts stay strictly on your device.</string>
+    <string name="drawer_search_position_title">Search bar position</string>
+    <string name="drawer_search_top">Top</string>
+    <string name="drawer_search_bottom">Bottom</string>
+</resources>

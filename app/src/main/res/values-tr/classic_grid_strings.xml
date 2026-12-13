@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Non-drag ways to move an app icon on the classic home grid; the same moves a hold-and-drag makes. -->
+    <string name="grid_icon_move_left">Sola taşı</string>
+    <string name="grid_icon_move_right">Sağa taşı</string>
+    <string name="grid_icon_move_up">Yukarı taşı</string>
+    <string name="grid_icon_move_down">Aşağı taşı</string>
+</resources>

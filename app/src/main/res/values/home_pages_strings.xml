@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Classic grid: home pages -->
+    <string name="grid_rows">Rows</string>
+    <!-- %1$d current page number, %2$d number of pages -->
+    <string name="home_page_indicator">Page %1$d of %2$d</string>
+    <string name="home_move_to_previous_page">Move to previous page</string>
+    <string name="home_move_to_next_page">Move to next page</string>
+    <string name="add_new_apps_title">Add new apps to Home screen</string>
+    <string name="add_new_apps_summary">Newly installed apps go to the first free spot on the last page of the Classic Grid.</string>
+    <string name="home_page_set_default">Set as home page</string>
+    <string name="home_page_is_default">This is the home page</string>
+</resources>

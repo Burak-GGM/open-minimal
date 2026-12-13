@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="folder_defaults_title">Varsayılan klasör görünümü</string>
+    <string name="folder_defaults_note">Yeni klasörlerde ve özelleştirmediğiniz tüm klasörlerde kullanılır. Bir klasörün kendi Özelleştir seçimleri her zaman önceliklidir.</string>
+    <string name="folder_option_default">Varsayılan</string>
+    <string name="folder_add_apps">Uygulama ekle</string>
+    <string name="folder_add_apps_title">%1$s klasörüne uygulama ekle</string>
+    <string name="folder_add_apps_confirm">Ekle</string>
+    <string name="folder_add_apps_search">Uygulama ara</string>
+    <string name="folder_add_apps_none">Tüm uygulamalar zaten bu klasörde.</string>
+</resources>
