@@ -10,6 +10,7 @@ import org.openminimal.launcher.ui.SettingsPage
 
 class SettingsSearchTest {
     private fun englishTitles(resId: Int): String = when (resId) {
+        R.string.store_title -> "Preset Store"
         R.string.settings_home_screen -> "Home screen"
         R.string.settings_dock -> "Dock"
         R.string.settings_drawer -> "App drawer"
@@ -31,6 +32,7 @@ class SettingsSearchTest {
     }
 
     private fun turkishTitles(resId: Int): String = when (resId) {
+        R.string.store_title -> "Preset Mağazası"
         R.string.settings_home_screen -> "Ana ekran"
         R.string.settings_dock -> "Dock"
         R.string.settings_drawer -> "Uygulama çekmecesi"
@@ -49,6 +51,16 @@ class SettingsSearchTest {
         R.string.settings_section_backup_restore -> "Yedekle ve geri yükle"
         R.string.settings_section_about -> "Hakkında"
         else -> ""
+    }
+
+    @Test
+    fun presetStoreCanBeFoundInBothLayoutsAndLanguages() {
+        for (layout in LayoutMode.entries) {
+            val en = filterSettingsEntries(SETTINGS_SEARCH_CATALOG, "preset store", layout, ::englishTitles)
+            val tr = filterSettingsEntries(SETTINGS_SEARCH_CATALOG, "mağaza", layout, ::turkishTitles)
+            assertEquals(SettingsPage.PRESET_STORE, en.first().page)
+            assertEquals(SettingsPage.PRESET_STORE, tr.first().page)
+        }
     }
 
     @Test

@@ -91,6 +91,7 @@ fun SettingsScreen(page: SettingsPage, state: UiState, vm: LauncherViewModel) {
     val onBack = { vm.settingsBack() }
     when (page.forLayout(state.settings.layoutMode)) {
         SettingsPage.ROOT -> RootPage(state, vm, onBack)
+        SettingsPage.PRESET_STORE -> PresetStorePage(state, vm, onBack)
         SettingsPage.HOME_SCREEN -> HomeScreenPage(state, vm, onBack)
         SettingsPage.DOCK -> DockPage(state, vm, onBack)
         SettingsPage.DRAWER -> DrawerPage(state, vm, onBack)
@@ -170,6 +171,7 @@ private fun RootPage(state: UiState, vm: LauncherViewModel, onBack: () -> Unit) 
     val lookGroup = remember(categories) {
         categories.filter {
             it in setOf(
+                SettingsPage.PRESET_STORE,
                 SettingsPage.HOME_SCREEN,
                 SettingsPage.ICONS_AND_STYLE,
                 SettingsPage.WIDGETS,
@@ -332,6 +334,7 @@ private fun RootPage(state: UiState, vm: LauncherViewModel, onBack: () -> Unit) 
 private fun CategoryRow(page: SettingsPage, state: UiState, onClick: () -> Unit) {
     val layout = state.settings.layoutMode
     val category = when (page) {
+        SettingsPage.PRESET_STORE -> Category(R.string.store_title, R.string.store_summary, SettingsIcons.Presets)
         SettingsPage.HOME_SCREEN -> Category(R.string.settings_home_screen, layoutName(layout), Icons.Outlined.Home)
         SettingsPage.DOCK -> Category(R.string.settings_dock, R.string.category_dock_summary, SettingsIcons.Dock)
         SettingsPage.DRAWER -> Category(R.string.settings_drawer, R.string.category_drawer_summary, LauncherIcons.AppsGrid)
@@ -798,6 +801,8 @@ private fun DrawerPage(state: UiState, vm: LauncherViewModel, onBack: () -> Unit
         item {
             SettingsCard {
                 DrawerBehaviorRows(settings, vm, drawerColumns) { drawerColumns = it }
+                SettingsDivider()
+                StoreIconRow(vm)
                 if (hasPrivateSpace) {
                     SettingsDivider()
                     SwitchRow(

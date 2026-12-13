@@ -39,7 +39,7 @@ object OnboardingSelection {
         val placed = if (s.layoutMode == LayoutMode.GRID) {
             (s.grid.pinned + s.grid.dock + s.grid.folders.values.flatMap { it.apps }).toSet()
         } else s.vertical.favoriteAppKeys().toSet()
-        return apps.filter { it.profileSerial == null && !it.isShortcut && it.key !in placed && it.key !in s.hiddenApps }
+        return apps.filter { it.profileSerial == null && !it.isPresetStore && !it.isShortcut && it.key !in placed && it.key !in s.hiddenApps }
     }
 
     /** Empty and untouched are distinct on first run. On later runs additions are always explicit. */

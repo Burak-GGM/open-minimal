@@ -78,6 +78,9 @@ class MainActivity : ComponentActivity() {
                     }
             }
         }
+        if (intent.action == PresetStoreActivity.ACTION_OPEN && savedInstanceState == null) {
+            viewModel.openStoreFromIcon()
+        }
         setContent {
             CompositionLocalProvider(
                 LocalIconRepository provides launcherApp.iconRepository,
@@ -107,7 +110,12 @@ class MainActivity : ComponentActivity() {
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         // Pressing Home while we are already on top returns to the home surface.
-        if (intent.hasCategory(Intent.CATEGORY_HOME)) viewModel.onHomeReselected()
+        if (intent.hasCategory(Intent.CATEGORY_HOME)) {
+            viewModel.onHomeReselected()
+        }
+        if (intent.action == PresetStoreActivity.ACTION_OPEN) {
+            viewModel.openStoreFromIcon()
+        }
     }
 
     // Bind-consent and widget-configure screens return here. The coordinator is not tied to this

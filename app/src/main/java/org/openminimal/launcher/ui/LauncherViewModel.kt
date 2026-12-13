@@ -2,6 +2,7 @@ package org.openminimal.launcher.ui
 
 import android.Manifest
 import android.app.Application
+import android.app.WallpaperManager
 import android.content.BroadcastReceiver
 import android.content.ClipData
 import android.content.ClipboardManager
@@ -119,6 +120,8 @@ import org.openminimal.launcher.data.withPinnedShortcut
 import org.openminimal.launcher.data.referencedShortcutKeys
 import org.openminimal.launcher.data.StarterApps
 import org.openminimal.launcher.data.StockHome
+import org.openminimal.launcher.PresetStoreActivity
+import org.openminimal.launcher.data.HomePreset
 import org.openminimal.launcher.data.StylePreset
 import org.openminimal.launcher.data.UndoTracker
 import org.openminimal.launcher.data.WidgetBackupMetadata
@@ -317,6 +320,14 @@ class LauncherViewModel(application: Application) : AndroidViewModel(application
         widgetPickerPackage = null
     }
 
+    /** Number of times the user chose "Not now" during a mindful launch pause today (positive reinforcement). */
+    var mindfulSkipsToday by mutableIntStateOf(0)
+        private set
+    private var dailyCountersHydrated = false
+    private var launchCounterDay: String = ""
+    private var todayAppOpens by mutableStateOf<Map<String, Int>>(emptyMap())
+    private val lastAppLaunchMillis = HashMap<String, Long>()
+
     init {
         refreshWidgetPackages()
         viewModelScope.launch { iconPackRepository.refreshPacks() }
@@ -332,6 +343,7 @@ class LauncherViewModel(application: Application) : AndroidViewModel(application
             ContextCompat.RECEIVER_NOT_EXPORTED,
         )
         viewModelScope.launch {
+            // The counters above must exist before a cached DataStore can emit synchronously.
             settingsRepository.dailyFocusCounters.collect { saved ->
                 val now = System.currentTimeMillis()
                 val today = ensureLaunchCounterDay(now)
@@ -733,13 +745,6 @@ class LauncherViewModel(application: Application) : AndroidViewModel(application
         private set
     var usageLoading by mutableStateOf(false)
         private set
-    /** Number of times the user chose "Not now" during a mindful launch pause today (positive reinforcement). */
-    var mindfulSkipsToday by mutableIntStateOf(0)
-        private set
-    private var dailyCountersHydrated = false
-    private var launchCounterDay: String = ""
-    private var todayAppOpens by mutableStateOf<Map<String, Int>>(emptyMap())
-    private val lastAppLaunchMillis = HashMap<String, Long>()
 
     private fun ensureLaunchCounterDay(now: Long): String {
         val today = FocusPolicy.day(now).toString()
@@ -986,7 +991,8 @@ class LauncherViewModel(application: Application) : AndroidViewModel(application
         if (customizeElement != null) closeCustomizeSheet()
         homeEditMode = false
         closeDrawer()
-        settingsReturnPage = org.openminimal.launcher.ui.home.SettingsReturnPolicy.returnOverride(origin, page)
+        settingsReturnPage = if (page == SettingsPage.PRESET_STORE) origin
+            else org.openminimal.launcher.ui.home.SettingsReturnPolicy.returnOverride(origin, page)
         settingsPage = page
     }
 
@@ -1123,7 +1129,8 @@ class LauncherViewModel(application: Application) : AndroidViewModel(application
 
     /** Steps back inside settings; leaves settings from the root page. */
     fun settingsBack() {
-        val next = org.openminimal.launcher.ui.home.SettingsReturnPolicy.backTarget(settingsPage, settingsReturnPage)
+        val next = if (settingsPage == SettingsPage.PRESET_STORE) settingsReturnPage
+            else org.openminimal.launcher.ui.home.SettingsReturnPolicy.backTarget(settingsPage, settingsReturnPage)
         settingsReturnPage = null
         settingsPage = next
     }
@@ -1163,7 +1170,18 @@ class LauncherViewModel(application: Application) : AndroidViewModel(application
         homeEditMode = false
     }
 
+    private var previousWallpaperId: Int? = null
+
+    private fun systemWallpaperId(): Int? = runCatching {
+        WallpaperManager.getInstance(app).getWallpaperId(WallpaperManager.FLAG_SYSTEM)
+    }.getOrNull()
+
     fun refreshHomeRole() {
+        previousWallpaperId?.let { before ->
+            previousWallpaperId = null
+            // A cancelled system picker must leave the local artwork alone.
+            if (systemWallpaperId()?.let { it != before } == true) useDeviceWallpaper()
+        }
         refreshFocus()
         hasContactsPermission = searchRepository.hasContactsPermission()
         hasCalendarPermission = ContextCompat.checkSelfPermission(app, Manifest.permission.READ_CALENDAR) == PackageManager.PERMISSION_GRANTED
@@ -1866,6 +1884,44 @@ class LauncherViewModel(application: Application) : AndroidViewModel(application
 
     fun unhide(key: String) = update { it.withHidden(key, false) }
 
+    var storeIconVisible by mutableStateOf(PresetStoreActivity.isVisible(app))
+        private set
+
+    /** The drawer routes locally. The exported icon is also usable from other launchers. */
+    fun openStoreFromIcon() {
+        if (!storeIconVisible) return
+        onHomeReselected()
+        openSettings(SettingsPage.PRESET_STORE)
+    }
+
+    fun changeStoreIconVisibility(visible: Boolean) {
+        try {
+            PresetStoreActivity.setVisible(app, visible)
+            storeIconVisible = PresetStoreActivity.isVisible(app)
+            appRepository.refresh()
+        } catch (_: SecurityException) {
+            _events.tryEmit(UiEvent.Message(R.string.store_icon_error))
+        }
+    }
+
+    fun useDeviceWallpaper() = update { it.copy(homeBackdrop = null) }
+
+    fun applyHomePreset(preset: HomePreset, includeWallpaper: Boolean) {
+        val current = state.value?.settings ?: return
+        if (current.layoutMode != preset.layout && refusedByLock()) return
+        if (!current.onboardingCompleted) {
+            update { preset.applyTo(it, includeWallpaper) }
+            settingsBack()
+            return
+        }
+        val title = app.getString(preset.title)
+        updateUndoable(
+            kind = { _, _ -> UndoMessageKind.PresetApplied(title) },
+            unchangedFallback = UiEvent.FormattedMessage(R.string.message_preset_applied, title),
+        ) { preset.applyTo(it, includeWallpaper) }
+        onHomeReselected()
+    }
+
     // region Style presets
 
     fun applyPreset(preset: StylePreset, displayName: String = preset.name) {
@@ -2235,6 +2291,10 @@ class LauncherViewModel(application: Application) : AndroidViewModel(application
         else copy(pinnedShortcuts = pinnedShortcuts + (key to PinnedShortcut(label).normalized()))
 
     private fun launchNow(target: FocusLaunch) {
+        if (target.entry.isPresetStore && target.pinnedShortcutKey == null && target.shortcut == null) {
+            openStoreFromIcon()
+            return
+        }
         val reduceMotion = reduceLaunchMotion
         val success = when {
             target.pinnedShortcutKey != null -> pinnedShortcuts.start(
@@ -2529,7 +2589,9 @@ class LauncherViewModel(application: Application) : AndroidViewModel(application
     }
 
     fun chooseWallpaper() {
+        previousWallpaperId = state.value?.settings?.homeBackdrop?.let { systemWallpaperId() }
         if (!SystemActions.chooseWallpaper(getApplication())) {
+            previousWallpaperId = null
             _events.tryEmit(UiEvent.Message(R.string.error_no_wallpaper_picker))
         }
     }

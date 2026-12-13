@@ -27,6 +27,21 @@ OpenMinimal is a home screen for Android. Set up a page of widgets and folders f
 - **Vertical List** &nbsp; Put favorites within reach, slide along the alphabet to jump to a letter, or scroll straight into all apps. Hold a favorite to remove it.
 - **Both** &nbsp; Long-press empty space to add a widget or open Home settings. Search apps offline, save a style preset, or export your layout to a local file.
 
+## Try a home screen
+
+Choose **Start with a preset** during setup or open **Home settings → Preset Store**. Browse four grids and four lists offline. Tap a preview to enlarge it, then apply the look to your own apps. Matching backgrounds are optional and only appear in OpenMinimal.
+
+To keep the store in Settings alone, turn off **Show Preset Store icon** in the store’s settings. The same menu lets you return to your device wallpaper.
+
+<p align="center">
+  <a href="app/src/main/res/drawable-nodpi/store_preview_classic.webp"><img src="app/src/main/res/drawable-nodpi/store_preview_classic.webp" width="22%" alt="Classic grid"></a> &nbsp;
+  <a href="app/src/main/res/drawable-nodpi/store_preview_glass.webp"><img src="app/src/main/res/drawable-nodpi/store_preview_glass.webp" width="22%" alt="Prism glass panels"></a> &nbsp;
+  <a href="app/src/main/res/drawable-nodpi/store_preview_carbon.webp"><img src="app/src/main/res/drawable-nodpi/store_preview_carbon.webp" width="22%" alt="Carbon monochrome list"></a> &nbsp;
+  <a href="app/src/main/res/drawable-nodpi/store_preview_minimal.webp"><img src="app/src/main/res/drawable-nodpi/store_preview_minimal.webp" width="22%" alt="Paper text-only list"></a>
+</p>
+
+[How to add another preset](docs/PRESET-CATALOG.md)
+
 ## Make one change at a time
 
 Start with **Minimal**, **Android**, **Glass** or **Vivid**. Keep the glass dock and turn off icon frames. Move the search bar to the top, use monochrome icons, or hide labels entirely.

@@ -187,6 +187,7 @@ internal object Keys {
     val density = stringPreferencesKey("density")
     val iconScale = floatPreferencesKey("icon_scale")
     val textScale = floatPreferencesKey("text_scale")
+    val homeBackdrop = stringPreferencesKey("home_backdrop")
     val wallpaperDim = floatPreferencesKey("wallpaper_dim")
     val hideStatusBar = booleanPreferencesKey("hide_status_bar")
     val allowHomeRotation = booleanPreferencesKey("allow_home_rotation")
@@ -367,6 +368,7 @@ internal fun Preferences.toSettings(): LauncherSettings {
         density = enum(Keys.density, defaults.density),
         iconScale = storedIconScale ?: defaults.iconScale,
         textScale = this[Keys.textScale] ?: defaults.textScale,
+        homeBackdrop = HomeBackdrop.find(this[Keys.homeBackdrop]),
         wallpaperDim = this[Keys.wallpaperDim] ?: defaults.wallpaperDim,
         hideStatusBar = this[Keys.hideStatusBar] ?: defaults.hideStatusBar,
         allowHomeRotation = this[Keys.allowHomeRotation] ?: defaults.allowHomeRotation,
@@ -512,6 +514,7 @@ internal fun androidx.datastore.preferences.core.MutablePreferences.write(settin
     this[Keys.iconScale] = settings.iconScale
     this[Keys.textScale] = settings.textScale
     this[Keys.wallpaperDim] = settings.wallpaperDim
+    if (settings.homeBackdrop == null) remove(Keys.homeBackdrop) else this[Keys.homeBackdrop] = settings.homeBackdrop.id
     this[Keys.hideStatusBar] = settings.hideStatusBar
     this[Keys.allowHomeRotation] = settings.allowHomeRotation
     this[Keys.contrastBoost] = settings.contrastBoost

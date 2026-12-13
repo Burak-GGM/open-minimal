@@ -4,6 +4,7 @@ import org.openminimal.launcher.data.LayoutMode
 
 enum class SettingsPage {
     ROOT,
+    PRESET_STORE,
     HOME_SCREEN,
     DOCK,
     DRAWER,

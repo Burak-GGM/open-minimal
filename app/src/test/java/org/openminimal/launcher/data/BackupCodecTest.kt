@@ -103,6 +103,7 @@ class BackupCodecTest {
             iconScale = 1.2f,
             textScale = 1.1f,
             wallpaperDim = 0.35f,
+            homeBackdrop = HomeBackdrop.PRISM,
             hideStatusBar = true,
             allowHomeRotation = true,
             contrastBoost = true,

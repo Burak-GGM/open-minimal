@@ -174,7 +174,7 @@ fun buildAppActions(resources: Resources, app: AppEntry, state: UiState, vm: Lau
         }
     }
     // A pinned shortcut is not an app: it is removed by dragging it to Remove, never hidden.
-    if (!app.isShortcut) {
+    if (!app.isShortcut && !app.isPresetStore) {
         actions += MenuAction(
             label = resources.getString(R.string.action_hide_app),
             icon = LauncherIcons.VisibilityOff,

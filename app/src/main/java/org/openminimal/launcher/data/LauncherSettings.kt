@@ -259,6 +259,7 @@ data class LauncherSettings(
     val iconScale: Float = 1f,
     val textScale: Float = 1f,
     val wallpaperDim: Float = 0f,
+    val homeBackdrop: HomeBackdrop? = null,
     val hideStatusBar: Boolean = false,
     /** Pixel Launcher's "Allow home screen rotation": phones stay portrait unless enabled; large screens (>= 600dp) always rotate. */
     val allowHomeRotation: Boolean = false,

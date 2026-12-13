@@ -1,5 +1,7 @@
 Uygulamalarınızı alıştığınız Android ızgarasına yerleştirin veya favorilerinizi tek elle erişebileceğiniz dikey bir listede tutun. OpenMinimal iki düzeni bağımsız kaydeder. Yeni bir görünüm deneyip eski düzeninize dönebilirsiniz.
 
+Çevrimdışı çalışan Preset Mağazası’nda sekiz ücretsiz tasarımdan birini seçin. Izgarayı veya listeyi önizleyin. Kendi duvar kâğıdınızı koruyabilir veya eşleşen arka planı yalnızca OpenMinimal’da kullanabilirsiniz. Mağazaya kurulumdan ve Ayarlar’dan ulaşabilir, uygulama çekmecesindeki simgesini gizleyebilirsiniz.
+
 Izgarada simgeyi boş bir yere sürükleyin. Klasör oluşturmak için başka bir uygulamanın üzerine bırakın. Widget eklemek için boş alana basılı tutun. Dikey listede parmağınızı harfler üzerinde kaydırarak uygulamalara ulaşın. Bir uygulamayı favorilerden kaldırmak için üzerine basılı tutun.
 
 Minimal, Android, Glass veya Vivid stilini seçin. Cam panelleri stok Android simgeleriyle kullanın, tek renge geçin veya yalnızca uygulama adlarını gösterin. Dock, etiket, yazı tipi ve arama çubuğunu ayarlayın. İsteğe bağlı Gelişmiş kurulumda arama çubuğunu, simgeleri ve uygulama çekmecesini önizleyin. Cam dock’u korurken simge çerçevelerini kapatabilirsiniz.

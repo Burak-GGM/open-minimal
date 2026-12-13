@@ -247,7 +247,10 @@ class AppRepository(private val context: Context) {
                 }
                 revisions[pkg] = revision
             }
-            infos.filter { it.applicationInfo.packageName != context.packageName }.forEach { info ->
+            infos.filter {
+                it.applicationInfo.packageName != context.packageName ||
+                    (handle == user && it.componentName.className == org.openminimal.launcher.PresetStoreActivity::class.java.name)
+            }.forEach { info ->
                 val key = AppProfileKey.encode(info.componentName.flattenToString(), profile?.serial)
                 nextActivities[key] = info
                 result += AppEntry(
@@ -255,7 +258,9 @@ class AppRepository(private val context: Context) {
                     iconRevision = revisions.getValue(info.applicationInfo.packageName),
                     packageName = info.applicationInfo.packageName,
                     label = info.label?.toString().orEmpty().ifBlank { info.componentName.packageName },
-                    isSystem = info.applicationInfo.flags and ApplicationInfo.FLAG_SYSTEM != 0,
+                    // Uninstalling this entry would remove the launcher itself.
+                    isPresetStore = info.applicationInfo.packageName == context.packageName,
+                    isSystem = info.applicationInfo.packageName == context.packageName || info.applicationInfo.flags and ApplicationInfo.FLAG_SYSTEM != 0,
                     profileSerial = profile?.serial,
                     profilePaused = profile?.paused == true,
                 )

@@ -74,6 +74,9 @@ import org.openminimal.launcher.data.OnboardingSelection
 import org.openminimal.launcher.data.StarterApps
 import org.openminimal.launcher.data.ThemeMode
 import org.openminimal.launcher.ui.LauncherViewModel
+import org.openminimal.launcher.ui.SettingsPage
+import org.openminimal.launcher.ui.settings.PresetStorePage
+import org.openminimal.launcher.ui.settings.StoreBanner
 import org.openminimal.launcher.ui.UiState
 import org.openminimal.launcher.ui.components.AppIcon
 import org.openminimal.launcher.ui.components.LauncherIcons
@@ -109,6 +112,13 @@ fun OnboardingScreen(state: UiState, vm: LauncherViewModel, onRequestHomeRole: (
     val isDefault = vm.isDefaultHome
     fun finish() = vm.completeOnboarding(pickedApps)
     val goBack = { step = (step - 1).coerceAtLeast(0) }
+    if (vm.settingsPage == SettingsPage.PRESET_STORE) {
+        PresetStorePage(state, vm, onBack = vm::settingsBack, onChosen = {
+            pickedApps = null
+            step = STEP_COUNT - 1
+        })
+        return
+    }
     BackHandler(enabled = step > 0 && !advanced) { goBack() }
 
     // Draw edge to edge, including the system insets, even for translucent styles.
@@ -209,6 +219,7 @@ private fun StepHeader(title: String, body: String) {
 private fun LayoutStep(state: UiState, vm: LauncherViewModel, onChange: () -> Unit) {
     val tokens = LocalStyleTokens.current
     StepHeader(stringResource(R.string.onboarding_layout_title), stringResource(R.string.onboarding_layout_body))
+    if (vm.storeIconVisible) StoreBanner(setup = true) { vm.openSettings(SettingsPage.PRESET_STORE) }
     ChoiceCards(LayoutMode.entries) { mode, modifier ->
         PreviewChoiceCard(
             title = stringResource(layoutName(mode)),

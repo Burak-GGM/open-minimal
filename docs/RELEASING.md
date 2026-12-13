@@ -1,4 +1,4 @@
-# OpenMinimal 1.0.1 · İlk Google Play sürümü
+# OpenMinimal 1.1.0 · İlk Google Play sürümü
 
 Bu paket mağaza başvurusu için hazırlandı. Google Play’e gönderim, test kanalı ve üretim sürümü yayıncı tarafından yönetilir.
 
@@ -6,7 +6,7 @@ Bu paket mağaza başvurusu için hazırlandı. Google Play’e gönderim, test 
 |---|---|
 | Uygulama | OpenMinimal |
 | Uygulama kimliği | `org.openminimal.launcher` |
-| Sürüm | 1.0.1 · 102 |
+| Sürüm | 1.1.0 · 103 |
 | Android | En düşük API 29 · hedef 36 · derleme 37 |
 | Mağaza kategorisi önerisi | Kişiselleştirme |
 | Fiyat ve reklam | Ücretsiz · reklam yok · uygulama içi satın alma yok |
@@ -19,11 +19,11 @@ Bu paket mağaza başvurusu için hazırlandı. Google Play’e gönderim, test 
 - `app/build/outputs/bundle/release/app-release.aab` imzalı mağaza paketidir. Google Play’e yalnızca AAB yüklenir.
 - `app/build/outputs/apk/release/app-release.apk` aynı uygulamanın telefona doğrudan kurulan sürümüdür.
 - `store/en-US` ve `store/tr-TR` başlığı, kısa ve tam açıklamayı, sürüm notlarını içerir.
-- `store/artwork` mağaza simgesini ve özellik görselini, `store/phone` sekiz İngilizce telefon ekran görüntüsünü içerir. Bunlar Android 16 emülatöründeki geliştirme sürümünden alınmıştır. Yüklemeden önce son sürümle karşılaştırın. [Google Play görsel kuralları](https://support.google.com/googleplay/android-developer/answer/9866151?hl=en)
+- `store/artwork` mağaza simgesini ve özellik görselini içerir. İngilizce mağaza girişi için `store/en-US/phone` içindeki sekiz PNG’yi numara sırasıyla kullanın. Dilerseniz `store/en-US/alternatives` içindeki iki listeden birini başka bir ekranın yerine koyun. Her görselin İngilizce açıklaması `store/en-US/phone-alt-text.txt` içinde. `store/phone` README’de kullanılan ham ekran görüntülerini saklar. [Google Play görsel kuralları](https://support.google.com/googleplay/android-developer/answer/9866151?hl=en)
 - `store/video/openminimal-en.mp4` ve `store/video/openminimal-tr.mp4` 24 saniyelik sessiz tanıtımlardır. İlgili dildeki videoyu YouTube’a yükleyip bağlantısını mağaza girişine ekleyin. [Google Play tanıtım videosu](https://support.google.com/googleplay/android-developer/answer/9866151?hl=en)
 - `store/privacy.html` uygulama içi politikadan üretilen iki dilli bağımsız sayfadır.
-- `build/play/OpenMinimal-1.0.1-source.zip` sürüm kaynaklarıdır. Özel anahtar ve imzalama ayarları dahil değildir.
-- `build/play/OpenMinimal-1.0.1-play-kit.zip` AAB, metinler, görseller, iki tanıtım videosu, politika, kaynak arşivi ve bu kılavuzu birlikte saklar. Bu arşiv kişisel hazırlık içindir.
+- `build/play/OpenMinimal-1.1.0-source.zip` sürüm kaynaklarıdır. Özel anahtar ve imzalama ayarları dahil değildir.
+- `build/play/OpenMinimal-1.1.0-play-kit.zip` AAB, metinler, görseller, iki tanıtım videosu, politika, kaynak arşivi ve bu kılavuzu birlikte saklar. Bu arşiv kişisel hazırlık içindir.
 - `app/build/outputs/mapping/release/mapping.txt` dosyasını hata izlerini çözmek için sürüme göre özel olarak arşivleyin.
 
 ## Başvurudan önce
@@ -66,8 +66,9 @@ python3 scripts/prepare-play.py
 
 ## Cihaz kabul kontrolü
 
-- Android 10 ve 16 üzerinde temiz kurulum, 101 → 102 güncellemesi, uygulama yeniden açılışı ve varsayılan ana ekran geçişini kontrol edin.
+- Android 10 ve 16 üzerinde temiz kurulum, 102 → 103 güncellemesi, uygulama yeniden açılışı ve varsayılan ana ekran geçişini kontrol edin.
 - Kurulumu hem atlayın hem de gelişmiş ayarları deneyin. Varsayılan durumdayken tekrarlanan kurulum mevcut uygulamaları korumalı.
+- Preset Mağazası’nı kurulumdan, uygulama çekmecesinden ve Ayarlar’dan açın. Simgeyi gizleyip Ayarlar’dan geri getirin. Bir tasarımı kendi arka planınızla ve eşleşen duvar kâğıdıyla deneyin. Uygulama konumlarını ve Geri al işlemini kontrol edin.
 - Dikey listede favoriyi kaldırıp geri alın. Izgarada simgeyi klasöre taşıyın. Widget ekleme, yapılandırma, boyut sınırları, iptal ve kaldırmayı deneyin.
 - Glass ve stok simgeleri, büyük yazı tipi, TalkBack, İngilizce ve Türkçeyi kontrol edin. Kişi, takvim ve bildirim izinlerini hem kabul hem reddetme yollarında deneyin.
 - Cihaz kilidi açık ve kapalıyken gizli uygulama yönetimini, yedek dışa aktarmayı, iş profili ve Özel Alan ayrımını doğrulayın. İzin gerektiren testler yalnızca deneme verileriyle yapılmalı.

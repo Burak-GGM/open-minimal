@@ -314,6 +314,7 @@ object BackupCodec {
         put("iconScale", floatNumber(s.iconScale))
         put("textScale", floatNumber(s.textScale))
         put("wallpaperDim", floatNumber(s.wallpaperDim))
+        s.homeBackdrop?.let { put("homeBackdrop", it.id) }
         put("hideStatusBar", s.hideStatusBar)
         put("allowHomeRotation", s.allowHomeRotation)
         put("contrastBoost", s.contrastBoost)
@@ -366,6 +367,7 @@ object BackupCodec {
             iconScale = iconScale,
             textScale = obj.optFloat("textScale", d.textScale),
             wallpaperDim = obj.optFloat("wallpaperDim", d.wallpaperDim),
+            homeBackdrop = HomeBackdrop.find(obj.optString("homeBackdrop", "")),
             hideStatusBar = obj.optBoolean("hideStatusBar", d.hideStatusBar),
             allowHomeRotation = obj.optBoolean("allowHomeRotation", d.allowHomeRotation),
             contrastBoost = obj.optBoolean("contrastBoost", d.contrastBoost),

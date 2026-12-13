@@ -10,6 +10,9 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 STORE = ROOT / "store"
+PHONE = STORE / "en-US" / "phone"
+ALTERNATIVES = STORE / "en-US" / "alternatives"
+ALT_TEXT = STORE / "en-US" / "phone-alt-text.txt"
 RES = ROOT / "app/src/main/res"
 OUT = ROOT / "build/play"
 OUT.mkdir(exist_ok=True, parents=True)
@@ -81,19 +84,38 @@ def check_listing():
     check_graphic(icon, (512, 512), rgba=True)
     assert icon.stat().st_size <= 1024**2
     check_graphic(STORE / "artwork/feature.png", (1024, 500))
-    phone = sorted((STORE / "phone").glob("*.png"))
-    assert 2 <= len(phone) <= 8, "Supply 2–8 actual screenshots"
-    for shot in phone:
-        check_graphic(shot)
+    phone = sorted(PHONE.glob("*.png"))
+    assert 2 <= len(phone) <= 8, "Supply 2–8 phone screenshots"
+    descriptions = dict(entry.split("\n", 1) for entry in ALT_TEXT.read_text(encoding="utf-8").strip().split("\n\n"))
+    for shot in phone + sorted(ALTERNATIVES.glob("*.png")):
+        check_graphic(shot, (1440, 2560))
+        assert shot.stat().st_size <= 8 * 1024**2, shot
+        assert 0 < len(descriptions.get(shot.name, "").strip()) <= 140, shot
     for locale in ("en", "tr"):
         video = STORE / "video" / f"openminimal-{locale}.mp4"
         with video.open("rb") as stream:
             assert stream.read(8)[4:] == b"ftyp", video
 
 
+def check_preset_artwork(bundle):
+    # Resource shrinking can rename assets. Match content so stale captures cannot silently ship.
+    packaged = {sha256(bundle.read(name)).digest() for name in bundle.namelist()
+                if name.startswith("base/res/") and name.endswith(".webp")}
+    art = RES / "drawable-nodpi"
+    previews = sorted(art.glob("store_preview_*.webp"))
+    backgrounds = sorted(art.glob("store_wall_*.webp"))
+    assert len(previews) >= len(list(PHONE.glob("*.png"))) + len(list(ALTERNATIVES.glob("*.png")))
+    assert backgrounds
+    for image in previews + backgrounds:
+        data = image.read_bytes()
+        assert data[:4] == b"RIFF" and data[8:12] == b"WEBP", image
+        assert sha256(data).digest() in packaged, f"Missing or outdated catalog image: {image.name}"
+    print(f"Preset Store: {len(previews)} previews and {len(backgrounds)} backgrounds")
+
+
 def source_zip(version):
     # Allowlist build inputs, including uncommitted code. Never zip the working directory or local credentials.
-    inputs = ["LICENSE", "NOTICE", "README.md", "README.tr.md", "PRIVACY.md", "assets/icon.svg",
+    inputs = ["LICENSE", "NOTICE", "README.md", "README.tr.md", "PRIVACY.md", "docs/PRESET-CATALOG.md", "assets/icon.svg",
               "assets/readme/hero.png", "assets/readme/browse.gif", "gradlew", "gradlew.bat", "gradle.properties",
               "settings.gradle.kts", "build.gradle.kts", "gradle/libs.versions.toml",
               "gradle/wrapper/gradle-wrapper.jar", "gradle/wrapper/gradle-wrapper.properties",
@@ -117,6 +139,7 @@ def play_kit(version, source):
     bundle = ROOT / "app/build/outputs/bundle/release/app-release.aab"
     with zipfile.ZipFile(bundle) as z:
         assert z.testzip() is None
+        check_preset_artwork(z)
         assert any(re.fullmatch(r"META-INF/[^/]+\.(RSA|DSA|EC)", s) for s in z.namelist()), "Unsigned AAB"
         for name, path in (("NOTICE", "NOTICE"), ("GPL-3.0.txt", "LICENSE"),
                            ("Apache-2.0.txt", "app/src/main/assets/Apache-2.0.txt")):
@@ -126,7 +149,10 @@ def play_kit(version, source):
     for locale in ("en-US", "tr-TR"):
         for name in ("title", "short-description", "full-description", "release-notes"):
             files.append(STORE / locale / f"{name}.txt")
-    files.extend(sorted((STORE / "phone").glob("*.png")))
+    # Keep the presentation order separate from the two optional replacements.
+    files.extend(sorted(PHONE.glob("*.png")))
+    files.extend(sorted(ALTERNATIVES.glob("*.png")))
+    files.append(ALT_TEXT)
     files.extend(STORE / "video" / f"openminimal-{locale}.mp4" for locale in ("en", "tr"))
     path = OUT / f"OpenMinimal-{version}-play-kit.zip"
     hashes = []

@@ -129,6 +129,20 @@
             </intent-filter>
         </activity>
 
+        <activity
+            android:name=".PresetStoreActivity"
+            android:theme="@android:style/Theme.NoDisplay"
+            android:label="@string/store_title"
+            android:icon="@mipmap/ic_preset_store"
+            android:excludeFromRecents="true"
+            android:taskAffinity=""
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
         <!-- Pin requests from other apps (Launcher3's AddItemActivity): a sheet over the requesting app. -->
         <activity
             android:name=".pin.PinItemActivity"

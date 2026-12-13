@@ -46,8 +46,8 @@ android {
         minSdk = 29
         targetSdk = 36
         // Above the pre-rewrite app (versionCode 12), so release installs update it in place.
-        versionCode = 102
-        versionName = "1.0.1"
+        versionCode = 103
+        versionName = "1.1.0"
     }
 
     androidResources {

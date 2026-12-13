@@ -27,6 +27,21 @@ OpenMinimal, Android için açık kaynaklı bir ana ekran uygulaması. Hafta iç
 - **Dikey liste** &nbsp; Favorilerinizi başparmağınızın eriştiği yere alın. Kenardaki harflerle bir uygulamaya atlayın veya listeyi kaydırarak tüm uygulamalara geçin. Favoriden kaldırmak için uygulamaya basılı tutun.
 - **Her iki düzende** &nbsp; Boş alana basılı tutarak widget ekleyin veya ana ekran ayarlarını açın. Çevrimdışı arama yapın, stilinizi kaydedin veya düzeninizi bir dosyaya yedekleyin.
 
+## Hazır tasarımları deneyin
+
+Kurulumda **Hazır bir tasarımla başlayın** seçeneğine dokunun veya **Ana ekran ayarları → Preset Mağazası** yolunu izleyin. Dört ızgara ve dört listeyi çevrimdışı inceleyin. Önizlemeye dokunarak büyütün, ardından tasarımı kendi uygulamalarınıza uygulayın. Eşleşen arka planlar isteğe bağlıdır ve yalnızca OpenMinimal’da görünür.
+
+Mağazaya yalnızca Ayarlar’dan ulaşmak için mağaza ayarlarında **Preset Mağazası simgesini göster** seçeneğini kapatın. Aynı menüden cihazınızın duvar kâğıdına dönebilirsiniz.
+
+<p align="center">
+  <a href="app/src/main/res/drawable-nodpi/store_preview_classic.webp"><img src="app/src/main/res/drawable-nodpi/store_preview_classic.webp" width="22%" alt="Klasik ızgara"></a> &nbsp;
+  <a href="app/src/main/res/drawable-nodpi/store_preview_glass.webp"><img src="app/src/main/res/drawable-nodpi/store_preview_glass.webp" width="22%" alt="Prizma cam panelleri"></a> &nbsp;
+  <a href="app/src/main/res/drawable-nodpi/store_preview_carbon.webp"><img src="app/src/main/res/drawable-nodpi/store_preview_carbon.webp" width="22%" alt="Karbon tek renkli liste"></a> &nbsp;
+  <a href="app/src/main/res/drawable-nodpi/store_preview_minimal.webp"><img src="app/src/main/res/drawable-nodpi/store_preview_minimal.webp" width="22%" alt="Kâğıt metin listesi"></a>
+</p>
+
+[Yeni tasarım ekleme rehberi](docs/PRESET-CATALOG.md)
+
 ## Her ayrıntıyı ayrı seçin
 
 **Minimal**, **Android**, **Cam** veya **Canlı** stiliyle başlayın. Cam dock’u korurken simgelerin çevresindeki halkaları kapatın. Arama çubuğunu yukarı taşıyın, tek renkli simgeler seçin veya etiketleri gizleyin.

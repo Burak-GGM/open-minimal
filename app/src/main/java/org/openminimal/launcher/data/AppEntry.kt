@@ -18,6 +18,8 @@ data class AppEntry(
     val profilePaused: Boolean = false,
     /** A pinned shortcut the app disabled or Android no longer reports: drawn greyed out, a tap explains why. */
     val disabled: Boolean = false,
+    /** The optional launcher entry uses the store visibility control, never the hidden-app vault. */
+    val isPresetStore: Boolean = false,
 ) {
     val isShortcut: Boolean get() = PinnedShortcutKey.isKey(key)
 }

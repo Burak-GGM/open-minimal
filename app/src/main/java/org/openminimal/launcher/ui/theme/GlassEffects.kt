@@ -146,9 +146,10 @@ fun GlassEffects(settings: LauncherSettings, fullScreen: Boolean, content: @Comp
     }
     val viewport = IntSize(bounds.width(), bounds.height())
     val strength = settings.appearance.blurStrength
-    val backdrop by produceState<Backdrop?>(null, enabled, wallpaperRevision, viewport, strength, density) {
+    val artwork = settings.homeBackdrop?.image
+    val backdrop by produceState<Backdrop?>(null, enabled, wallpaperRevision, viewport, strength, density, artwork) {
         value = if (enabled && viewport.width > 0 && viewport.height > 0) {
-            WallpaperBackdropCache.load(wallpaper, viewport, strength, density)
+            WallpaperBackdropCache.load(context, artwork, wallpaper, viewport, strength, density)
         } else {
             null
         }
@@ -275,22 +276,22 @@ fun Modifier.frostedPanel(shape: Shape, tint: Color): Modifier {
  * and density; scroll/drag/positions never enter it. All wallpaper/bitmap work runs off main.
  */
 private object WallpaperBackdropCache {
-    private data class Key(val id: Int, val viewport: IntSize, val density: Float)
+    private data class Key(val id: Int, val artwork: Int?, val viewport: IntSize, val density: Float)
     private val lock = Mutex()
     private var key: Key? = null
     private var source: Bitmap? = null
     private val variants = mutableMapOf<BlurStrength, Backdrop>()
 
     @SuppressLint("MissingPermission") // A best-effort read, guarded by SecurityException fallback; no permission request.
-    suspend fun load(manager: WallpaperManager, viewport: IntSize, strength: BlurStrength, density: Float): Backdrop? =
+    suspend fun load(context: Context, artwork: Int?, manager: WallpaperManager, viewport: IntSize, strength: BlurStrength, density: Float): Backdrop? =
         withContext(Dispatchers.IO) {
             lock.withLock {
                 // Android 13 may return a DIFFERENT (default) wallpaper. Never mistake it for
                 // the user's wallpaper. Android 14+ denies reads. No broad storage permission.
-                if (Build.VERSION.SDK_INT >= 33 && !Environment.isExternalStorageManager()) return@withLock null
+                if (artwork == null && Build.VERSION.SDK_INT >= 33 && !Environment.isExternalStorageManager()) return@withLock null
                 try {
-                    if (manager.wallpaperInfo != null) return@withLock null // live wallpaper cannot be sampled faithfully
-                    val next = Key(manager.getWallpaperId(WallpaperManager.FLAG_SYSTEM), viewport, density)
+                    if (artwork == null && manager.wallpaperInfo != null) return@withLock null // live wallpaper cannot be sampled faithfully
+                    val next = Key(if (artwork == null) manager.getWallpaperId(WallpaperManager.FLAG_SYSTEM) else 0, artwork, viewport, density)
                     if (next != key) {
                         key = next
                         source = null
@@ -298,7 +299,7 @@ private object WallpaperBackdropCache {
                         // peekDrawable can throw SecurityException even on Android 12. Do not
                         // cache a built-in fallback, request storage access, or block the UI.
                         @Suppress("DEPRECATION")
-                        val drawable = manager.peekDrawable() ?: return@withLock null
+                        val drawable = (if (artwork == null) manager.peekDrawable() else context.getDrawable(artwork)) ?: return@withLock null
                         val scale = minOf(1f, 320f / max(viewport.width, viewport.height))
                         val width = (viewport.width * scale).roundToInt().coerceAtLeast(1)
                         val height = (viewport.height * scale).roundToInt().coerceAtLeast(1)

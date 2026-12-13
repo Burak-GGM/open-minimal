@@ -255,6 +255,7 @@ fun LauncherRoot(vm: LauncherViewModel) {
         reduceTransparency = settings.reduceTransparency,
         appearance = settings.appearance,
         contrastBoost = settings.contrastBoost,
+        homeBackdrop = settings.homeBackdrop,
     ) {
         GlassEffects(
             settings,
@@ -351,6 +352,7 @@ fun LauncherRoot(vm: LauncherViewModel) {
             if (!settings.onboardingCompleted) {
                 OnboardingScreen(state, vm, onRequestHomeRole = requestHomeRole)
             } else {
+                settings.homeBackdrop?.let { org.openminimal.launcher.ui.settings.PresetBackdrop(it) }
                 // Home fades out under the drawer and settings so translucent sheets show only the wallpaper.
                 val settingsHomeAlpha = animateFloatAsState(
                     if (vm.settingsPage != null) 0f else 1f,

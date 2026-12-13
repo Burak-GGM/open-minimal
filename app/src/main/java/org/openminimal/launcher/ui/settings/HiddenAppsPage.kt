@@ -113,7 +113,7 @@ internal fun HiddenAppsPage(state: UiState, vm: LauncherViewModel, onBack: () ->
     }
     if (picking) {
         HideAppsPicker(
-            apps = state.apps,
+            apps = state.apps.filterNot { it.isPresetStore },
             onDismiss = { picking = false },
             onHide = { keys ->
                 authorized = true

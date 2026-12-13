@@ -10,6 +10,7 @@ class SettingsPageTest {
     fun classicGridOffersTheDockAndSharedCategoriesInOrder() {
         assertEquals(
             listOf(
+                SettingsPage.PRESET_STORE,
                 SettingsPage.HOME_SCREEN,
                 SettingsPage.DOCK,
                 SettingsPage.DRAWER,

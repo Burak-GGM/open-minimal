@@ -94,6 +94,7 @@ fun LauncherTheme(
     reduceTransparency: Boolean = false,
     appearance: AppearanceSettings = AppearanceSettings(),
     contrastBoost: Boolean = false,
+    homeBackdrop: org.openminimal.launcher.data.HomeBackdrop? = null,
     content: @Composable () -> Unit,
 ) {
     val dark = when (themeMode) {
@@ -108,7 +109,11 @@ fun LauncherTheme(
         reduceTransparency = reduceTransparency,
         appearance = appearance,
         contrastBoost = contrastBoost,
-        wallpaperColorHints = wallpaper.colorHints,
+        wallpaperColorHints = when (homeBackdrop?.light) {
+            true -> WallpaperColorHints.SUPPORTS_DARK_TEXT
+            false -> WallpaperColorHints.SUPPORTS_DARK_THEME
+            null -> wallpaper.colorHints
+        },
         wallpaperRevision = wallpaper.revision,
     )
     val corner = tokens.containerCorner

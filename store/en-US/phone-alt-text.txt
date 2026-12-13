@@ -1,0 +1,29 @@
+01-classic-grid.png
+A classic four-column home screen with a media folder, a date widget, four dock apps and a search bar.
+
+02-glass.png
+Glass panels and translucent icon frames over a violet ribbon wallpaper, with search below the dock.
+
+03-vertical-list.png
+A vertical favorites list with an alphabetical index along the right edge, over a mountain lake at dusk.
+
+04-vivid.png
+A colorful home screen with round icons, a vivid dock and a large floral wallpaper.
+
+05-monochrome.png
+Twelve apps use the same light circular icons against a dark sculptural wallpaper.
+
+06-minimal.png
+A clock and seven favorite app names form a text-only home screen over a warm, pale landscape.
+
+07-customization.png
+Settings for the grid and list layouts, four styles, dock, app drawer, folders and icons.
+
+08-open-source.png
+The OpenMinimal About screen shows the GNU GPLv3 license, privacy policy and open-source credits.
+
+09-mono-list.png
+A monochrome vertical list combines a slim clock, white app icons and a black wallpaper.
+
+10-tinted-list.png
+Favorites share an amber icon tint against a blue sunset wallpaper, with search at the bottom.

@@ -145,6 +145,12 @@ internal val SETTINGS_SEARCH_CATALOG: List<SettingsSearchEntry> = listOf(
         ),
     ),
     SettingsSearchEntry(
+        page = SettingsPage.PRESET_STORE,
+        titleRes = R.string.store_title,
+        summaryRes = R.string.store_summary,
+        keywords = listOf("store", "preset", "wallpaper", "themes", "store icon", "mağaza", "hazır ayar", "duvar kağıdı", "tema"),
+    ),
+    SettingsSearchEntry(
         page = SettingsPage.STYLE_PRESETS,
         titleRes = R.string.settings_style_presets,
         summaryRes = R.string.category_style_summary,
@@ -235,7 +241,7 @@ internal fun settingsSearchIcon(page: SettingsPage): ImageVector = when (page) {
     SettingsPage.FOLDERS -> LauncherIcons.Folder
     SettingsPage.ICONS_AND_STYLE, SettingsPage.FONTS_AND_COLORS -> LauncherIcons.StylePalette
     SettingsPage.ICONS -> SettingsIcons.IconsShape
-    SettingsPage.STYLE_PRESETS -> SettingsIcons.Presets
+    SettingsPage.PRESET_STORE, SettingsPage.STYLE_PRESETS -> SettingsIcons.Presets
     SettingsPage.ACCESSIBILITY -> LauncherIcons.Accessibility
     SettingsPage.WIDGETS -> SettingsIcons.Widgets
     SettingsPage.SEARCH -> Icons.Filled.Search

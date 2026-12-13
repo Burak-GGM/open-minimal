@@ -338,6 +338,14 @@ class SettingsRepositoryTest {
     }
 
     @Test
+    fun storeBackdropCanBeSavedAndRemoved() = runBlocking {
+        openRepository().update { it.copy(homeBackdrop = HomeBackdrop.PRISM) }
+        assertEquals(HomeBackdrop.PRISM, openRepository().settings.first().homeBackdrop)
+        openRepository().update { it.copy(homeBackdrop = null) }
+        assertEquals(null, openRepository().settings.first().homeBackdrop)
+    }
+
+    @Test
     fun offlineAndOnboardingFlagsPersist() = runBlocking {
         val repo = openRepository()
         repo.update { it.copy(offlineMode = true, onboardingCompleted = true, hiddenApps = listOf("h/.H")) }
@@ -352,11 +360,13 @@ class SettingsRepositoryTest {
     fun unknownStoredEnumFallsBackToDefault() {
         val prefs = androidx.datastore.preferences.core.mutablePreferencesOf(
             Keys.style to "HOLOGRAM",
+            Keys.homeBackdrop to "future-background",
             Keys.layoutMode to "RADIAL",
         )
         val settings = prefs.toSettings()
         assertEquals(LauncherSettings().style, settings.style)
         assertEquals(LauncherSettings().layoutMode, settings.layoutMode)
+        assertEquals(null, settings.homeBackdrop)
     }
 
     // region home pages

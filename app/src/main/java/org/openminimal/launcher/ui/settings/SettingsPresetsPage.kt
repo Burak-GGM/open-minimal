@@ -66,6 +66,7 @@ internal fun StylePresetsPage(state: UiState, vm: LauncherViewModel, onBack: () 
     }
 
     SettingsPageScaffold(stringResource(R.string.settings_style_presets), onBack) {
+        item { StoreBanner { vm.openSettings(org.openminimal.launcher.ui.SettingsPage.PRESET_STORE) } }
         item { AppearancePreviewCard(state = state) }
         item {
             SettingsCard {
